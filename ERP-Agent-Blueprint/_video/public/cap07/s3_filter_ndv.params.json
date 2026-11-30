@@ -1,0 +1,26 @@
+{
+ "Conditions": {
+  "x": 656.9921875,
+  "y": 120,
+  "w": 607,
+  "h": 243.1953125
+ },
+ "Convert types where required FixedExpres": {
+  "x": 656.9921875,
+  "y": 375.1953125,
+  "w": 607,
+  "h": 30
+ },
+ "Convert types where required FixedExpres+": {
+  "x": 656.9921875,
+  "y": 375.1953125,
+  "w": 607,
+  "h": 30
+ },
+ "parameter-item": {
+  "x": 656.9921875,
+  "y": 417.1953125,
+  "w": 607,
+  "h": 73
+ }
+}

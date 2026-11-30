@@ -1,0 +1,1 @@
+Only if someone clicks Approve do we create a draft RFQ in Odoo. That's amber. And then Stocky confirms back by email. About a dozen blocks. No code. Let's build it from scratch.

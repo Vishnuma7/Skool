@@ -1,0 +1,1 @@
+In the prompt, I write a short brief and drag in the facts: product, SKU, on hand, reorder point, suggested quantity, unit cost, order value and supplier. To grab values from earlier steps, scroll up in the left panel to "Calculate Order" or "Find Supplier" and just drag them in.

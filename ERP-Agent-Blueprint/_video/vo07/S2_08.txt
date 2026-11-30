@@ -1,0 +1,1 @@
+Let's test it. Execute step. And there they are, ten products, in a nice table. Look at BL-1002, Corrugated Shipping Boxes: on hand 1,180, Min 1,500. BL-1004, Safety Gloves: 420 on hand, Min 600. BL-1005, Pallet Jack Wheels: 18 on hand, Min 25. And BL-1007, Hydraulic Oil: 31 on hand, Min 40. Everything else is healthy.

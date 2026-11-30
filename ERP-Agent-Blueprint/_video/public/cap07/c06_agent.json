@@ -1,0 +1,44 @@
+{
+ "Every Morning 8am": {
+  "x": 269,
+  "y": 250,
+  "w": 96,
+  "h": 96
+ },
+ "Get Stock from Odoo": {
+  "x": 509,
+  "y": 250,
+  "w": 96,
+  "h": 96
+ },
+ "Below Reorder Point": {
+  "x": 749,
+  "y": 250,
+  "w": 96,
+  "h": 96
+ },
+ "Calculate Order": {
+  "x": 989,
+  "y": 250,
+  "w": 96,
+  "h": 96
+ },
+ "Find Supplier": {
+  "x": 1229,
+  "y": 250,
+  "w": 96,
+  "h": 96
+ },
+ "Stocky Writes Request": {
+  "x": 1469,
+  "y": 250,
+  "w": 224,
+  "h": 96
+ },
+ "Anthropic Chat Model": {
+  "x": 1469,
+  "y": 474,
+  "w": 80,
+  "h": 80
+ }
+}

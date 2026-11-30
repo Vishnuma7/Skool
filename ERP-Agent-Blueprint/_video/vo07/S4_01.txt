@@ -1,0 +1,1 @@
+To create an RFQ, Odoo needs to know which supplier, and it identifies suppliers by a number, like an employee badge number. Here's how to find it, no tech needed. Open Contacts, click Global Lift Parts, and look at the address bar. The number at the end, 12 in my case, is the vendor ID. Yours will be different, and that's fine.

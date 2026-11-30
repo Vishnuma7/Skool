@@ -1,0 +1,1 @@
+Last block: a confirmation email back to Sarah. "Done. Draft RFQ created for this quantity, from this supplier. It's a draft. Review it in Odoo and send it yourself." Stocky always closes the loop.

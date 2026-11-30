@@ -1,0 +1,68 @@
+{
+ "Mode": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 56
+ },
+ "Mode+": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 56
+ },
+ "Fields to Set": {
+  "x": 767,
+  "y": 188,
+  "w": 387,
+  "h": 409.625
+ },
+ "Fields to Set+": {
+  "x": 767,
+  "y": 188,
+  "w": 387,
+  "h": 409.625
+ },
+ "parameter-input-field": {
+  "x": 791,
+  "y": 237,
+  "w": 359,
+  "h": 32
+ },
+ "parameter-input-field+": {
+  "x": 791,
+  "y": 387.3125,
+  "w": 359,
+  "h": 32
+ },
+ "Include Other Input Fields FixedExpressi": {
+  "x": 767,
+  "y": 609.625,
+  "w": 387,
+  "h": 30
+ },
+ "Include Other Input Fields FixedExpressi+": {
+  "x": 767,
+  "y": 609.625,
+  "w": 387,
+  "h": 30
+ },
+ "Input Fields to Include FixedExpression": {
+  "x": 767,
+  "y": 651.625,
+  "w": 387,
+  "h": 56
+ },
+ "Input Fields to Include FixedExpression+": {
+  "x": 767,
+  "y": 651.625,
+  "w": 387,
+  "h": 56
+ },
+ "parameter-item": {
+  "x": 767,
+  "y": 719.625,
+  "w": 387,
+  "h": 73
+ }
+}

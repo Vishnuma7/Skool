@@ -1,0 +1,224 @@
+{
+ "Credential *": {
+  "x": 767,
+  "y": 120,
+  "w": 372,
+  "h": 116.1953125
+ },
+ "Resource": {
+  "x": 767,
+  "y": 180.1953125,
+  "w": 372,
+  "h": 56
+ },
+ "Operation": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 372,
+  "h": 56
+ },
+ "Operation+": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 372,
+  "h": 56
+ },
+ "To FixedExpression": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 372,
+  "h": 58
+ },
+ "To FixedExpression+": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 372,
+  "h": 58
+ },
+ "parameter-input-field": {
+  "x": 767,
+  "y": 342.1953125,
+  "w": 372,
+  "h": 32
+ },
+ "Subject FixedExpressionApproval needed: ": {
+  "x": 767,
+  "y": 386.1953125,
+  "w": 372,
+  "h": 96.46875
+ },
+ "Subject FixedExpressionApproval needed: +": {
+  "x": 767,
+  "y": 386.1953125,
+  "w": 372,
+  "h": 96.46875
+ },
+ "Message FixedExpression{{ $('Stocky Writ": {
+  "x": 767,
+  "y": 494.6640625,
+  "w": 372,
+  "h": 76.3125
+ },
+ "Message FixedExpression{{ $('Stocky Writ+": {
+  "x": 767,
+  "y": 494.6640625,
+  "w": 372,
+  "h": 76.3125
+ },
+ "Response Type FixedExpression": {
+  "x": 767,
+  "y": 582.9765625,
+  "w": 372,
+  "h": 56
+ },
+ "Response Type FixedExpression+": {
+  "x": 767,
+  "y": 582.9765625,
+  "w": 372,
+  "h": 56
+ },
+ "Type of Approval FixedExpression": {
+  "x": 767,
+  "y": 650.9765625,
+  "w": 372,
+  "h": 70
+ },
+ "Type of Approval FixedExpression+": {
+  "x": 767,
+  "y": 650.9765625,
+  "w": 372,
+  "h": 70
+ },
+ "Type of Approval FixedExpression++": {
+  "x": 780,
+  "y": 719.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Type of Approval FixedExpression+++": {
+  "x": 780,
+  "y": 719.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Approve Button Label FixedExpression": {
+  "x": 780,
+  "y": 787.9765625,
+  "w": 346,
+  "h": 58
+ },
+ "Approve Button Label FixedExpression+": {
+  "x": 780,
+  "y": 787.9765625,
+  "w": 346,
+  "h": 58
+ },
+ "parameter-input-field+": {
+  "x": 780,
+  "y": 813.9765625,
+  "w": 346,
+  "h": 32
+ },
+ "Approve Button Style FixedExpression": {
+  "x": 780,
+  "y": 857.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Approve Button Style FixedExpression+": {
+  "x": 780,
+  "y": 857.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Disapprove Button Label FixedExpression": {
+  "x": 780,
+  "y": 925.9765625,
+  "w": 346,
+  "h": 58
+ },
+ "Disapprove Button Label FixedExpression+": {
+  "x": 780,
+  "y": 925.9765625,
+  "w": 346,
+  "h": 58
+ },
+ "parameter-input-field++": {
+  "x": 780,
+  "y": 951.9765625,
+  "w": 346,
+  "h": 32
+ },
+ "Disapprove Button Style FixedExpression": {
+  "x": 780,
+  "y": 995.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Disapprove Button Style FixedExpression+": {
+  "x": 780,
+  "y": 995.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Limit Type FixedExpression": {
+  "x": 767,
+  "y": 732.9765625,
+  "w": 372,
+  "h": 312
+ },
+ "Limit Type FixedExpression+": {
+  "x": 767,
+  "y": 732.9765625,
+  "w": 372,
+  "h": 312
+ },
+ "Limit Type FixedExpression++": {
+  "x": 767,
+  "y": 764.9765625,
+  "w": 372,
+  "h": 240
+ },
+ "Limit Type FixedExpression+++": {
+  "x": 767,
+  "y": 764.9765625,
+  "w": 372,
+  "h": 240
+ },
+ "Limit Type FixedExpression++++": {
+  "x": 780,
+  "y": 801.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Limit Type FixedExpression+++++": {
+  "x": 780,
+  "y": 801.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Amount FixedExpression": {
+  "x": 780,
+  "y": 869.9765625,
+  "w": 346,
+  "h": 54
+ },
+ "Amount FixedExpression+": {
+  "x": 780,
+  "y": 869.9765625,
+  "w": 346,
+  "h": 54
+ },
+ "Unit FixedExpression": {
+  "x": 780,
+  "y": 935.9765625,
+  "w": 346,
+  "h": 56
+ },
+ "Unit FixedExpression+": {
+  "x": 780,
+  "y": 935.9765625,
+  "w": 346,
+  "h": 56
+ }
+}

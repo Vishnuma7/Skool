@@ -1,0 +1,86 @@
+{
+ "Credential *": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 116.1953125
+ },
+ "Resource": {
+  "x": 767,
+  "y": 180.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation+": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Resource Name or ID FixedExpression": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Resource Name or ID FixedExpression+": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Return All FixedExpression": {
+  "x": 767,
+  "y": 384.1953125,
+  "w": 387,
+  "h": 30
+ },
+ "Return All FixedExpression+": {
+  "x": 767,
+  "y": 384.1953125,
+  "w": 387,
+  "h": 30
+ },
+ "Fields to Include FixedExpression": {
+  "x": 767,
+  "y": 426.1953125,
+  "w": 387,
+  "h": 103
+ },
+ "Fields to Include FixedExpression+": {
+  "x": 767,
+  "y": 426.1953125,
+  "w": 387,
+  "h": 103
+ },
+ "Fields to Include FixedExpression++": {
+  "x": 767,
+  "y": 471.1953125,
+  "w": 387,
+  "h": 58
+ },
+ "Fields to Include FixedExpression+++": {
+  "x": 767,
+  "y": 471.1953125,
+  "w": 387,
+  "h": 58
+ },
+ "parameter-input-field": {
+  "x": 767,
+  "y": 497.1953125,
+  "w": 387,
+  "h": 32
+ },
+ "parameter-item": {
+  "x": 767,
+  "y": 541.1953125,
+  "w": 387,
+  "h": 73
+ }
+}

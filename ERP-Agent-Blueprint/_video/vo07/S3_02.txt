@@ -1,0 +1,1 @@
+I drag "quantity on hand" from the left into the first box. Operator: Number, is less than. And I drag the reorder point into the second box. In plain English: keep this product if what we have is less than the reorder point. That's the same as an Excel formula, equals on-hand less-than reorder-point.

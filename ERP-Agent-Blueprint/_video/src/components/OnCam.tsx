@@ -50,8 +50,8 @@ const sideAmount = (t: number, gs: Graphic[]) =>
 export const SIDE_RECT = {x: 1196, y: 150, w: 640, h: 780};
 export const GRAPHIC_AREA = {x: 96, y: 110, w: 1020, h: 860};
 
-export const OnCamSegment: React.FC<{clip: number; from: number; to: number; keeps: [number, number][]; graphics: Graphic[]; punch?: number; hideAt?: number; srcDir?: string}> = ({
-  clip, from, to, keeps, graphics, punch = 1, hideAt, srcDir = 'oncam',
+export const OnCamSegment: React.FC<{clip: number; from: number; to: number; keeps: [number, number][]; graphics: Graphic[]; punch?: number; hideAt?: number; srcDir?: string; faceX?: number}> = ({
+  clip, from, to, keeps, graphics, punch = 1, hideAt, srcDir = 'oncam', faceX = 50,
 }) => {
   const frame = useCurrentFrame();
   const t = segToClip(keeps, frame / FPS);
@@ -90,8 +90,8 @@ export const OnCamSegment: React.FC<{clip: number; from: number; to: number; kee
               src={staticFile(`${srcDir}/${clip}.mp4`)}
               startFrom={Math.round(p.a * FPS)}
               style={{
-                position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 18%',
-                transform: `scale(${zoom})`, transformOrigin: '50% 18%',
+                position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${faceX}% 18%`,
+                transform: `scale(${zoom})`, transformOrigin: `${50 + (faceX - 50) * s}% 18%`,
               }}
             />
           </Sequence>

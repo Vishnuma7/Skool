@@ -1,0 +1,1 @@
+A purchase order is like a paper form with a header, who we're buying from, and lines, what we're buying. The first node made the header. This second Odoo node adds the line. Pick Purchase Order Line. Order ID is the number Odoo just gave us back. Product ID comes from "Get Stock from Odoo". And product quantity is our suggested quantity. Odoo fills in the vendor price by itself.

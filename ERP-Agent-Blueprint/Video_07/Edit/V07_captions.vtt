@@ -1,0 +1,1602 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:03.186
+Last video, we gave
+Stocky its first real job.
+
+00:00:03.226 --> 00:00:07.146
+Sarah could ask what's running
+low and Stocky would go into Odoo,
+
+00:00:07.306 --> 00:00:09.769
+check the inventory and
+come back with an answer.
+
+00:00:09.809 --> 00:00:13.869
+No more exporting spreadsheets or
+fixing VLOOKUP formulas just to find
+
+00:00:13.909 --> 00:00:15.126
+out what's running low.
+
+00:00:15.166 --> 00:00:16.456
+But there's still a gap.
+
+00:00:16.800 --> 00:00:20.606
+Stocky can tell Sarah that the hydraulic
+oil is below its reorder point.
+
+00:00:20.646 --> 00:00:24.722
+It can tell her the quantity on
+hand, the supplier and the lead time.
+
+00:00:24.762 --> 00:00:27.109
+But Sarah still has to
+do the next part herself.
+
+00:00:27.149 --> 00:00:30.856
+She has to work out how much to
+order, find the right supplier,
+
+00:00:31.166 --> 00:00:35.038
+open Odoo, create the request for
+quotation, enter the quantity,
+
+00:00:35.246 --> 00:00:36.996
+check the price and save it.
+
+00:00:37.167 --> 00:00:41.263
+And she does that every morning For
+BrightLeaf, that adds up to around
+
+00:00:41.303 --> 00:00:42.913
+20 to 30 minutes a day.
+
+00:00:42.992 --> 00:00:45.882
+That's a lot of time spent
+clicking through the same process.
+
+00:00:45.968 --> 00:00:49.398
+So today we are going to
+take stokee one step further.
+
+00:00:49.476 --> 00:00:53.389
+Instead of waiting for Sarah to ask
+a question, stokee will wake up at 8
+
+00:00:53.429 --> 00:00:57.247
+every morning, check the products
+in Odoo, identify anything below its
+
+00:00:57.287 --> 00:01:00.577
+reorder point, and calculate
+a suggested order quantity.
+
+00:01:00.782 --> 00:01:05.018
+Then it will send an approval email,
+Sarah gets two choices, approve or
+
+00:01:05.058 --> 00:01:08.830
+reject. She can review the details
+on her phone and if she approves,
+
+00:01:08.971 --> 00:01:12.261
+Stocky creates a draft RFQ in
+Odoo for the right supplier.
+
+00:01:12.448 --> 00:01:13.858
+Notice the word, draft.
+
+00:01:14.100 --> 00:01:18.039
+We are not giving Stocky permission
+to send orders to supplier or commit
+
+00:01:18.079 --> 00:01:21.844
+the business to spending money, a
+human still makes that final decision.
+
+00:01:21.884 --> 00:01:25.845
+And that's important because the
+moment software can write to your ERP,
+
+00:01:25.885 --> 00:01:28.702
+the risk is very different from
+simply reading information.
+
+00:01:28.742 --> 00:01:32.762
+I will show you why with a story
+about an automation that ordered 10
+
+00:01:32.802 --> 00:01:35.152
+times more stock than the
+company actually needed.
+
+00:01:35.292 --> 00:01:38.812
+Then we will build three guardrails
+into Stocky to help prevent that
+
+00:01:38.852 --> 00:01:42.806
+kind of mistake. So by the end of
+this video Stocky won't just tell
+
+00:01:42.846 --> 00:01:45.379
+Sarah what's low. It will
+prepare the next step.
+
+00:01:45.419 --> 00:01:47.262
+Ask for approval and wait.
+
+00:01:47.302 --> 00:01:50.920
+Let's get into it. Before you build
+anything that can create a purchase
+
+00:01:50.960 --> 00:01:53.693
+request, there's one idea
+I want you to understand.
+
+00:01:54.303 --> 00:01:56.161
+I call it the Traffic Light Rule.
+
+00:01:56.201 --> 00:01:59.961
+It gives a simple way to think about
+what an AI agent should and should
+
+00:02:00.001 --> 00:02:01.131
+not be allowed to do.
+
+00:02:01.206 --> 00:02:05.347
+Green means read. Stocky can open
+Odoo, look at the stock levels,
+
+00:02:05.387 --> 00:02:07.217
+check prices and find suppliers.
+
+00:02:07.477 --> 00:02:09.334
+That's what we built in Video 6.
+
+00:02:09.374 --> 00:02:13.142
+If it reads something incorrectly,
+it might give Sarah a wrong answer,
+
+00:02:13.182 --> 00:02:14.906
+which is a problem we need to fix.
+
+00:02:14.946 --> 00:02:18.196
+But it hasn't spent any money
+or changed a business record.
+
+00:02:18.346 --> 00:02:21.436
+Amber means draft. This is
+where we are going today.
+
+00:02:21.511 --> 00:02:25.403
+Stocky can create a draft RFQ in
+Odoo, but that draft has not been sent
+
+00:02:25.443 --> 00:02:29.246
+to the supplier. It hasn't committed
+BrightLeaf to buying anything.
+
+00:02:29.286 --> 00:02:31.822
+Sarah can review it, edit it or delete it.
+
+00:02:31.862 --> 00:02:35.371
+So, there is a real action happening
+in the system, but there is still a
+
+00:02:35.411 --> 00:02:39.972
+human checkpoint and then there is
+red, red means commit, confirming a
+
+00:02:40.012 --> 00:02:43.496
+purchase order, sending it to
+supplier or approving a payment.
+
+00:02:43.536 --> 00:02:46.993
+Once that happens you are no
+longer just preparing paperwork,
+
+00:02:47.033 --> 00:02:48.830
+you are making a business commitment.
+
+00:02:48.870 --> 00:02:51.048
+That's a very different
+level of responsibility.
+
+00:02:51.088 --> 00:02:53.630
+Think about a new intern
+joining your procurement team.
+
+00:02:53.670 --> 00:02:55.543
+Would you let them read the stock report?
+
+00:02:55.583 --> 00:02:58.749
+Of course. Would you let them
+prepare a purchase request for you to
+
+00:02:58.789 --> 00:03:02.040
+review? Probably. Would you let
+them sign a purchase order on their
+
+00:03:02.080 --> 00:03:03.683
+first day? I don't think so.
+
+00:03:03.723 --> 00:03:06.951
+You would want to check their work
+first, that's the idea behind human
+
+00:03:06.991 --> 00:03:10.140
+in the loop. The agent prepares
+the work, but a person gives the
+
+00:03:10.180 --> 00:03:12.424
+approval. So here's our rule for Stocky.
+
+00:03:12.472 --> 00:03:16.952
+It can read, it can prepare a draft,
+but only after a human approves a
+
+00:03:16.992 --> 00:03:20.275
+request, and it never gets the
+permission to take the final red action.
+
+00:03:20.360 --> 00:03:24.230
+For this first version, we are
+deliberately keeping that boundary clear.
+
+00:03:24.800 --> 00:03:28.087
+Pause and think. Look at your own job.
+
+00:03:28.700 --> 00:03:32.398
+Name one task that is green,
+just looking, one that is amber,
+
+00:03:32.438 --> 00:03:35.975
+preparing a draft, and one
+that is red, committing money.
+
+00:03:36.587 --> 00:03:39.050
+Which one would you
+hand to an intern first?
+
+00:03:46.400 --> 00:03:49.313
+Before we build, let me
+show you where we're going.
+
+00:03:49.925 --> 00:03:52.025
+This is the finished recipe card.
+
+00:03:52.638 --> 00:03:56.010
+Don't worry about the details yet,
+just follow the story from left to
+
+00:03:56.050 --> 00:03:56.725
+right.
+
+00:03:57.914 --> 00:03:59.652
+Step one is the doorbell.
+
+00:04:00.264 --> 00:04:04.137
+Instead of Sarah typing a question,
+a clock rings the doorbell at 8am
+
+00:04:04.177 --> 00:04:05.052
+every day.
+
+00:04:06.236 --> 00:04:08.399
+Then we read every product from Odoo.
+
+00:04:09.011 --> 00:04:13.271
+That's green. We keep only the
+ones below their reorder point,
+
+00:04:13.311 --> 00:04:16.424
+and we calculate how much to
+order and what it would cost.
+
+00:04:17.630 --> 00:04:22.315
+We look up the right supplier, and
+Stocky, our AI agent, writes a short,
+
+00:04:22.355 --> 00:04:24.818
+friendly approval
+request in plain English.
+
+00:04:26.024 --> 00:04:27.184
+This diamond is Mr.
+
+00:04:27.224 --> 00:04:31.649
+Harrison's rule. Anything over
+two thousand dollars goes to him.
+
+00:04:32.261 --> 00:04:34.087
+Everything else goes to Sarah.
+
+00:04:34.699 --> 00:04:37.984
+Then the workflow literally pauses
+and waits for a human to click a
+
+00:04:38.024 --> 00:04:38.662
+button.
+
+00:04:39.866 --> 00:04:43.979
+Only if someone clicks Approve
+do we create a draft RFQ in Odoo.
+
+00:04:44.591 --> 00:04:48.929
+That's amber. And then Stocky
+confirms back by email.
+
+00:04:49.541 --> 00:04:51.091
+About a dozen blocks.
+
+00:04:51.704 --> 00:04:55.091
+No code. Let's build it from scratch.
+
+00:04:57.633 --> 00:05:01.333
+Create a new workflow and call
+it "Stocky Morning Reorder".
+
+00:05:01.946 --> 00:05:05.193
+Naming things clearly now saves you
+a headache in three months when you
+
+00:05:05.233 --> 00:05:06.958
+have fifteen workflows.
+
+00:05:08.163 --> 00:05:10.601
+Our doorbell this time
+is the Schedule Trigger.
+
+00:05:11.213 --> 00:05:14.113
+Think of it as an alarm
+clock for your recipe card.
+
+00:05:15.309 --> 00:05:17.134
+Trigger interval: Days.
+
+00:05:17.747 --> 00:05:19.884
+Days between triggers: one.
+
+00:05:20.497 --> 00:05:22.709
+Trigger at hour: 8am.
+
+00:05:23.322 --> 00:05:28.644
+Minute: zero. I'll rename it "Every
+Morning 8am" so anyone can read the
+
+00:05:28.684 --> 00:05:30.222
+canvas like a sentence.
+
+00:05:31.407 --> 00:05:33.720
+Here's a mistake I see all the time.
+
+00:05:34.332 --> 00:05:37.320
+The alarm clock needs to know
+which time zone it lives in.
+
+00:05:37.932 --> 00:05:41.405
+Click the three dots, Settings, and
+set Timezone to America/New_York,
+
+00:05:41.445 --> 00:05:45.505
+New_York because Columbus runs
+on Eastern Time, or whatever your
+
+00:05:45.545 --> 00:05:50.457
+warehouse uses. Otherwise
+8am might be 8am in London.
+
+00:05:51.657 --> 00:05:53.695
+Next, we read from Odoo.
+
+00:05:54.307 --> 00:05:57.582
+Click plus, search Odoo,
+and pick the Odoo node.
+
+00:05:58.195 --> 00:06:01.770
+You'll see your credential from
+Video 5 is already selected.
+
+00:06:02.382 --> 00:06:04.232
+That's our hotel key card.
+
+00:06:04.845 --> 00:06:07.057
+It opens only the doors we gave it.
+
+00:06:08.259 --> 00:06:10.872
+For Resource, choose Custom Resource.
+
+00:06:11.484 --> 00:06:14.609
+Then in the name box, search
+for "product dot product".
+
+00:06:15.222 --> 00:06:18.594
+Depending on your Odoo version it
+may be labelled "Product" or "Product
+
+00:06:18.634 --> 00:06:22.272
+Variant". It's the list
+of every item you stock.
+
+00:06:22.884 --> 00:06:24.584
+Operation: Get Many.
+
+00:06:25.197 --> 00:06:29.044
+And switch on Return All, so we don't
+accidentally stop at the first 50
+
+00:06:29.084 --> 00:06:29.959
+products.
+
+00:06:31.149 --> 00:06:34.462
+Now, a product in Odoo has
+more than a hundred fields.
+
+00:06:35.074 --> 00:06:39.184
+We only want five, so click Add
+option, Fields to Include, and tick
+
+00:06:39.224 --> 00:06:42.549
+these: Internal Reference,
+which is our SKU.
+
+00:06:43.162 --> 00:06:46.149
+Name. Quantity On Hand.
+
+00:06:46.762 --> 00:06:50.234
+Min, which is the reorder point from
+the reordering rule we set up in
+
+00:06:50.274 --> 00:06:54.437
+Video 2. And Cost, which is the unit cost.
+
+00:06:55.049 --> 00:06:58.547
+Asking only for what you need keeps
+things fast and keeps the agent from
+
+00:06:58.587 --> 00:06:59.912
+getting confused.
+
+00:07:01.119 --> 00:07:04.244
+Let's test it. Execute step.
+
+00:07:04.857 --> 00:07:07.969
+And there they are, ten
+products, in a nice table.
+
+00:07:08.582 --> 00:07:15.042
+Look at BL-1002, Corrugated
+Shipping Boxes: on hand 1,180, Min
+
+00:07:15.082 --> 00:07:21.504
+1,500. BL-1004, Safety Gloves: 420
+
+00:07:21.544 --> 00:07:27.979
+on hand, Min 600. BL-1005,
+Pallet Jack Wheels: 18 on
+
+00:07:28.019 --> 00:07:34.379
+hand, Min 25. And
+BL-1007, Hydraulic Oil: 31
+
+00:07:34.419 --> 00:07:38.457
+on hand, Min 40.
+Everything else is healthy.
+
+00:07:39.657 --> 00:07:42.207
+Each row is one labelled shopping list.
+
+00:07:42.820 --> 00:07:46.020
+Product name, quantity, reorder point.
+
+00:07:46.632 --> 00:07:49.645
+Exactly like the JSON we saw in Video 3.
+
+00:07:50.257 --> 00:07:52.707
+Rename this node "Get Stock from Odoo".
+
+00:07:53.320 --> 00:07:55.857
+Notice that everything so far is green.
+
+00:07:56.470 --> 00:07:57.695
+We're only looking.
+
+00:08:02.733 --> 00:08:05.781
+Now we need to throw away the healthy
+products and keep only the low
+
+00:08:05.821 --> 00:08:09.208
+ones. For that we use a Filter node.
+
+00:08:09.821 --> 00:08:13.458
+Think of it as a sieve: only the rows
+that match your rule fall through.
+
+00:08:14.655 --> 00:08:18.105
+I drag "quantity on hand" from
+the left into the first box.
+
+00:08:18.718 --> 00:08:21.118
+Operator: Number, is less than.
+
+00:08:21.730 --> 00:08:24.655
+And I drag the reorder
+point into the second box.
+
+00:08:25.268 --> 00:08:28.440
+In plain English: keep this product
+if what we have is less than the
+
+00:08:28.480 --> 00:08:33.215
+reorder point. That's the same as
+an Excel formula, equals on-hand
+
+00:08:33.255 --> 00:08:34.805
+less-than reorder-point.
+
+00:08:36.009 --> 00:08:39.934
+And one more condition: the reorder
+point must be greater than zero.
+
+00:08:40.547 --> 00:08:43.984
+That stops Stocky from ordering
+products that have no rule yet.
+
+00:08:44.597 --> 00:08:46.859
+Small safety habits like this add up.
+
+00:08:48.051 --> 00:08:52.314
+Execute. Four items kept, six discarded.
+
+00:08:52.926 --> 00:08:54.976
+Exactly the four we expected.
+
+00:08:55.589 --> 00:08:59.774
+Now, you could also use an IF node
+here, which has a true and a false
+
+00:08:59.814 --> 00:09:03.749
+exit. But we don't need to do
+anything with the healthy products,
+
+00:09:03.789 --> 00:09:05.364
+so a Filter is simpler.
+
+00:09:06.549 --> 00:09:11.347
+Next, the maths. We use an Edit
+Fields node and call it "Calculate
+
+00:09:11.387 --> 00:09:15.299
+Order". It's like adding new
+columns to a spreadsheet.
+
+00:09:15.912 --> 00:09:19.234
+And switch on "Include Other Input
+Fields" so we keep the product name
+
+00:09:19.274 --> 00:09:21.812
+and SKU alongside our new columns.
+
+00:09:23.007 --> 00:09:26.745
+Let me explain our ordering rule,
+because it's deliberately simple.
+
+00:09:27.357 --> 00:09:32.032
+Suggested order equals reorder point
+times two, minus what's on hand.
+
+00:09:32.645 --> 00:09:36.145
+Think of it as "fill the shelf back
+up to twice the reorder point."
+
+00:09:36.757 --> 00:09:40.407
+For Pallet Jack Wheels,
+the reorder point is 25.
+
+00:09:41.020 --> 00:09:44.470
+Twice that is 50. We have 18.
+
+00:09:45.082 --> 00:09:48.132
+So we order 32. That's it.
+
+00:09:48.745 --> 00:09:54.905
+Is it perfect? No. It ignores pack
+sizes, minimum order quantities and
+
+00:09:54.945 --> 00:09:59.605
+seasonal demand. But it's predictable,
+and in week one, predictable
+
+00:09:59.645 --> 00:10:04.095
+beats clever. You can swap in
+your own company's formula later.
+
+00:10:05.289 --> 00:10:10.202
+Add a field. Name it suggested
+underscore qty, type Number.
+
+00:10:10.814 --> 00:10:13.264
+In the value box I'm typing a formula.
+
+00:10:13.877 --> 00:10:18.199
+It looks technical, but read it
+out loud: reorder point, times two,
+
+00:10:18.239 --> 00:10:20.039
+minus quantity on hand.
+
+00:10:20.652 --> 00:10:24.924
+The curly brackets just tell n8n
+"this is a formula, not plain text",
+
+00:10:24.964 --> 00:10:26.914
+like the equals sign in Excel.
+
+00:10:27.527 --> 00:10:29.914
+You can copy it from the activity file.
+
+00:10:31.107 --> 00:10:33.707
+Second field: order underscore value.
+
+00:10:34.320 --> 00:10:37.320
+That's the suggested
+quantity times the unit cost.
+
+00:10:37.932 --> 00:10:38.695
+The money.
+
+00:10:39.885 --> 00:10:46.270
+Execute. Shipping boxes: 1,500
+times two is 3,000, minus
+
+00:10:46.310 --> 00:10:52.408
+1,180, so 1,820 boxes at 85 cents, one
+
+00:10:52.448 --> 00:10:55.073
+thousand five hundred
+and forty-seven dollars.
+
+00:10:55.685 --> 00:11:02.120
+Safety gloves: 1,200 minus
+420 is 780 pairs, one thousand
+
+00:11:02.160 --> 00:11:04.148
+eight hundred and seventy-two dollars.
+
+00:11:04.760 --> 00:11:09.170
+Pallet Jack Wheels: 32 sets, one
+thousand two hundred and sixteen
+
+00:11:09.210 --> 00:11:15.620
+dollars. And Hydraulic Oil: 40
+times two is 80, minus 31, so 49
+
+00:11:15.660 --> 00:11:19.545
+drums at 54 dollars, that's two
+thousand six hundred and forty-six
+
+00:11:19.585 --> 00:11:23.085
+dollars. Check my maths with a calculator.
+
+00:11:23.698 --> 00:11:27.373
+You should always be able to check
+an agent's maths with a calculator.
+
+00:11:28.575 --> 00:11:33.135
+Pause and think. The Hydraulic Oil
+order is two thousand six hundred and
+
+00:11:33.175 --> 00:11:38.063
+forty-six dollars. Who at BrightLeaf
+should approve that, and why?
+
+00:11:38.675 --> 00:11:40.975
+Pause and decide before I show you.
+
+00:11:47.647 --> 00:11:50.890
+Before we connect Stocky to the
+approval emails, I want to explain why
+
+00:11:50.930 --> 00:11:53.042
+we are being so careful
+with this workflow.
+
+00:11:53.082 --> 00:11:54.353
+Let me tell you a story.
+
+00:11:54.393 --> 00:11:58.113
+It's a composite based on a situations
+I have heard from procurement
+
+00:11:58.153 --> 00:12:01.125
+teams, but every part of
+it happened somewhere.
+
+00:12:01.165 --> 00:12:04.345
+Imagine a packaging distributor
+very similar to BrightLeaf.
+
+00:12:04.408 --> 00:12:07.085
+They build an automation that
+checks stock every night.
+
+00:12:07.125 --> 00:12:10.527
+Whenever something falls below its
+reorder point, the system creates a
+
+00:12:10.567 --> 00:12:13.197
+purchase order and sends it
+straight to the supplier.
+
+00:12:13.258 --> 00:12:17.628
+No approval, no one checks it, the
+whole thing is done automatically.
+
+00:12:17.786 --> 00:12:21.473
+For the first three months everything
+works beautifully, the team loves
+
+00:12:21.537 --> 00:12:25.241
+it, orders go out on time and people
+don't have to spend their mornings
+
+00:12:25.281 --> 00:12:26.329
+doing repetitive work.
+
+00:12:26.369 --> 00:12:27.939
+Then one small thing changes.
+
+00:12:28.233 --> 00:12:31.803
+Someone in the warehouse update the
+unit of measure for safety gloves.
+
+00:12:32.029 --> 00:12:34.419
+Previously, the system
+counted individual pairs.
+
+00:12:34.570 --> 00:12:36.260
+Now it counts pack of 10.
+
+00:12:36.404 --> 00:12:37.774
+Nobody tells the automation.
+
+00:12:37.950 --> 00:12:40.971
+That night, the system
+calculate that it needs 600.
+
+00:12:41.011 --> 00:12:43.701
+It still think the number means 600 pairs.
+
+00:12:43.816 --> 00:12:46.866
+But Odoo now interprets
+the quantity as 600 packs?
+
+00:12:46.983 --> 00:12:50.986
+That's 6000 pair of gloves, 10
+times more than the company actually
+
+00:12:51.026 --> 00:12:56.844
+needed. The value jumps
+from about $1440 to $14400.
+
+00:12:57.169 --> 00:13:00.479
+And because the automation has
+permission to confirm and send orders,
+
+00:13:00.521 --> 00:13:03.363
+the purchase order goes
+out on Friday at 11pm.
+
+00:13:03.403 --> 00:13:04.915
+The supplier ships on Monday.
+
+00:13:04.955 --> 00:13:08.325
+Now the warehouse has far
+more stock than it can store.
+
+00:13:08.416 --> 00:13:12.806
+Returning it means a 20% restocking
+fee and the finance director has to
+
+00:13:12.846 --> 00:13:15.105
+spend a week explaining what happens.
+
+00:13:15.145 --> 00:13:16.487
+Here's the important part.
+
+00:13:16.527 --> 00:13:18.417
+The automation didn't malfunction.
+
+00:13:18.511 --> 00:13:20.701
+It followed the instruction
+it had been given.
+
+00:13:20.883 --> 00:13:24.543
+The problem was that nobody had put
+the right safety checks around it.
+
+00:13:24.583 --> 00:13:27.243
+We could have prevented
+this with three guardrails.
+
+00:13:27.533 --> 00:13:30.787
+First, a human approval
+before anything is sent out.
+
+00:13:30.827 --> 00:13:32.420
+Second, an approval limit.
+
+00:13:32.460 --> 00:13:36.669
+If an order is above a certain value,
+it goes to a more senior person.
+
+00:13:36.709 --> 00:13:38.388
+At BrightLeaf, that's Mr.
+
+00:13:38.428 --> 00:13:40.408
+Harrison for anything over $2,000.
+
+00:13:40.744 --> 00:13:42.530
+And third, a sanity check.
+
+00:13:42.570 --> 00:13:46.675
+If an order quantity or value looks
+unusually large, Stocky should flag
+
+00:13:46.715 --> 00:13:48.477
+it instead of quietly carrying on.
+
+00:13:48.517 --> 00:13:51.128
+Those are the three protections
+we are going to build today.
+
+00:13:51.168 --> 00:13:53.640
+The approval email is the first, Mr.
+
+00:13:53.680 --> 00:13:57.565
+Harrison's $2,000 rule is the second,
+and the sanity check in Stocky's
+
+00:13:57.605 --> 00:13:58.759
+instructions is the third.
+
+00:13:58.906 --> 00:14:02.786
+The goal is not to make the agent
+clever enough to never make a mistake.
+
+00:14:02.826 --> 00:14:06.696
+The goal is to make sure one
+mistake can't turn into an expensive
+
+00:14:06.766 --> 00:14:07.216
+purchase.
+
+00:14:08.200 --> 00:14:12.485
+To create an RFQ, Odoo needs to know
+which supplier, and it identifies
+
+00:14:12.525 --> 00:14:15.663
+suppliers by a number, like
+an employee badge number.
+
+00:14:16.275 --> 00:14:18.875
+Here's how to find it, no tech needed.
+
+00:14:19.488 --> 00:14:23.863
+Open Contacts, click Global Lift
+Parts, and look at the address bar.
+
+00:14:24.475 --> 00:14:28.350
+The number at the end, 12 in
+my case, is the vendor ID.
+
+00:14:28.963 --> 00:14:31.475
+Yours will be different, and that's fine.
+
+00:14:32.674 --> 00:14:36.349
+I've added a small tab to our
+Google Sheet database from Video 4.
+
+00:14:36.962 --> 00:14:38.537
+It's called Supplier Map.
+
+00:14:39.149 --> 00:14:43.799
+Three columns: SKU, Supplier,
+and the Odoo Vendor ID.
+
+00:14:44.412 --> 00:14:46.562
+Ten rows, typed once.
+
+00:14:47.174 --> 00:14:48.862
+It took me five minutes.
+
+00:14:49.474 --> 00:14:52.124
+This is our "who do we buy
+this from" lookup table.
+
+00:14:53.332 --> 00:14:57.807
+In n8n, add a Google Sheets node,
+and choose "Get rows in sheet".
+
+00:14:58.420 --> 00:15:01.445
+Pick our BrightLeaf document
+and the Supplier Map tab.
+
+00:15:02.057 --> 00:15:06.967
+Under Filters, choose the column SKU,
+and for the value, drag in the SKU
+
+00:15:07.007 --> 00:15:11.592
+from the left. So for each low
+product, n8n looks up its row,
+
+00:15:11.632 --> 00:15:13.257
+exactly like a VLOOKUP.
+
+00:15:14.446 --> 00:15:17.684
+Execute. Four suppliers found.
+
+00:15:18.296 --> 00:15:19.159
+Lovely.
+
+00:15:20.344 --> 00:15:22.257
+Now Stocky joins the party.
+
+00:15:22.869 --> 00:15:26.854
+Add an AI Agent node, call it "Stocky
+Writes Request", and plug in the
+
+00:15:26.894 --> 00:15:30.919
+Claude chat model, the intern's
+brain, just like in Video 6.
+
+00:15:31.532 --> 00:15:35.254
+This time there's no chat box, so
+set "Source for Prompt" to "Define
+
+00:15:35.294 --> 00:15:35.994
+below".
+
+00:15:37.186 --> 00:15:41.109
+In the prompt, I write a short brief
+and drag in the facts: product,
+
+00:15:41.149 --> 00:15:46.959
+SKU, on hand, reorder point, suggested
+quantity, unit cost, order value
+
+00:15:46.999 --> 00:15:51.459
+and supplier. To grab values from
+earlier steps, scroll up in the left
+
+00:15:51.499 --> 00:15:55.236
+panel to "Calculate Order" or "Find
+Supplier" and just drag them in.
+
+00:15:56.428 --> 00:15:58.853
+And in the system message, the rulebook.
+
+00:15:59.466 --> 00:16:03.041
+You are Stocky. Keep it to five sentences.
+
+00:16:03.653 --> 00:16:05.440
+Start with "Approval needed".
+
+00:16:06.053 --> 00:16:10.903
+Explain why. And here's guardrail
+three, the sanity check.
+
+00:16:11.516 --> 00:16:15.088
+If the quantity is more than three
+times the reorder point, or the value
+
+00:16:15.128 --> 00:16:18.551
+is over five thousand dollars, start
+with "CHECK THIS FIRST" and say
+
+00:16:18.591 --> 00:16:22.666
+what looks odd. That alone would
+have caught the glove disaster.
+
+00:16:23.278 --> 00:16:26.016
+Last line: never say the order is placed.
+
+00:16:27.214 --> 00:16:31.662
+Look at that. Clear, polite, and
+it even worked out that this order
+
+00:16:31.702 --> 00:16:33.989
+brings the oil back up to eighty drums.
+
+00:16:34.602 --> 00:16:38.287
+That's the agent part: the formula
+did the maths, and the brain did the
+
+00:16:38.327 --> 00:16:39.264
+explaining.
+
+00:16:41.800 --> 00:16:43.738
+Now, guardrail two.
+
+00:16:44.350 --> 00:16:47.413
+Add an IF node and call it
+"Over two thousand dollars?".
+
+00:16:48.025 --> 00:16:51.685
+Drag in order value from the Calculate
+Order step, "is greater than",
+
+00:16:51.725 --> 00:16:55.400
+two thousand. This diamond has two exits.
+
+00:16:56.013 --> 00:16:57.948
+True means "big order, go to Mr.
+
+00:16:57.988 --> 00:17:02.125
+Harrison". False means "Sarah
+can approve this herself".
+
+00:17:02.738 --> 00:17:06.488
+This is BrightLeaf's real approval
+policy, just written as a block.
+
+00:17:07.690 --> 00:17:11.638
+From the true exit, add a Gmail
+node and choose this special action:
+
+00:17:11.678 --> 00:17:13.903
+"Send message and wait for response".
+
+00:17:14.515 --> 00:17:16.778
+This is human-in-the-loop in one block.
+
+00:17:17.390 --> 00:17:21.300
+The email goes out, and the whole
+workflow pauses, like a check sitting
+
+00:17:21.340 --> 00:17:24.403
+on the manager's desk, until
+somebody clicks a button.
+
+00:17:25.588 --> 00:17:30.523
+To: Mr. Harrison. Subject: "Approval
+needed", plus the product and
+
+00:17:30.563 --> 00:17:34.713
+value. Message: drag in
+the text Stocky just wrote.
+
+00:17:35.326 --> 00:17:37.313
+Response type: Approval.
+
+00:17:37.926 --> 00:17:40.726
+Type of approval: Approve and Disapprove.
+
+00:17:41.338 --> 00:17:44.863
+I'll label the buttons "Approve
+draft RFQ" and "Reject".
+
+00:17:45.476 --> 00:17:47.726
+Notice the word "draft" on the button.
+
+00:17:48.338 --> 00:17:52.048
+Words matter. Nobody should think
+they're spending money with this
+
+00:17:52.088 --> 00:17:52.763
+click.
+
+00:17:53.950 --> 00:17:57.388
+Then one more option:
+Limit Wait Time, one day.
+
+00:17:58.000 --> 00:18:01.913
+If nobody answers in 24
+hours, the request expires.
+
+00:18:02.525 --> 00:18:05.375
+In procurement, silence
+should never mean yes.
+
+00:18:06.568 --> 00:18:10.478
+Duplicate that node, connect the
+copy to the false exit, call it "Ask
+
+00:18:10.518 --> 00:18:12.943
+Sarah", and change the email address.
+
+00:18:13.556 --> 00:18:15.856
+Same email, different approver.
+
+00:18:17.050 --> 00:18:18.575
+Let's run the whole thing.
+
+00:18:19.188 --> 00:18:22.663
+Execute workflow. Watch the canvas.
+
+00:18:23.275 --> 00:18:27.363
+Green ticks march along, and then
+the email nodes say "waiting".
+
+00:18:27.975 --> 00:18:30.775
+The recipe is paused, waiting for people.
+
+00:18:31.972 --> 00:18:34.110
+Here's Mr. Harrison's inbox.
+
+00:18:34.722 --> 00:18:38.220
+The Hydraulic Oil request, two
+thousand six hundred and forty-six
+
+00:18:38.260 --> 00:18:41.710
+dollars, with Stocky's
+explanation and two big buttons.
+
+00:18:42.322 --> 00:18:46.135
+He reads it in ten seconds and
+clicks "Approve draft RFQ".
+
+00:18:47.326 --> 00:18:49.289
+Sarah got three emails.
+
+00:18:49.901 --> 00:18:53.589
+Shipping boxes and Pallet Jack
+Wheels: she approves both.
+
+00:18:54.201 --> 00:18:56.426
+Safety gloves: she rejects.
+
+00:18:57.039 --> 00:19:01.786
+Why? Because she knows there are
+500 pairs arriving from SafeHands on
+
+00:19:01.826 --> 00:19:03.626
+Thursday on an open order.
+
+00:19:04.239 --> 00:19:05.764
+Stocky didn't know that.
+
+00:19:06.376 --> 00:19:09.739
+This, right here, is why
+the human stays in the loop.
+
+00:19:10.351 --> 00:19:12.689
+Sarah knows things the system doesn't.
+
+00:19:15.233 --> 00:19:20.443
+Back in n8n. Both email nodes now
+connect into one IF node called
+
+00:19:20.483 --> 00:19:24.918
+"Approved?". When someone clicks
+a button, n8n receives a little
+
+00:19:24.958 --> 00:19:29.133
+labelled shopping list that says
+approved: true or approved: false.
+
+00:19:29.746 --> 00:19:31.958
+Our condition: approved is true.
+
+00:19:32.571 --> 00:19:36.658
+Rejected or expired requests go
+out the false exit and simply stop.
+
+00:19:37.271 --> 00:19:39.633
+Next video, we'll log those too.
+
+00:19:40.835 --> 00:19:43.398
+Now, finally, the amber step.
+
+00:19:44.010 --> 00:19:47.908
+Add an Odoo node, action "Create a
+custom resource", and pick Purchase
+
+00:19:47.948 --> 00:19:53.148
+Order. In Odoo, a purchase order
+and an RFQ are the same form.
+
+00:19:53.760 --> 00:19:57.683
+It's called an RFQ while it's a draft,
+and becomes a purchase order only
+
+00:19:57.723 --> 00:19:59.598
+when a human clicks Confirm.
+
+00:20:00.210 --> 00:20:05.583
+Two fields. Vendor, which Odoo calls
+partner underscore id: drag in the
+
+00:20:05.623 --> 00:20:08.198
+Odoo Vendor ID from "Find Supplier".
+
+00:20:08.810 --> 00:20:13.083
+And Source Document, called origin,
+where I type "Stocky, approved by
+
+00:20:13.123 --> 00:20:16.160
+email". That's our paper trail.
+
+00:20:16.773 --> 00:20:19.935
+Anyone opening this RFQ will
+know where it came from.
+
+00:20:21.125 --> 00:20:24.310
+A purchase order is like a paper
+form with a header, who we're buying
+
+00:20:24.350 --> 00:20:26.775
+from, and lines, what we're buying.
+
+00:20:27.388 --> 00:20:29.113
+The first node made the header.
+
+00:20:29.725 --> 00:20:31.988
+This second Odoo node adds the line.
+
+00:20:32.600 --> 00:20:34.313
+Pick Purchase Order Line.
+
+00:20:34.925 --> 00:20:37.875
+Order ID is the number
+Odoo just gave us back.
+
+00:20:38.488 --> 00:20:41.163
+Product ID comes from
+"Get Stock from Odoo".
+
+00:20:41.775 --> 00:20:44.563
+And product quantity is
+our suggested quantity.
+
+00:20:45.175 --> 00:20:47.775
+Odoo fills in the vendor price by itself.
+
+00:20:48.983 --> 00:20:52.133
+Last block: a confirmation
+email back to Sarah.
+
+00:20:52.746 --> 00:20:57.808
+"Done. Draft RFQ created for this
+quantity, from this supplier.
+
+00:20:58.421 --> 00:21:02.558
+It's a draft. Review it in
+Odoo and send it yourself."
+
+00:21:03.171 --> 00:21:05.333
+Stocky always closes the loop.
+
+00:21:06.521 --> 00:21:10.759
+Let's check Odoo. Purchase,
+Requests for Quotation.
+
+00:21:11.371 --> 00:21:16.409
+There they are. PackRight, 1,820 boxes.
+
+00:21:17.021 --> 00:21:20.359
+Global Lift Parts, 32 Pallet Jack Wheels.
+
+00:21:20.971 --> 00:21:24.769
+Gulf Lubricants, 49 drums of
+hydraulic oil, the one Mr.
+
+00:21:24.809 --> 00:21:28.784
+Harrison approved. Status: RFQ.
+
+00:21:29.396 --> 00:21:32.396
+Not confirmed. Not sent.
+
+00:21:33.009 --> 00:21:36.396
+Source document: "Stocky,
+approved by email".
+
+00:21:37.009 --> 00:21:40.046
+And no safety gloves,
+because Sarah said no.
+
+00:21:41.243 --> 00:21:43.381
+And see this "Confirm Order" button?
+
+00:21:43.993 --> 00:21:47.368
+That's red. That stays Sarah's job.
+
+00:21:47.981 --> 00:21:50.606
+Stocky prepares, Sarah signs.
+
+00:21:51.218 --> 00:21:54.541
+What used to take her twenty-five
+minutes every morning now takes about
+
+00:21:54.581 --> 00:21:56.656
+forty seconds of reading and clicking.
+
+00:21:57.845 --> 00:22:01.205
+Last thing: switch the workflow
+on with the Active toggle, or the
+
+00:22:01.245 --> 00:22:03.983
+Publish button in newer versions of n8n.
+
+00:22:04.595 --> 00:22:08.145
+From tomorrow, 8am, it runs by itself.
+
+00:22:10.900 --> 00:22:15.240
+Now that Stocky can prepare draft
+RFQs, there are few mistakes I really
+
+00:22:15.280 --> 00:22:19.214
+want you to avoid. The first one
+is giving it permission to confirm
+
+00:22:19.254 --> 00:22:20.594
+purchase orders too early.
+
+00:22:20.634 --> 00:22:24.141
+I know it's tempting, the workflow
+runs, the numbers look right,
+
+00:22:24.181 --> 00:22:27.713
+and you start thinking why not let
+it do the whole thing automatically.
+
+00:22:27.933 --> 00:22:31.383
+Don't do that in week one, keep the
+human approval step in place for at
+
+00:22:31.423 --> 00:22:34.561
+least a month. Track
+how often Sarah or Mr.
+
+00:22:34.601 --> 00:22:36.140
+Harrison rejects your request.
+
+00:22:36.180 --> 00:22:39.739
+If they are rejecting one out of
+every five, your rules clearly need
+
+00:22:39.779 --> 00:22:43.622
+more work. The second mistake is
+looking only at current stock and
+
+00:22:43.662 --> 00:22:45.397
+forgetting what's already on the way.
+
+00:22:45.437 --> 00:22:49.752
+Our formula uses quantity on hand,
+but Sarah rejected the safety-glove
+
+00:22:49.792 --> 00:22:53.850
+request because 500 pairs were
+already arriving from SafeHands on
+
+00:22:53.890 --> 00:22:56.802
+Thursday. Stocky didn't know
+about that incoming order.
+
+00:22:56.914 --> 00:23:00.414
+Once you are comfortable with the
+workflow, you can improve it by using
+
+00:23:00.454 --> 00:23:04.129
+Odoo's forecasted quantity
+instead of quantity on hand.
+
+00:23:04.313 --> 00:23:06.743
+That included open
+purchase orders as well.
+
+00:23:07.093 --> 00:23:11.059
+Third, don't give the Odoo Credential
+more permission than Stocky needs.
+
+00:23:11.099 --> 00:23:14.721
+It should be able to create draft
+RFQs but it should not be able to
+
+00:23:14.761 --> 00:23:16.390
+approve them or post bills.
+
+00:23:16.430 --> 00:23:20.167
+Think back to your hotel key card
+example, the key should open only the
+
+00:23:20.207 --> 00:23:22.097
+doors the person actually needs.
+
+00:23:22.267 --> 00:23:25.262
+And the fourth mistake is
+sending vague approval emails.
+
+00:23:25.302 --> 00:23:29.625
+If Sarah receives an email that just
+says "Stoke is low, approve this
+
+00:23:29.665 --> 00:23:32.798
+order", that's not enough
+information to make a good decision.
+
+00:23:33.000 --> 00:23:37.762
+Show the quantity, the price, the
+supplier and the reason for request.
+
+00:23:37.802 --> 00:23:41.522
+Make the important details easy to
+check before anyone clicks "Approve".
+
+00:23:41.830 --> 00:23:44.920
+Those four habits will make
+your first version much safer.
+
+00:23:45.023 --> 00:23:47.993
+And before you build something
+like this at your own company,
+
+00:23:48.098 --> 00:23:51.399
+make sure you know the approval
+limit and who is authorized to sign
+
+00:23:51.439 --> 00:23:53.219
+above it. Don't guess that part.
+
+00:23:53.833 --> 00:23:58.231
+Pause and think. What is your
+company's approval limit, and who signs
+
+00:23:58.271 --> 00:24:02.331
+above it? If you don't know, that's
+your first question to ask on
+
+00:24:02.371 --> 00:24:03.146
+Monday.
+
+00:24:09.645 --> 00:24:12.285
+So, look at how far we
+have brought Stocky.
+
+00:24:12.337 --> 00:24:15.366
+It started as an agent that
+could read information from Odoo.
+
+00:24:15.406 --> 00:24:18.774
+Now it can check stock every
+morning, calculate suggested order
+
+00:24:18.824 --> 00:24:22.301
+quantities, find the right
+supplier, and prepare a draft RFQ.
+
+00:24:22.600 --> 00:24:24.990
+But it doesn't send that order on its own.
+
+00:24:25.136 --> 00:24:27.515
+It asks the right person
+to review it first.
+
+00:24:27.555 --> 00:24:29.462
+That's an important change in this video.
+
+00:24:29.502 --> 00:24:32.272
+There are three ideas I
+want you to take away.
+
+00:24:32.433 --> 00:24:37.738
+first remember the traffic light rule
+reading is green drafting is amber
+
+00:24:37.788 --> 00:24:42.108
+and committing is red Stocky can
+work in green and amber but the final
+
+00:24:42.148 --> 00:24:46.843
+red action stays with a human Second,
+human approval doesn't need to be
+
+00:24:46.953 --> 00:24:51.179
+complicated. In n8n, the 'send message
+and wait for response' step lets
+
+00:24:51.219 --> 00:24:55.185
+the workflow send an approval
+email, pause and continue only when
+
+00:24:55.225 --> 00:24:59.449
+someone responds. And third,
+guardrails matter more than making the
+
+00:24:59.489 --> 00:25:04.135
+agent look clever. We added a simple
+order formula, a $2,000 approval
+
+00:25:04.175 --> 00:25:08.176
+threshold for Mr. Harrison and a
+sanity check for unusually large
+
+00:25:08.216 --> 00:25:09.246
+quantities or value.
+
+00:25:09.565 --> 00:25:12.135
+Now there are two activities for you.
+
+00:25:12.248 --> 00:25:16.361
+First open the V07 Activity:
+reorder simulator spreadsheet.
+
+00:25:16.401 --> 00:25:20.311
+You will play both Stocky and Sarah
+through a morning reorder section.
+
+00:25:20.426 --> 00:25:24.796
+There are 10 SKUs, the formulas are
+already built and you will decide
+
+00:25:24.906 --> 00:25:27.516
+whether each request should
+be approved or rejected.
+
+00:25:27.700 --> 00:25:31.300
+There is also a tab where you can
+recreate the safety glove ordering
+
+00:25:31.340 --> 00:25:34.261
+mistake and see whether the
+sanity check catches it.
+
+00:25:34.367 --> 00:25:39.307
+Second, open the V07 Activity:
+approval rules designer document.
+
+00:25:39.347 --> 00:25:43.804
+Use it to define what's green,
+amber, and red at your own company,
+
+00:25:43.844 --> 00:25:47.574
+and write down who has the authority
+to approve each type of action.
+
+00:25:47.626 --> 00:25:50.958
+That document will become the part
+of the rulebook of your own agent.
+
+00:25:50.998 --> 00:25:55.071
+Once you have finished, take the
+video 7 quiz, and in the next video,
+
+00:25:55.161 --> 00:25:57.221
+we are going to look beyond the ERP.
+
+00:25:57.634 --> 00:26:01.495
+Stocky currently sees what's happening
+inside BrightLeaf, but the supply
+
+00:26:01.535 --> 00:26:05.135
+chain decisions are also affected
+by things happening outside the
+
+00:26:05.175 --> 00:26:09.510
+business, severe weather near a
+supplier, public holidays that affect
+
+00:26:09.560 --> 00:26:12.087
+production, or exchange
+rates changing overnight.
+
+00:26:12.140 --> 00:26:16.747
+In video 8, we will connect Stocky
+to weather, currency and holiday APIs
+
+00:26:16.787 --> 00:26:20.554
+and use that information to
+build a supplier risk score.
+
+00:26:20.594 --> 00:26:24.169
+So, Stocky won't just tell Sarah
+what's happening inside the warehouse.
+
+00:26:24.209 --> 00:26:27.255
+It will start helping her
+understand what might happen next.
+
+00:26:27.295 --> 00:26:28.885
+I will see you in video 8.

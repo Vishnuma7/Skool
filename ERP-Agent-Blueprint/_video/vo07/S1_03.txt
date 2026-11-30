@@ -1,0 +1,1 @@
+Then we read every product from Odoo. That's green. We keep only the ones below their reorder point, and we calculate how much to order and what it would cost.

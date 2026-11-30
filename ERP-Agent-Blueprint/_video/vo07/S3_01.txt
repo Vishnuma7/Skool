@@ -1,0 +1,1 @@
+Now we need to throw away the healthy products and keep only the low ones. For that we use a Filter node. Think of it as a sieve: only the rows that match your rule fall through.

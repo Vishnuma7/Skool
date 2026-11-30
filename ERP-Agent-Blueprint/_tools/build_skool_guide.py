@@ -312,6 +312,104 @@ def lesson4():
     return ''.join(out)
 
 
+def lesson5():
+    L = 'LESSON 5'
+    out = [skool_page(1, 5, L, 'Watch: Your No-Code Toolkit',
+        [('Video', 'Already uploaded. Just paste the title and text below.')],
+        p('Monday, 8:10 at BrightLeaf: three suppliers to chase, Mr. Harrison\'s report due at 11:00 and the pallet jack wheels almost gone. Videos 1-4 were about understanding. Now we build. In this lesson Stocky the intern gets a desk (n8n), a brain (Claude, through an API key) and a safe place for the keys, and writes its first supplier email.')
+        + h('In this video, you\'ll see:')
+        + ul(['n8n explained as a recipe card: triggers, nodes, connections and executions',
+              'Why an API key is a hotel key card, and the three places a key must never go',
+              'Getting a Claude API key, with a spending safety rail (prepaid credit, auto reload off, a monthly limit)',
+              'What AI really costs: tokens, and why a supplier email costs a fraction of a cent',
+              'A hello-world workflow: an AI Agent writes a polite follow-up email for PO P00027',
+              'Creating the Odoo API key and the n8n Odoo credential, ready for Video 6'])
+        + h('Key takeaways')
+        + ol(['n8n is a recipe card: trigger, nodes, connections, executions.', 'Keys live only in n8n Credentials, with a spending safety rail.', 'AI is cheap when you brief it well.'])),
+        skool_page(2, 5, L, 'Slides & Notes',
+        [('File', 'Attach <code>Video_05/V05_Slides.pdf</code> · Label: <b>Lesson 5 Slides (PDF)</b>')],
+        p('Download the slides to review the lesson at your own pace.')
+        + h('Key terms')
+        + ul(['<b>Trigger</b>: the doorbell that starts a workflow (manual, chat message, schedule or webhook).',
+              '<b>Node</b>: one step, one Lego block on the recipe card.',
+              '<b>Connection</b>: the "and then" arrow. A node with no connection never runs.',
+              '<b>Execution</b>: one run, saved in the Executions tab (your logbook).',
+              '<b>API key</b>: a hotel key card. Store it only in <b>n8n Credentials</b>, never in chats, sheets, emails or screenshots.',
+              '<b>Token</b>: how AI is billed. 1,000 tokens is about 750 words.',
+              '<b>System message vs user message</b>: the job description (stays the same) vs today\'s task (changes every run).'])
+        + h('Your spending safety rail')
+        + ol(['Prepaid credits (start with the minimum)', 'Auto reload OFF', 'A monthly spending limit plus an email alert'])),
+        skool_page(3, 5, L, 'Activity: Toolkit Setup',
+        [('File', 'Attach <code>Video_05/V05_Activity_Toolkit_Setup.xlsx</code> · Label: <b>Activity: Toolkit Setup (Excel)</b>')],
+        p('<b>Time:</b> 25-35 minutes · Works in Excel or Google Sheets.')
+        + h('Step by step')
+        + ol(['Read the <b>Instructions</b> sheet. Yellow cells are for you; blue cells are formulas.',
+              '<b>Setup Checklist</b>: work through every setup step from the video and set each Status (Not started / In progress / Done / Stuck). The progress bar updates itself.',
+              '<b>Credentials Safety Log</b>: record each key you created (Anthropic or OpenAI, and Odoo). Write <i>where</i> it lives (the n8n credential name) and when to renew it, never the key itself.',
+              '<b>Cost Estimator</b>: change the yellow cells to estimate the monthly AI cost, first for BrightLeaf, then in the <b>My Company</b> column for your own team.'])
+        + p('<b>Golden rule:</b> never type or paste a real API key anywhere in this workbook.')
+        + p('<b>You\'re done when:</b> you have a "V05 Hello World" workflow that writes a supplier email, two saved credentials (Anthropic and Odoo), a spending limit set, and a monthly cost estimate for your own company.')),
+        kc(5, 'Lesson 6'),
+        skool_page(5, 5, L, 'Share Your Result', [('Nothing to attach', '—')],
+        p('Head to the <b>Community</b> tab and post:')
+        + ul(['A screenshot of your <b>hello-world email</b> (the AI Agent output)', 'Your <b>monthly cost estimate</b> from the Cost Estimator, and how many hours a week you think it could save', 'Which trigger you\'d use first for your own weekly task: manual, chat, schedule or webhook'])
+        + p('<b>Never post an API key</b>, not even in a screenshot. Check your image before you share it.'))]
+    return ''.join(out)
+
+
+def lesson6():
+    L = 'LESSON 6'
+    out = [skool_page(1, 5, L, 'Watch: Your First Agent',
+        [('Video', 'Upload <code>Final_4K/V06_Final_4K.mp4</code> with the ▶ (video) button. Captions are already in the video.')],
+        p('Every morning Sarah exports stock from Odoo, opens last week\'s Excel, runs a VLOOKUP, colours the red rows and emails Tom: about 40 minutes a day. Today she types one question, "What\'s running low?", and gets the answer in about 10 seconds. In this lesson you\'ll build Stocky v1, a read-only agent that answers stock questions from live Odoo data, and learn how to stop it from making things up.')
+        + h('In this video, you\'ll see:')
+        + ul(['Building Stocky v1 in n8n: Chat Trigger, AI Agent, Claude, Simple Memory and three Odoo tools',
+              'Why a brain without tools is just a chatbot',
+              'Setting up the Odoo tools, and why you give the intern the page, not the binder',
+              'The prompt anatomy: Role, Goal, Tools, Rules, Output format',
+              'Live answers: what\'s running low, supplier lead times and a follow-up question',
+              'Watching the agent think in the Logs panel and the Executions tab',
+              'Catching a hallucination with trap questions, and fixing it with the prompt'])
+        + h('Key takeaways')
+        + ol(['Agent = brain + tools + instructions, with clear tool names, descriptions and fields.', 'Prompt anatomy: Role, Goal, Tools, Rules, Output format.', 'Trust but verify: logs, ERP checks and trap questions.'])),
+        skool_page(2, 5, L, 'Slides & Notes',
+        [('File', 'Attach <code>Video_06/V06_Slides.pdf</code> · Label: <b>Lesson 6 Slides (PDF)</b>')],
+        p('Download the slides to review the lesson at your own pace.')
+        + h('Stocky\'s three tools')
+        + ul(['<b>get_products_and_stock</b>: SKU, name, quantity on hand and unit cost (product.product).',
+              '<b>get_reorder_rules</b>: reorder point and maximum quantity (stock.warehouse.orderpoint).',
+              '<b>get_supplier_info</b>: vendor, price, minimum order quantity and lead time (product.supplierinfo). In Odoo, <b>delay</b> means the lead time in days, not "late".'])
+        + h('Key terms')
+        + ul(['<b>Simple Memory</b>: the intern\'s notepad. It remembers the last 10 messages of this conversation, not forever.',
+              '<b>Fields to Include</b>: only the fields the job needs. Fewer fields = lower cost, faster answers, less confusion.',
+              '<b>System prompt</b>: the job description: Role, Goal, Tools, Rules, Output format.',
+              '<b>Running low</b>: on hand at or below the reorder point. <b>Watch list</b>: above it by 15% or less.',
+              '<b>Hallucination</b>: a confident, plausible answer that isn\'t based on real data.'])),
+        skool_page(3, 5, L, 'Activity: Prompt Builder & Test Bank',
+        [('File 1', 'Attach <code>Video_06/V06_Activity_Stocky_Prompt_Builder.docx</code> · Label: <b>Activity 1: Stocky Prompt Builder (Word)</b>'),
+         ('File 2', 'Attach <code>Video_06/V06_Activity_Test_Question_Bank.xlsx</code> · Label: <b>Activity 2: Test Question Bank (Excel)</b>')],
+        p('<b>Time:</b> about 1 hour in total · Works in Word or Google Docs, and Excel or Google Sheets.')
+        + h('Activity 1: Stocky Prompt Builder (25-35 min)')
+        + ol(['Study Stocky\'s full v1 prompt, part by part: Role, Goal, Tools, Rules, Output format.',
+              'Warm-up: for five lines of the prompt, name the part and what could go wrong without it.',
+              'Answer the eight "manager questions" about your own company: your agent\'s name, goal, the ERP drawers it needs, your "running low" and watch-list rules, a never-do list and your "I don\'t know" sentence.',
+              'Write your own prompt (v1), paste it into the AI Agent node (Options → System Message) and test it.'])
+        + h('Activity 2: Test Question Bank (30-40 min)')
+        + ol(['Check the <b>BrightLeaf Data</b> sheet matches your Odoo trial. Update it first if your numbers differ.',
+              'Open your "Stocky v1 – Reads the ERP" workflow, click <b>Chat</b> and start a new session.',
+              'On the <b>Test Bank</b> sheet, ask the 20 questions in order and paste each answer. Mark each one Pass, Fail or Partial.',
+              'For every Fail, open the <b>Logs</b> panel and note why: a data problem, the wrong tool or the wrong reasoning.',
+              'Fix the prompt and re-test only the failed questions.'])
+        + p('<b>Trap questions:</b> the only correct answer is an honest "I don\'t know" or "I can\'t do that". A confident number, date or "Done!" is a Fail.')
+        + p('<b>You\'re done when:</b> the Summary sheet shows 18 of 20 or better, and your own prompt passes at least 3 trap questions on the <b>My Company Tests</b> sheet.')),
+        kc(6, 'Lesson 7'),
+        skool_page(5, 5, L, 'Share Your Result', [('Nothing to attach', '—')],
+        p('Head to the <b>Community</b> tab and post:')
+        + ul(['Your <b>Test Bank score</b> (out of 20)', 'Your agent\'s <b>Role</b> line and your <b>"running low"</b> definition', 'The best <b>trap question</b> you found: one that caught Stocky out, or one it handled well'])
+        + p('No company secrets and no API keys, please. Seeing how other supply chain pros define "running low" is one of the best ways to sharpen your own rules.'))]
+    return ''.join(out)
+
+
 CSS = '''
 @page { size: A4; margin: 14mm 14mm 16mm; }
 * { box-sizing: border-box; }
@@ -365,7 +463,16 @@ code { font-family: "Inconsolata", Menlo, monospace; background: #E2F5EF; color:
 
 
 def build():
-    if SET == '34':
+    if SET == '56':
+        META = 'Lesson 5 + Lesson 6'
+        ROWS = ('<tr><td>5</td><td>Watch</td><td>Already uploaded</td></tr>'
+                '<tr><td>5</td><td>Slides &amp; Notes</td><td><code>Video_05/V05_Slides.pdf</code></td></tr>'
+                '<tr><td>5</td><td>Activity</td><td><code>Video_05/V05_Activity_Toolkit_Setup.xlsx</code></td></tr>'
+                '<tr><td>6</td><td>Watch</td><td><code>Final_4K/V06_Final_4K.mp4</code></td></tr>'
+                '<tr><td>6</td><td>Slides &amp; Notes</td><td><code>Video_06/V06_Slides.pdf</code></td></tr>'
+                '<tr><td>6</td><td>Activity</td><td><code>Video_06/V06_Activity_Stocky_Prompt_Builder.docx</code> + <code>Video_06/V06_Activity_Test_Question_Bank.xlsx</code></td></tr>')
+        MODS = '"Lesson 5: Your No-Code Toolkit" (it already exists, with the video) and "Lesson 6: Your First Agent".'
+    elif SET == '34':
         META = 'Lesson 3 + Lesson 4'
         ROWS = ('<tr><td>3</td><td>Watch</td><td><code>Final_4K/V03_Final_4K.mp4</code></td></tr>'
                 '<tr><td>3</td><td>Slides &amp; Notes</td><td><code>Video_03/V03_Slides.pdf</code></td></tr>'
@@ -414,6 +521,9 @@ def build():
 <div class="tip"><b>Module names to create:</b> {MODS} The Knowledge Check pages link to the Google Form quizzes made with the Apps Script file.</div>
 '''
     parts = [
+        ('MODULE 5', 'Lesson 5: Your No-Code Toolkit', 'The video is already uploaded · add the other four pages.', lesson5()),
+        ('MODULE 6', 'Lesson 6: Your First Agent', 'Video length 21:42 · five pages.', lesson6()),
+    ] if SET == '56' else [
         ('MODULE 3', 'Lesson 3: APIs Explained', 'Video length 20:21 · five pages.', lesson3()),
         ('MODULE 4', 'Lesson 4: Databases Without Fear', 'Video length 21:56 · five pages.', lesson4()),
     ] if SET == '34' else [
@@ -446,7 +556,9 @@ def build_copy():
         cards.append((lesson, n, total, title, add, body))
         return ''
     skool_page = collect
-    if SET == '34':
+    if SET == '56':
+        lesson5(); lesson6()
+    elif SET == '34':
         lesson3(); lesson4()
     else:
         start_here(); lesson1(); lesson2()
@@ -479,8 +591,8 @@ const s=window.getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try
 s.removeAllRanges();const old=btn.textContent;btn.textContent=ok?'Copied ✓':'Select & copy manually';btn.classList.add('ok');
 setTimeout(()=>{btn.textContent=old;btn.classList.remove('ok')},1800)}"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skool Copy Text</title><style>{css}</style></head>
-<body><main><h1 class="top">Skool copy text: {'Lessons 3-4' if SET == '34' else 'Start Here, Lessons 1-2'}</h1>
-<p class="lead">Open a page in Skool, click <b>Copy title</b> and paste it into the Title box, then click <b>Copy text</b> and paste it under the video. Headings, bold and bullet lists paste in their proper format. The layout guide is in {'Skool_Classroom_Setup_Guide_Lessons_3-4.pdf' if SET == '34' else 'Skool_Classroom_Setup_Guide.pdf'}.</p>
+<body><main><h1 class="top">Skool copy text: { {'56': 'Lessons 5-6', '34': 'Lessons 3-4'}.get(SET, 'Start Here, Lessons 1-2') }</h1>
+<p class="lead">Open a page in Skool, click <b>Copy title</b> and paste it into the Title box, then click <b>Copy text</b> and paste it under the video. Headings, bold and bullet lists paste in their proper format. The layout guide is in { {'56': 'Skool_Classroom_Setup_Guide_Lessons_5-6.pdf', '34': 'Skool_Classroom_Setup_Guide_Lessons_3-4.pdf'}.get(SET, 'Skool_Classroom_Setup_Guide.pdf') }.</p>
 {''.join(out)}</main><script>{js}</script></body></html>"""
 
 

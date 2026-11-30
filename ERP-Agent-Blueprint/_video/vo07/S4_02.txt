@@ -1,0 +1,1 @@
+I've added a small tab to our Google Sheet database from Video 4. It's called Supplier Map. Three columns: SKU, Supplier, and the Odoo Vendor ID. Ten rows, typed once. It took me five minutes. This is our "who do we buy this from" lookup table.

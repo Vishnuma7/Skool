@@ -59,7 +59,7 @@ const Quote: React.FC<{who: 'harrison' | 'jake'}> = ({who}) => {
   );
 };
 export const SegmentView6: React.FC<{seg: Seg6}> = ({seg}) => {
-  if (seg.kind === 'oncam') return <OnCamSegment clip={seg.clip} from={seg.from} to={seg.to} keeps={seg.keeps} graphics={graphics()[seg.id] ?? []} punch={PUNCH[seg.id]} srcDir="oncam06" />;
+  if (seg.kind === 'oncam') return <OnCamSegment clip={seg.clip} from={seg.from} to={seg.to} keeps={seg.keeps} graphics={graphics()[seg.id] ?? []} punch={PUNCH[seg.id]} srcDir="oncam06" faceX={33} />;
   if (seg.kind === 'pause' && (seg.id === 'harrison' || seg.id === 'jake')) return <Quote who={seg.id} />;
   if (seg.kind === 'pause') return (<><EndCard6 /><Audio src={staticFile('sfx/ding.wav')} volume={0.35} /></>);
   return <ScreenSegment6 seg={seg} />;

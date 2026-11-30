@@ -1,0 +1,1 @@
+Let's run the whole thing. Execute workflow. Watch the canvas. Green ticks march along, and then the email nodes say "waiting". The recipe is paused, waiting for people.

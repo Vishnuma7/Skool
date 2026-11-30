@@ -1,0 +1,106 @@
+{
+  "version": 2,
+  "tool": "Built-in image_gen.imagegen",
+  "description": "Portrait and text only; blue, green and orange themes selected by the user.",
+  "lessons": [
+    {
+      "id": "00",
+      "title": "How AI Agents Connect to Your ERP",
+      "headline": "HOW AI AGENTS\nCONNECT TO\nYOUR ERP",
+      "subtitle": "Free Preview Lesson",
+      "theme": "green",
+      "file": "lesson-00-free-preview.png",
+      "prompt": "prompts/lesson-00.md"
+    },
+    {
+      "id": "01",
+      "title": "Welcome: Why Your ERP Needs an AI Agent",
+      "headline": "WHY YOUR ERP\nNEEDS AN\nAI AGENT",
+      "subtitle": "Welcome to The ERP Agent Blueprint",
+      "theme": "blue",
+      "file": "lesson-01-why-your-erp-needs-an-ai-agent.png",
+      "prompt": "prompts/lesson-01.md"
+    },
+    {
+      "id": "02",
+      "title": "ERP Demystified: A Supply Chain Pro's Tour of Odoo",
+      "headline": "ERP\nDEMYSTIFIED",
+      "subtitle": "A Supply Chain Pro's Tour of Odoo",
+      "theme": "green",
+      "file": "lesson-02-erp-demystified.png",
+      "prompt": "prompts/lesson-02.md"
+    },
+    {
+      "id": "03",
+      "title": "APIs Explained Like You're Ordering at a Restaurant",
+      "headline": "APIs\nEXPLAINED",
+      "subtitle": "Like You're Ordering at a Restaurant",
+      "theme": "orange",
+      "file": "lesson-03-apis-explained.png",
+      "prompt": "prompts/lesson-03.md"
+    },
+    {
+      "id": "04",
+      "title": "Databases Without Fear: Your Data's Home",
+      "headline": "DATABASES\nWITHOUT FEAR",
+      "subtitle": "Your Data's Home",
+      "theme": "blue",
+      "file": "lesson-04-databases-without-fear.png",
+      "prompt": "prompts/lesson-04.md"
+    },
+    {
+      "id": "05",
+      "title": "Your No-Code Toolkit: Setting Up n8n and Your AI Brain",
+      "headline": "YOUR NO-CODE\nTOOLKIT",
+      "subtitle": "Setting Up n8n and Your AI Brain",
+      "theme": "green",
+      "file": "lesson-05-your-no-code-toolkit.png",
+      "prompt": "prompts/lesson-05.md"
+    },
+    {
+      "id": "06",
+      "title": "Your First Agent: Stocky Reads the ERP",
+      "headline": "YOUR FIRST\nAGENT",
+      "subtitle": "Stocky Reads the ERP",
+      "theme": "orange",
+      "file": "lesson-06-your-first-agent.png",
+      "prompt": "prompts/lesson-06.md"
+    },
+    {
+      "id": "07",
+      "title": "Agents That Take Action: Draft Purchase Orders with Human Approval",
+      "headline": "AGENTS THAT\nTAKE ACTION",
+      "subtitle": "Draft Purchase Orders with Human Approval",
+      "theme": "blue",
+      "file": "lesson-07-agents-that-take-action.png",
+      "prompt": "prompts/lesson-07.md"
+    },
+    {
+      "id": "08",
+      "title": "Seeing Beyond the ERP: Connecting Outside APIs for Supply Chain Risk",
+      "headline": "SEEING BEYOND\nTHE ERP",
+      "subtitle": "Connecting Outside APIs for Supply Chain Risk",
+      "theme": "green",
+      "file": "lesson-08-seeing-beyond-the-erp.png",
+      "prompt": "prompts/lesson-08.md"
+    },
+    {
+      "id": "09",
+      "title": "Memory & Reports: Logging to a Database and the Monday Report",
+      "headline": "MEMORY\n& REPORTS",
+      "subtitle": "Logging to a Database and the Monday Report",
+      "theme": "orange",
+      "file": "lesson-09-memory-and-reports.png",
+      "prompt": "prompts/lesson-09.md"
+    },
+    {
+      "id": "10",
+      "title": "Going Live Safely + Your Capstone Project",
+      "headline": "GOING LIVE\nSAFELY",
+      "subtitle": "+ Your Capstone Project",
+      "theme": "blue",
+      "file": "lesson-10-going-live-safely.png",
+      "prompt": "prompts/lesson-10.md"
+    }
+  ]
+}

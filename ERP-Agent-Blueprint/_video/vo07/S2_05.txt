@@ -1,0 +1,1 @@
+Next, we read from Odoo. Click plus, search Odoo, and pick the Odoo node. You'll see your credential from Video 5 is already selected. That's our hotel key card. It opens only the doors we gave it.

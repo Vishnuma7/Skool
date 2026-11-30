@@ -1,0 +1,1 @@
+Execute. Four items kept, six discarded. Exactly the four we expected. Now, you could also use an IF node here, which has a true and a false exit. But we don't need to do anything with the healthy products, so a Filter is simpler.

@@ -1,0 +1,62 @@
+{
+ "Credential *": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 116.1953125
+ },
+ "Resource": {
+  "x": 767,
+  "y": 180.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation+": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Resource Name or ID FixedExpression": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Resource Name or ID FixedExpression+": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Mapping Column Mode": {
+  "x": 767,
+  "y": 384.1953125,
+  "w": 387,
+  "h": 249.5078125
+ },
+ "Vendor FixedExpression{{ $('Find Supplie": {
+  "x": 767,
+  "y": 487.390625,
+  "w": 387,
+  "h": 76.3125
+ },
+ "Source FixedExpression": {
+  "x": 767,
+  "y": 575.703125,
+  "w": 387,
+  "h": 58
+ },
+ "parameter-input-field": {
+  "x": 811,
+  "y": 601.703125,
+  "w": 343,
+  "h": 32
+ }
+}

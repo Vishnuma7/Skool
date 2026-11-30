@@ -45,13 +45,13 @@ const NDV = { // Odoo tool panel (same layout for all three tools)
   resource: {x: 767, y: 372, w: 380, h: 30}, op: {x: 767, y: 440, w: 380, h: 30}, resname: {x: 767, y: 508, w: 360, h: 30}, returnAll: {x: 767, y: 552, w: 160, h: 28},
   fieldsval: {x: 767, y: 666, w: 355, h: 31}, all: {x: 758, y: 116, w: 400, h: 590},
 };
-const ANTH = {cred: {x: 767, y: 138, w: 380, h: 30}, model: {x: 859, y: 206, w: 271, h: 30}, list: {x: 767, y: 240, w: 380, h: 250}, sonnet: {x: 767, y: 279, w: 380, h: 26}};
+const ANTH = {cred: {x: 767, y: 138, w: 380, h: 30}, model: {x: 859, y: 206, w: 271, h: 30}, list: {x: 767, y: 240, w: 380, h: 250}, sonnet: {x: 770, y: 373, w: 370, h: 26}};
 const AGENT = {source: {x: 767, y: 104, w: 390, h: 22}, connected: {x: 767, y: 146, w: 388, h: 30}};
 const OFFLINE: PR = {x: 1830, y: 14, w: 86, h: 38};
 const off = (shot: string) => <Patched shot={shot}><Patch r={OFFLINE} /></Patched>;
 const OD = {onhandBtn: {x: 614, y: 56, w: 134, h: 34}, minmax: {x: 1090, y: 57, w: 110, h: 32}, qty: {x: 40, y: 405, w: 180, h: 26}, purchaseTab: {x: 342, y: 238, w: 94, h: 39},
   vendor: {x: 46, y: 322, w: 120, h: 30}, price: {x: 1062, y: 322, w: 70, h: 30}, lead: {x: 1170, y: 322, w: 40, h: 30}, vrow: {x: 17, y: 282, w: 1230, h: 76}, header: {x: 0, y: 40, w: 1260, h: 420}};
-const JSON6 = {rec: {x: 1540, y: 450, w: 375, h: 295}, partner: {x: 1586, y: 527, w: 170, h: 24}, product: {x: 1586, y: 608, w: 280, h: 24}, price: {x: 1572, y: 659, w: 110, h: 22},
+const JSON6 = {rec: {x: 1540, y: 450, w: 375, h: 295}, partner: {x: 1588, y: 536, w: 152, h: 22}, product: {x: 1588, y: 617, w: 272, h: 22}, price: {x: 1572, y: 659, w: 110, h: 22},
   min: {x: 1572, y: 680, w: 120, h: 22}, delay: {x: 1572, y: 700, w: 100, h: 22}};
 
 // ---------------------------------------------------------------- the real answers (verbatim from the n8n runs) + the one weak-prompt look-alike
@@ -188,19 +188,19 @@ export const V6S1: React.FC<{starts: Starts}> = ({starts}) => {
         {t: editName - 0.1, shot: 's1_canvas_empty', key: 'name', click: true},
         {t: toTrig - 0.1, shot: 's1_named', key: 'first', dy: -20, click: true},
         {t: toChatNdv - 0.1, shot: 's1_trigger_list', key: 'chat', dx: -80, click: true},
-        {t: toNode - 0.1, x: 1500, y: 140, click: true},
+        {t: toNode - 0.1, x: 1874, y: 44, click: true},
         {t: toCreator - 0.1, shot: 's1_chat_node', key: 'node', dx: 60, click: true},
         {t: toAgentNdv - 0.1, shot: 's1_agent_search', key: 'item', dx: -80, click: true},
-        {t: toAgentCanvas - 0.1, x: 1900, y: 36, click: true},
-        {t: toModelList - 0.1, shot: 's1_agent_canvas', key: 'agent', dx: -80, dy: 92, click: true},
+        {t: toAgentCanvas - 0.1, x: 1874, y: 44, click: true},
+        {t: toModelList - 0.1, shot: 's1_agent_canvas', key: 'agent', dx: -74, dy: 114, click: true},
         {t: toAnth - 0.1, shot: 's1_model_list', key: 'anthropic', dx: -20, click: true},
         {t: toDrop - 0.1, x: ANTH.model.x + 120, y: ANTH.model.y + 15, click: true},
-        {t: toSel - 0.1, x: ANTH.sonnet.x + 120, y: ANTH.sonnet.y + 13, click: true},
-        {t: toModelCanvas - 0.1, x: 1900, y: 36, click: true},
-        {t: toMemList - 0.1, shot: 's1_model_canvas', key: 'agent', dx: 0, dy: 92, click: true},
+        {t: toSel - 0.1, x: ANTH.sonnet.x + 80, y: ANTH.sonnet.y + 13, click: true},
+        {t: toModelCanvas - 0.1, x: 1874, y: 44, click: true},
+        {t: toMemList - 0.1, shot: 's1_model_canvas', key: 'agent', dx: 23, dy: 114, click: true},
         {t: toMemNdv - 0.1, shot: 's1_memory_list', key: 'simple', dx: -40, click: true},
         {t: toMem10 - 0.1, shot: 's1_memory_10', key: 'ctx', dx: -120, click: true},
-        {t: toSkel - 0.1, x: 1900, y: 36, click: true},
+        {t: toSkel - 0.1, x: 1874, y: 44, click: true},
         {t: toChat - 0.1, shot: 's1_skeleton', key: 'chatbtn', click: true},
         {t: typed - 0.1, shot: 's1_chat_empty', key: 'input', click: true},
         {t: send - 0.1, x: 470, y: 1029, click: true},
@@ -274,7 +274,7 @@ export const V6S2: React.FC<{starts: Starts}> = ({starts}) => {
         {t: 0.4, x: 1500, y: 700},
         {t: toPurch - 0.1, x: OD.purchaseTab.x + 47, y: OD.purchaseTab.y + 20, click: true},
         {t: toN8n - 0.1, tab: 'n8n6', click: true},
-        {t: toN8n + 0.8, x: 1268, y: 612, click: true},
+        {t: toN8n + 0.8, x: 1245, y: 650, click: true},
         {t: toNdv0 - 0.1, shot: 's2_tool_search', key: 'item', click: true},
         {t: toNdv1 + 0.4, x: NDV.title.x + 60, y: NDV.title.y + 15, click: true},
         {t: T('S2_03', 'Credential') - 0.1, x: NDV.cred.x + 180, y: NDV.cred.y + 15, click: true},
@@ -287,7 +287,7 @@ export const V6S2: React.FC<{starts: Starts}> = ({starts}) => {
         {t: toDup - 0.4, shot: 's2_duplicate_menu', key: 'tool'},
         {t: toT2 - 0.1, shot: 's2_duplicate_menu', key: 'dup', click: true},
         {t: toT3 + 1, x: NDV.title.x + 60, y: NDV.title.y + 15, click: true},
-        {t: toFull - 0.1, x: 1900, y: 36, click: true},
+        {t: toFull - 0.1, x: 1874, y: 44, click: true},
         {t: T('S2_07', 'Save it') + 0.2, x: 1500, y: 860},
       ]}
       overlays={[
@@ -301,7 +301,13 @@ export const V6S2: React.FC<{starts: Starts}> = ({starts}) => {
           <div style={{fontSize: 21, fontWeight: 600, color: C.slate, marginTop: 10}}>…but now it works for the agent. Stocky calls it whenever it decides it needs data.</div></>, C.odoo)},
         {a: T('S2_03', 'First, rename'), b: T('S2_03', 'Credential') - 0.1, el: zoom('Tool name', 's2_tool1_ndv', {x: 56, y: 26, w: 300, h: 38}, [{r: NDV.title, at: 4}], 'Stocky reads the name to decide when to use the tool.')},
         {a: T('S2_03', 'Credential'), b: T('S2_03', 'Next') - 0.1, el: zoom('Credential', 's2_tool1_ndv', {x: 760, y: 112, w: 400, h: 62}, [{r: NDV.cred, at: 4}])},
-        {a: T('S2_03', 'This sentence'), b: E('S2_03') + 0.3, el: card(big('The label on the drawer', 'A clear label means Stocky opens the right drawer.'), C.blue)},
+        {a: T('S2_03', 'Next') - 0.1, b: E('S2_03') + 0.3, el: (f) => (
+          <FloatCard f={f} x={0} y={0} w={500} accent={C.blue}>
+            {kicker('Tool Description = the label on the drawer')}
+            <Crop f={f} shot="s2_tool1_ndv" r={{x: 760, y: 196, w: 400, h: 142}} scale={1.1} radius={10} hl={[{r: NDV.desc, at: fr(T('S2_03', 'Next') - 0.1, T('S2_03', 'Set it manually'))}]} />
+            <div style={{marginTop: 12, padding: '12px 14px', borderRadius: 12, background: '#F8FAFC', fontSize: 20, fontWeight: 600, lineHeight: 1.4, fontFamily: 'monospace', opacity: pop(f, fr(T('S2_03', 'Next') - 0.1, T('S2_03', 'Set it manually')))}}>Returns every product with its SKU (default_code), name, quantity on hand (qty_available) and unit cost (standard_price). Use this for any question about stock levels.</div>
+            <div style={{fontSize: 21, fontWeight: 800, color: C.blue, marginTop: 10, opacity: pop(f, fr(T('S2_03', 'Next') - 0.1, T('S2_03', 'This sentence')))}}>A clear label means Stocky opens the right drawer.</div>
+          </FloatCard>)},
         {a: T('S2_04', 'Resource'), b: T('S2_04', 'And finally') - 0.1, el: zoom('Which drawer', 's2_tool1_ndv', {x: 760, y: 350, w: 400, h: 236}, [
           {r: NDV.resource, at: 4, until: fr(T('S2_04', 'Resource'), T('S2_04', 'For the name'))},
           {r: NDV.resname, at: fr(T('S2_04', 'Resource'), T('S2_04', 'For the name')), until: fr(T('S2_04', 'Resource'), T('S2_04', 'Operation'))},
@@ -314,8 +320,8 @@ export const V6S2: React.FC<{starts: Starts}> = ({starts}) => {
           {r: NDV.resname, at: fr(toT2 + 0.2, T('S2_05', 'The drawer'))}, {r: NDV.fieldsval, at: fr(toT2 + 0.2, T('S2_05', 'And the fields'))}], 'Minimum quantity = your reorder point')},
         {a: toT3 + 0.2, b: T('S2_06', 'In Odoo') - 0.1, el: zoom('Tool 3: get_supplier_info', 's2_tool3_ndv', {x: 760, y: 490, w: 400, h: 214}, [
           {r: NDV.resname, at: fr(toT3 + 0.2, T('S2_06', 'The drawer'))}, {r: NDV.fieldsval, at: fr(toT3 + 0.2, T('S2_06', 'The fields'))}])},
-        {a: T('S2_06', 'In Odoo'), b: E('S2_06') + 0.3, el: zoom('Description', 's2_tool3_ndv', {x: 760, y: 252, w: 400, h: 90}, [{r: NDV.desc, at: 4}],
-          <>{mono('delay')} = delivery lead time in days, <span style={{color: C.red}}>not</span> "the shipment is late"</>)},
+        {a: T('S2_06', 'In Odoo'), b: E('S2_06') + 0.3, el: zoom('Description (full text)', 's2_tool3_ndv', {x: 760, y: 252, w: 400, h: 90}, [{r: NDV.desc, at: 4}],
+          <><div style={{padding: '10px 12px', borderRadius: 10, background: '#F8FAFC', fontFamily: 'monospace', fontSize: 18, color: C.navy, fontWeight: 600, lineHeight: 1.4, marginBottom: 10}}>Returns the vendor (partner_id), purchase price, minimum order quantity and delivery lead time in days (delay) for each product. Use this for questions about suppliers, prices and lead times.</div>{mono('delay')} = delivery lead time in days, <span style={{color: C.red}}>not</span> "the shipment is late"</>)},
         {a: T('S2_07', 'A doorbell'), b: T('S2_07', 'And notice') - 0.1, el: (f) => {
           const at = (p: string) => fr(T('S2_07', 'A doorbell'), T('S2_07', p));
           return <PartsList f={f} on={{trigger: 0, agent: at('an intern'), brain: at('a brain'), memory: at('a notepad'), tools: at('and three hands')}} title="Stocky v1, complete" />;
@@ -373,10 +379,10 @@ export const V6S3: React.FC<{starts: Starts}> = ({starts}) => {
       keys={[
         {t: 0.4, x: 1500, y: 700},
         {t: 0.9, shot: 's2_full_canvas', key: 'agent', click: true},
-        {t: toAdd - 0.1, x: 1186, y: 296, click: true},
+        {t: toAdd - 0.1, x: 820, y: 401, click: true},
         {t: toDef - 0.1, shot: 's3_add_option', key: 'sys', click: true},
         {t: toClr - 0.1, shot: 's3_sys_default', key: 'sys', click: true},
-        {t: toTop - 0.1, x: 1150, y: 420, click: true},
+        {t: toTop - 0.1, x: 950, y: 398, click: true},
         {t: toTop + 0.8, x: 1300, y: 900},
       ]}
       overlays={[
@@ -390,14 +396,14 @@ export const V6S3: React.FC<{starts: Starts}> = ({starts}) => {
           {k: 'role', at: 6}, {k: 'goal', at: fr(starts.S3_02 - 0.1, T('S3_02', 'and what success'))}],
           <div style={{width: 420, opacity: 1}}>{['# ROLE', '# GOAL'].map((h) => <div key={h} style={{fontSize: 40, fontWeight: 800, fontFamily: 'monospace', color: C.hi}}>{h}</div>)}
             <div style={{fontSize: 26, fontWeight: 700, color: C.white, marginTop: 16, lineHeight: 1.35}}>Capital letters + a hash sign: not code, just tidy headings for you and the AI.</div></div>, 2.0),
-        promptFocus(starts.S3_03 - 0.1, E('S3_03') + 0.2, 'Tools', PT, {x: 1413, y: 392, w: 482, h: 240}, [
+        promptFocus(starts.S3_03 - 0.1, E('S3_03') + 0.2, 'Tools', PT, {x: 1413, y: 390, w: 482, h: 272}, [
           {k: 'tools', at: 6}, {k: 'always', at: fr(starts.S3_03 - 0.1, T('S3_03', 'And one important'))}], undefined, 1.95),
-        promptFocus(starts.S3_04 - 0.1, E('S3_04') + 0.2, 'Rules', PT, {x: 1413, y: 630, w: 482, h: 330}, [
+        promptFocus(starts.S3_04 - 0.1, E('S3_04') + 0.2, 'Rules', PT, {x: 1413, y: 650, w: 482, h: 360}, [
           {k: 'only', at: fr(starts.S3_04 - 0.1, T('S3_04', 'Only answer'))}, {k: 'never', at: fr(starts.S3_04 - 0.1, T('S3_04', 'And if the data'))},
           {k: 'low', at: fr(starts.S3_04 - 0.1, T('S3_04', 'running low means'))}, {k: 'watch', at: fr(starts.S3_04 - 0.1, T('S3_04', 'and the watch list'))}],
           <div style={{width: 400, opacity: 1}}><div style={{fontSize: 26, fontWeight: 800, color: C.hi, letterSpacing: 2}}>A SUPPLY CHAIN DECISION</div>
             <div style={{fontSize: 30, fontWeight: 800, color: C.white, marginTop: 10, lineHeight: 1.3}}>Change the 15% to whatever your company uses.</div></div>, 1.7),
-        promptFocus(starts.S3_05 - 0.1, T('S3_05', 'The source line') - 0.2, 'Output format', PB, {x: 1413, y: 836, w: 482, h: 160}, [
+        promptFocus(starts.S3_05 - 0.1, T('S3_05', 'The source line') - 0.2, 'Output format', PB, {x: 1413, y: 866, w: 482, h: 168}, [
           {k: 'output_format', at: 6}, {k: 'source', at: fr(starts.S3_05 - 0.1, T('S3_05', 'and a source line'))}], undefined, 2.3),
         {a: q - 0.1, b: qEnd, el: (f) => <PauseCard f={f} total={fr(q - 0.1, qEnd)} question={'What is YOUR company\'s definition of "running low"?'}
           hintAt={fr(q - 0.1, T('S3_06q', 'Write it down'))} hint={<div style={{display: 'flex', gap: 12, flexWrap: 'wrap'}}>
@@ -414,7 +420,7 @@ export const V6S4: React.FC<{starts: Starts}> = ({starts}) => {
   const typed1 = T('S4_01', 'Press Enter') - 1.4, send1 = T('S4_01', 'Press Enter') + 0.4, done1 = T('S4_01', "And here's the answer") - 0.3;
   const z1 = done1 + 0.2, z1End = E('S4_02') + 0.2;
   const toOdoo = starts.S4_03 + 0.3, back = starts.S4_04 - 0.3;
-  const typed2 = back + 0.2, send2 = T('S4_04', 'Global Lift') - 1.6, done2 = T('S4_04', 'Global Lift') - 0.4;
+  const typed2 = back, send2 = T('S4_04', 'Global Lift') - 1.6, done2 = T('S4_04', 'Global Lift') - 0.4;
   const typed3 = T('S4_05', "I'll just say") + 0.1, send3 = T('S4_05', "I didn't say") - 0.5, done3 = T('S4_05', 'But Stocky') - 0.2;
   const q = starts.S4_06q, qEnd = E('S4_06q') + EXTRA_AFTER.S4_06q;
   const r1 = (p: string, k = 'S4_01') => fr(z1, T(k, p));
@@ -520,10 +526,10 @@ export const V6S5: React.FC<{starts: Starts}> = ({starts}) => {
       ]}
       keys={[
         {t: 0.4, x: 1300, y: 700},
-        {t: T('S5_01', 'Open the') + 0.5, x: 760, y: 528, click: true},
+        {t: T('S5_01', 'Open the') + 0.5, x: 965, y: 65, click: true},
         {t: toM1 - 0.1, shot: 's5_model1', key: 'entry', dx: -60, click: true},
         {t: toTool - 0.1, shot: 's5_tool_table', key: 'entry', dx: -60, click: true},
-        {t: toJson - 0.1, x: 1832, y: 405, click: true},
+        {t: toJson - 0.1, x: 1873, y: 352, click: true},
         {t: toM2 - 0.1, shot: 's5_model2', key: 'entry', dx: -60, click: true},
         {t: toEx - 0.1, shot: 's5_executions', key: 'tab', click: true},
         {t: toEx + 1.5, x: 1300, y: 700},
@@ -600,7 +606,7 @@ export const V6S6: React.FC<{starts: Starts}> = ({starts}) => {
       ]}
       keys={[
         {t: 0.4, x: 1300, y: 700},
-        {t: fresh - 0.1, x: 584, y: 291, click: true},
+        {t: fresh - 0.1, x: 1874, y: 44, click: true},
         {t: typedW - 0.1, shot: 's6_weak_typed', key: 'input', click: true},
         {t: sendW - 0.1, x: 470, y: 1029, click: true},
         {t: sendW + 0.8, x: 1300, y: 600},

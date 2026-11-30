@@ -1,0 +1,1 @@
+Then one more option: Limit Wait Time, one day. If nobody answers in 24 hours, the request expires. In procurement, silence should never mean yes.

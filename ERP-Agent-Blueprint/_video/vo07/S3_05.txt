@@ -1,0 +1,1 @@
+Next, the maths. We use an Edit Fields node and call it "Calculate Order". It's like adding new columns to a spreadsheet. And switch on "Include Other Input Fields" so we keep the product name and SKU alongside our new columns.

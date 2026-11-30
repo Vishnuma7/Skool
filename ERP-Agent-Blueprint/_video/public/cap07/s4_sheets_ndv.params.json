@@ -1,0 +1,104 @@
+{
+ "Credential *": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 116.1953125
+ },
+ "Resource": {
+  "x": 767,
+  "y": 180.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation+": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Document FixedExpression": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Document FixedExpression+": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Sheet FixedExpression": {
+  "x": 767,
+  "y": 384.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Sheet FixedExpression+": {
+  "x": 767,
+  "y": 384.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Column FixedExpression": {
+  "x": 767,
+  "y": 452.1953125,
+  "w": 387,
+  "h": 268.1953125
+ },
+ "Column FixedExpression+": {
+  "x": 767,
+  "y": 452.1953125,
+  "w": 387,
+  "h": 268.1953125
+ },
+ "Column FixedExpression++": {
+  "x": 780,
+  "y": 521.1953125,
+  "w": 361,
+  "h": 56
+ },
+ "Column FixedExpression+++": {
+  "x": 780,
+  "y": 521.1953125,
+  "w": 361,
+  "h": 56
+ },
+ "Value FixedExpression{{ $json.default_co": {
+  "x": 780,
+  "y": 589.1953125,
+  "w": 361,
+  "h": 78.1953125
+ },
+ "Value FixedExpression{{ $json.default_co+": {
+  "x": 780,
+  "y": 589.1953125,
+  "w": 361,
+  "h": 78.1953125
+ },
+ "Combine Filters FixedExpression": {
+  "x": 767,
+  "y": 732.390625,
+  "w": 387,
+  "h": 56
+ },
+ "Combine Filters FixedExpression+": {
+  "x": 767,
+  "y": 732.390625,
+  "w": 387,
+  "h": 56
+ },
+ "parameter-item": {
+  "x": 767,
+  "y": 800.390625,
+  "w": 387,
+  "h": 73
+ }
+}

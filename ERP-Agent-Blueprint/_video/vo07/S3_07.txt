@@ -1,0 +1,1 @@
+Add a field. Name it suggested underscore qty, type Number. In the value box I'm typing a formula. It looks technical, but read it out loud: reorder point, times two, minus quantity on hand. The curly brackets just tell n8n "this is a formula, not plain text", like the equals sign in Excel. You can copy it from the activity file.

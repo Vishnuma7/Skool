@@ -1,0 +1,1 @@
+Trigger interval: Days. Days between triggers: one. Trigger at hour: 8am. Minute: zero. I'll rename it "Every Morning 8am" so anyone can read the canvas like a sentence.

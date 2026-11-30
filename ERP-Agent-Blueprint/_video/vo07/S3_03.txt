@@ -1,0 +1,1 @@
+And one more condition: the reorder point must be greater than zero. That stops Stocky from ordering products that have no rule yet. Small safety habits like this add up.

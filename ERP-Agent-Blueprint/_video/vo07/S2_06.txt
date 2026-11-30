@@ -1,0 +1,1 @@
+For Resource, choose Custom Resource. Then in the name box, search for "product dot product". Depending on your Odoo version it may be labelled "Product" or "Product Variant". It's the list of every item you stock. Operation: Get Many. And switch on Return All, so we don't accidentally stop at the first 50 products.

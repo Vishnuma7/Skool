@@ -1,0 +1,62 @@
+{
+ "Credential *": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 116.1953125
+ },
+ "Resource": {
+  "x": 767,
+  "y": 180.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation+": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Resource Name or ID FixedExpression": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Resource Name or ID FixedExpression+": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Mapping Column Mode": {
+  "x": 767,
+  "y": 384.1953125,
+  "w": 387,
+  "h": 319.5078125
+ },
+ "Order Reference FixedExpression{{ $json.": {
+  "x": 767,
+  "y": 487.390625,
+  "w": 387,
+  "h": 58
+ },
+ "Product FixedExpression{{ $('Get Stock f": {
+  "x": 767,
+  "y": 557.390625,
+  "w": 387,
+  "h": 58
+ },
+ "Quantity FixedExpression{{ $('Calculate ": {
+  "x": 767,
+  "y": 627.390625,
+  "w": 387,
+  "h": 76.3125
+ }
+}

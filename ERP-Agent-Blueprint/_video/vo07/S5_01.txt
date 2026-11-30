@@ -1,0 +1,1 @@
+Now, guardrail two. Add an IF node and call it "Over two thousand dollars?". Drag in order value from the Calculate Order step, "is greater than", two thousand. This diamond has two exits. True means "big order, go to Mr. Harrison". False means "Sarah can approve this herself". This is BrightLeaf's real approval policy, just written as a block.

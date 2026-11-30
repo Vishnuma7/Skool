@@ -1,0 +1,1 @@
+In n8n, add a Google Sheets node, and choose "Get rows in sheet". Pick our BrightLeaf document and the Supplier Map tab. Under Filters, choose the column SKU, and for the value, drag in the SKU from the left. So for each low product, n8n looks up its row, exactly like a VLOOKUP.

@@ -1,0 +1,1 @@
+From the true exit, add a Gmail node and choose this special action: "Send message and wait for response". This is human-in-the-loop in one block. The email goes out, and the whole workflow pauses, like a check sitting on the manager's desk, until somebody clicks a button.

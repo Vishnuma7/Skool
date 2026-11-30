@@ -1,0 +1,1 @@
+We look up the right supplier, and Stocky, our AI agent, writes a short, friendly approval request in plain English.

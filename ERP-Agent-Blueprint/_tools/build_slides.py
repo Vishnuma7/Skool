@@ -1123,9 +1123,429 @@ def build_v04():
     return p
 
 
+def steps5(s, steps, y=1.5, hi=0):
+    n = len(steps); w = (8.44 - 0.14 * (n - 1)) / n
+    for i, (ic, h1, b1) in enumerate(steps):
+        x = 0.78 + i * (w + 0.14)
+        d = i == hi
+        box(s, x, y, w, 2.6, fill=(G if d else CARD), shadow=True)
+        icon(s, ic, x + (w - 0.66) / 2, y + 0.2, 0.66, bg=(M if d else G), color=('g' if d else 'w'))
+        text(s, x + 0.1, y + 1.05, w - 0.2, 0.6, h1, size=13, bold=True, color=('FFFFFF' if d else G), align='c')
+        text(s, x + 0.1, y + 1.7, w - 0.2, 0.8, b1, size=10, color=('FFFFFF' if d else MUTED), align='c')
+
+
+def think(s, q, lines):
+    box(s, 0.78, 1.3, 8.44, 3.8, fill='FFF4CC', shadow=True)
+    icon(s, 'Lightbulb', 1.05, 1.55, 0.7, bg='E0A100')
+    text(s, 1.95, 1.55, 6.9, 0.35, 'PAUSE & THINK', size=12, bold=True, color='9A6B00')
+    text(s, 1.95, 1.9, 6.9, 1.0, q, size=20, bold=True, color=TX)
+    text(s, 1.95, 3.1, 6.9, 1.9, lines, size=13, bullets=True, space=6)
+
+
+def build_v05():
+    p = new_deck()
+    V = 'VIDEO 5 · YOUR NO-CODE TOOLKIT'
+    s = slide(p, 'TITLE', 'No-Code Toolkit', notes='In this lesson: set up n8n, connect an AI brain with an API key, keep keys safe, build a hello-world email and prepare the Odoo credential.')
+    text(s, 0.78, 2.9, 5.6, 0.5, 'Setting Up n8n and Your AI Brain', size=22, color=G, bold=True)
+    text(s, 0.78, 3.9, 5.6, 0.4, 'The ERP Agent Blueprint · Video 5', size=16, color=G, bold=True)
+    text(s, 0.78, 4.3, 5.6, 0.4, 'Beginner · No code · n8n Cloud + Claude', size=13, color=MUTED)
+    icon(s, 'Workflow', 6.85, 1.25, 2.3, bg=G)
+    pill(s, 6.75, 3.75, 2.5, 0.42, 'Desk · brain · keys', fill=M, color=G, size=13)
+
+    s = slide(p, 'TITLE_ONLY', 'Monday 8:10 at BrightLeaf', notes='Videos 1-4 were about understanding. From Video 5 on, we build.')
+    tag(s, V)
+    for i, (ic, who, line) in enumerate([('Clock', 'Mr. Harrison', '"Report by 11:00!"'), ('TriangleAlert', 'Tom', '"Wheels nearly gone!" (BL-1005)'), ('Mail', 'Inbox', '3 suppliers to chase')]):
+        y = 1.3 + i * 0.95
+        box(s, 0.78, y, 4.6, 0.8, fill=CARD, shadow=True)
+        icon(s, ic, 0.95, y + 0.15, 0.5, bg=(RED if i == 1 else G))
+        text(s, 1.6, y + 0.05, 3.7, 0.35, who, size=12, bold=True, color=G)
+        text(s, 1.6, y + 0.38, 3.7, 0.4, line, size=12)
+    box(s, 5.65, 1.3, 3.57, 2.7, fill=G, shadow=True)
+    text(s, 5.85, 1.45, 3.2, 0.3, 'THE COURSE SO FAR', size=10, bold=True, color=M)
+    text(s, 5.85, 1.85, 3.2, 2.0, [[('Videos 1-4: ', {'bold': True, 'color': M}), 'understanding'], [('Video 5: ', {'bold': True, 'color': M}), 'building starts']], size=16, color='FFFFFF', space=10)
+    text(s, 0.78, 4.35, 8.44, 0.6, 'Today Stocky the intern gets a desk, a brain and a set of keys.', size=14, bold=True, color=G)
+
+    s = slide(p, 'TITLE_ONLY', "What you'll set up today", notes='Desk, brain, keys, and a first result.')
+    tag(s, V)
+    steps5(s, [('Laptop', 'The desk', 'n8n, the workflow builder'), ('Brain', 'The brain', 'Claude (or ChatGPT) via an API key'),
+               ('KeyRound', 'The keys', 'Stored safely in n8n Credentials'), ('Mail', 'Hello world', 'A first AI-written supplier email'), ('Database', 'Odoo key', 'Ready for Video 6')])
+    text(s, 0.78, 4.45, 8.44, 0.5, 'No code. Free trials. A few dollars of prepaid AI credit.', size=13, color=MUTED, align='c')
+
+    s = slide(p, 'TITLE_ONLY', 'Meet n8n', notes='Pronounced n-eight-n, short for nodemation. We use the Cloud trial; self-hosting is optional and not needed.')
+    tag(s, V)
+    logo(s, 'n8n', 0.9, 1.4, 3.2, 1.3)
+    text(s, 0.78, 2.95, 3.6, 0.5, '"n-eight-n" = nodemation', size=16, bold=True, color=G)
+    text(s, 0.78, 3.5, 3.6, 1.5, 'A visual workflow builder: you drag steps onto a canvas and join them. No code.', size=12, color=MUTED)
+    for i, (ic, h1, b1) in enumerate([('Cloud', 'Cloud trial', 'Free for 14 days, no credit card'), ('Ban', 'Self-hosting', 'Optional, NOT needed for this course'), ('Bot', 'AI Agent node', 'The reason we chose n8n (Make.com is an alternative)')]):
+        card(s, 4.75, 1.3 + i * 1.28, 4.47, 1.12, h1, b1, ic=ic, head_size=14, body_size=11)
+
+    s = slide(p, 'TITLE_ONLY', 'A workflow is a recipe card', notes='Step 1, step 2, step 3, read left to right.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 8.44, 0.5, fill=G)
+    text(s, 1.0, 1.3, 8.0, 0.5, 'Recipe card: "Monday Stock Check"', size=15, bold=True, color='FFFFFF', anchor='m')
+    for i, (ic, t) in enumerate([('BellRing', 'Doorbell rings at 8:00'), ('Database', 'Read stock from Odoo'), ('Mail', 'Email low items to Tom')]):
+        x = 0.78 + i * 2.95
+        box(s, x, 2.1, 2.45, 2.1, fill=CARD, shadow=True)
+        numdot(s, i + 1, x + 0.15, 2.25)
+        icon(s, ic, x + 0.9, 2.35, 0.66, bg=G)
+        text(s, x + 0.15, 3.2, 2.15, 0.9, t, size=13, bold=True, color=G, align='c')
+        if i < 2:
+            icon(s, 'ArrowRight', x + 2.5, 2.95, 0.4, color='m', bg=None)
+    text(s, 0.78, 4.45, 8.44, 0.5, 'Each step is one Lego block. Read the card from left to right.', size=13, color=MUTED, align='c')
+
+    s = slide(p, 'TITLE_ONLY', 'The four words of n8n', notes='Trigger, node, connection, execution.')
+    tag(s, V)
+    for i, (ic, h1, b1) in enumerate([('BellRing', 'Trigger', 'The doorbell that starts the recipe'), ('Puzzle', 'Node', 'One step, one Lego block'),
+                                     ('ArrowRight', 'Connection', 'The "and then" arrow. No connection, no data.'), ('History', 'Execution', 'One run, saved in the logbook (Executions tab)')]):
+        card(s, 0.78 + (i % 2) * 4.32, 1.3 + (i // 2) * 1.9, 4.12, 1.7, h1, b1, ic=ic, head_size=17, body_size=13)
+
+    s = slide(p, 'TITLE_ONLY', 'Triggers you will use in this course', notes='Manual today; chat in Video 6; schedule for the Monday report; webhook for other apps.')
+    tag(s, V)
+    trig = [('MousePointerClick', 'Trigger manually', 'Today: a button you click'), ('MessageSquare', 'On chat message', 'Video 6: Stocky answers questions'),
+            ('CalendarDays', 'On a schedule', 'The Monday 8:00 report'), ('Webhook', 'On webhook call', 'A doorbell another app can press')]
+    for i, (ic, h1, b1) in enumerate(trig):
+        card(s, 0.78 + (i % 2) * 4.32, 1.3 + (i // 2) * 1.9, 4.12, 1.7, h1, b1, ic=ic, head_size=16, body_size=12, icon_bg=(M if i == 0 else G))
+
+    s = slide(p, 'TITLE_ONLY', 'Pause & think', notes='Pause the video and sketch your own recipe card.')
+    tag(s, V)
+    think(s, 'Think of one task you do every week. What rings the doorbell? What are the first two steps?',
+          ['Example: every Monday 8:00 → read stock from the ERP → email low items to Tom', 'Write it as three boxes: doorbell → step 1 → step 2'])
+
+    s = slide(p, 'TITLE_ONLY', 'The key on the noticeboard', notes='A master key hung by the noticeboard: 11 batteries missing and nobody accountable.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.1, 3.8, fill=CARD, shadow=True)
+    icon(s, 'KeyRound', 1.0, 1.5, 0.66, bg=RED)
+    text(s, 1.0, 2.3, 3.7, 0.4, 'The warehouse cage master key', size=14, bold=True, color=G)
+    text(s, 1.0, 2.75, 3.7, 0.4, 'hung on a hook by the noticeboard', size=12, color=MUTED)
+    text(s, 1.0, 3.3, 3.7, 0.8, 'Batteries: -11', size=30, bold=True, color=RED, font=HEAD)
+    text(s, 1.0, 4.25, 3.7, 0.6, 'Anyone could use it. Nobody was accountable.', size=12)
+    box(s, 5.15, 1.3, 4.07, 3.8, fill=G, shadow=True)
+    text(s, 5.35, 1.45, 3.7, 0.3, 'AN API KEY = A HOTEL KEY CARD', size=10, bold=True, color=M)
+    text(s, 5.35, 1.9, 3.7, 3.0, ['Opens only certain doors', 'Can be cancelled at any time', 'But anyone holding it can use it, and you pay'], size=14, color='FFFFFF', bullets=True, space=10)
+
+    s = slide(p, 'TITLE_ONLY', 'Three places a key must NEVER go', notes='One place only: n8n Credentials, encrypted and hidden after saving.')
+    tag(s, V)
+    for i, (ic, h1, b1) in enumerate([('MessagesSquare', 'Chats', 'ChatGPT, Claude, WhatsApp, Slack'), ('Sheet', 'Spreadsheets & docs', 'Including your Google Sheet database'), ('Mail', 'Emails & screenshots', 'Even "just to myself"')]):
+        x = 0.78 + i * 2.15
+        box(s, x, 1.3, 1.98, 2.5, fill=CARD, shadow=True)
+        icon(s, ic, x + 0.66, 1.45, 0.66, bg=RED)
+        text(s, x + 0.1, 2.25, 1.78, 0.4, 'NEVER', size=11, bold=True, color=RED, align='c')
+        text(s, x + 0.1, 2.6, 1.78, 0.45, h1, size=13, bold=True, color=G, align='c')
+        text(s, x + 0.1, 3.05, 1.78, 0.7, b1, size=10, color=MUTED, align='c')
+    box(s, 7.23, 1.3, 1.99, 2.5, fill=G, shadow=True)
+    icon(s, 'Lock', 7.89, 1.45, 0.66, bg=M, color='g')
+    text(s, 7.33, 2.25, 1.79, 0.4, 'ALWAYS', size=11, bold=True, color=M, align='c')
+    text(s, 7.33, 2.6, 1.79, 0.45, 'n8n Credentials', size=13, bold=True, color='FFFFFF', align='c')
+    text(s, 7.33, 3.05, 1.79, 0.7, 'Encrypted, hidden after saving', size=10, color=LM, align='c')
+    box(s, 0.78, 4.1, 8.44, 1.0, fill=TINT)
+    text(s, 1.0, 4.1, 8.0, 1.0, [[('Keep a key register, not a key store: ', {'bold': True, 'color': G}), 'write down WHERE each key lives and when to renew it, never the key itself.']], size=13, anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', 'Getting your Claude API key', notes='console.anthropic.com is the developer console, not the chat website.')
+    tag(s, V)
+    logo(s, 'claude', 0.9, 1.35, 2.6, 0.8)
+    text(s, 0.78, 2.3, 4.0, 0.4, 'console.anthropic.com', size=16, bold=True, color=G, font=MONO)
+    text(s, 0.78, 2.75, 4.0, 0.4, 'The developer console, not the chat website', size=12, color=MUTED)
+    box(s, 0.78, 3.35, 4.0, 1.75, fill=TINT)
+    text(s, 1.0, 3.45, 3.6, 1.6, [[('Claude Pro / ChatGPT Plus do NOT cover API usage. ', {'bold': True, 'color': RED}), 'The API is billed separately, pay-as-you-go.']], size=12, anchor='m')
+    for i, t_ in enumerate(['API Keys', 'Create Key and give it a name', 'Copy it (shown only once!)', 'Paste it straight into n8n']):
+        y = 1.35 + i * 0.72
+        numdot(s, i + 1, 5.1, y + 0.06)
+        text(s, 5.65, y, 3.55, 0.55, t_, size=14, anchor='m')
+    text(s, 5.1, 4.35, 4.1, 0.7, 'OpenAI instead? platform.openai.com → API keys → Create new secret key', size=11, color=MUTED)
+
+    s = slide(p, 'TITLE_ONLY', 'Your spending safety rail', notes='Prepaid credits, auto reload off, a monthly limit and an email alert.')
+    tag(s, V)
+    for i, (ic, h1, b1) in enumerate([('Wallet', 'Prepaid credits', 'Start with the minimum top-up'), ('Ban', 'Auto reload OFF', 'Usage simply stops when credit runs out'), ('Gauge', 'Monthly limit + alert', 'e.g. a $10 limit and a $5 email alert')]):
+        x = 0.78 + i * 2.88
+        box(s, x, 1.4, 2.68, 2.6, fill=(G if i == 1 else CARD), shadow=True)
+        icon(s, ic, x + 0.99, 1.6, 0.7, bg=(M if i == 1 else G), color=('g' if i == 1 else 'w'))
+        text(s, x + 0.15, 2.45, 2.38, 0.45, h1, size=16, bold=True, color=('FFFFFF' if i == 1 else G), align='c')
+        text(s, x + 0.15, 2.95, 2.38, 0.9, b1, size=11, color=('FFFFFF' if i == 1 else MUTED), align='c')
+    text(s, 0.78, 4.35, 8.44, 0.5, 'Even if a workflow misbehaves, you stay in control of the bill.', size=13, color=MUTED, align='c')
+
+    s = slide(p, 'TITLE_ONLY', 'What does it cost?', notes='Prices change: always check the current pricing page.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 3.6, 1.6, fill=G, shadow=True)
+    text(s, 0.98, 1.4, 3.2, 0.3, 'BILLED IN TOKENS', size=10, bold=True, color=M)
+    text(s, 0.98, 1.75, 3.2, 1.1, [[('1,000 tokens', {'bold': True, 'color': M, 'size': 20})], 'about 750 words'], size=14, color='FFFFFF')
+    for i, (a, b1, c) in enumerate([('Hello world email', '≈ 350 tokens in + 200 out', '≈ $0.003'), ('One Stocky question', 'reads stock data, then answers', '2-4 cents'), ('20 questions a day', '× 22 working days', '≈ $13 / month')]):
+        y = 1.3 + i * 1.1
+        box(s, 4.65, y, 4.57, 0.95, fill=CARD, shadow=True)
+        text(s, 4.85, y + 0.08, 2.6, 0.4, a, size=13, bold=True, color=G)
+        text(s, 4.85, y + 0.48, 2.6, 0.4, b1, size=10, color=MUTED)
+        text(s, 7.3, y, 1.8, 0.95, c, size=17, bold=True, color=T, align='r', anchor='m', font=HEAD)
+    box(s, 0.78, 3.15, 3.6, 1.95, fill=TINT)
+    text(s, 1.0, 3.2, 3.2, 1.85, [[('AI is cheap when you brief it well. ', {'bold': True, 'color': G}), 'Example prices at the time of recording; check the current pricing page.']], size=12, anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', 'Anatomy of the hello-world workflow', notes='Manual Trigger → AI Agent, with the Anthropic Chat Model plugged into the Chat Model plug.')
+    tag(s, V)
+    for i, (ic, t_, col) in enumerate([('MousePointerClick', 'Manual Trigger', G), ('Bot', 'AI Agent', G)]):
+        x = 1.2 + i * 3.6
+        box(s, x, 1.4, 2.4, 1.1, fill=CARD, shadow=True)
+        icon(s, ic, x + 0.2, 1.62, 0.66, bg=col)
+        text(s, x + 1.0, 1.4, 1.35, 1.1, t_, size=14, bold=True, color=G, anchor='m')
+    icon(s, 'ArrowRight', 3.85, 1.75, 0.5, color='m', bg=None)
+    for i, (ic, h1, b1, on) in enumerate([('Brain', 'Chat Model', 'the brain: Anthropic Chat Model, credential "Anthropic – BrightLeaf"', True),
+                                         ('NotebookPen', 'Memory', 'the notepad (Video 6)', False), ('Wrench', 'Tool', 'the hands (Video 6)', False)]):
+        x = 0.78 + i * 2.88
+        box(s, x, 3.0, 2.68, 2.0, fill=(G if on else CARD), line=(None if on else 'C9D6D2'), shadow=on)
+        icon(s, ic, x + 0.2, 3.2, 0.55, bg=(M if on else 'B8C4C0'), color=('g' if on else 'w'))
+        text(s, x + 0.9, 3.2, 1.7, 0.55, h1, size=15, bold=True, color=('FFFFFF' if on else MUTED), anchor='m')
+        text(s, x + 0.2, 3.9, 2.3, 1.0, b1, size=11, color=('FFFFFF' if on else MUTED))
+    text(s, 0.78, 2.6, 8.44, 0.35, "THE AI AGENT'S THREE PLUGS (TODAY ONLY THE BRAIN IS CONNECTED)", size=10, bold=True, color=T)
+
+    s = slide(p, 'TITLE_ONLY', 'System message vs user message', notes='The system message stays the same; the user message changes every run.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.12, 2.4, fill=G, shadow=True)
+    icon(s, 'IdCard', 0.98, 1.48, 0.55, bg=M, color='g')
+    text(s, 1.65, 1.48, 3.1, 0.55, 'System message', size=16, bold=True, color='FFFFFF', anchor='m')
+    text(s, 0.98, 2.15, 3.75, 1.5, [[('The job description. ', {'bold': True, 'color': M}), 'Stays the same.'], '"You are Stocky… polite… under 120 words… never invent facts."'], size=12, color='FFFFFF', space=6)
+    box(s, 5.1, 1.3, 4.12, 2.4, fill='FFF4CC', shadow=True)
+    icon(s, 'StickyNote', 5.3, 1.48, 0.55, bg='E0A100')
+    text(s, 5.97, 1.48, 3.1, 0.55, 'User message', size=16, bold=True, color=G, anchor='m')
+    text(s, 5.3, 2.15, 3.75, 1.5, [[("Today's task. ", {'bold': True, 'color': G}), 'Changes every run.'], 'PO P00027 · BL-1005 · 40 sets · 3 days late · stock 18 vs reorder point 25'], size=12, space=6)
+    box(s, 0.78, 3.95, 8.44, 1.15, fill=TINT)
+    icon(s, 'Mail', 1.0, 4.25, 0.55, bg=T)
+    text(s, 1.75, 3.95, 7.3, 1.15, [[('Result: ', {'bold': True, 'color': G}), 'a polite, specific supplier follow-up email in about 4 seconds.']], size=14, anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', 'The Odoo key + n8n credential', notes='Settings → Activate the developer mode → Users → your user → Account Security → New API Key.')
+    tag(s, V)
+    text(s, 0.78, 1.3, 4.2, 0.3, 'IN ODOO', size=10, bold=True, color=T)
+    text(s, 0.78, 1.6, 4.2, 2.0, ['Settings → Activate the developer mode', 'Users & Companies → Users → your user', 'Account Security → New API Key'], size=12, bullets=True, space=6)
+    text(s, 0.78, 3.1, 4.2, 0.3, 'TOP 3 ERRORS', size=10, bold=True, color=RED)
+    text(s, 0.78, 3.4, 4.2, 1.7, ['Extra text after .odoo.com in the Site URL', 'A typo in the database name', 'Your password instead of the API key'], size=12, bullets=True, space=6)
+    box(s, 5.2, 1.3, 4.02, 3.8, fill=CARD, shadow=True)
+    text(s, 5.4, 1.42, 3.6, 0.3, 'n8n "ODOO API" CREDENTIAL = 4 LINES', size=10, bold=True, color=T)
+    for i, (k, v) in enumerate([('Site URL', 'https://brightleaf-demo.odoo.com'), ('Username', 'sarah@…'), ('API Key', '••••••••••••'), ('Database Name', 'brightleaf-demo')]):
+        y = 1.8 + i * 0.62
+        text(s, 5.4, y, 3.6, 0.25, k, size=10, bold=True, color=MUTED)
+        text(s, 5.4, y + 0.24, 3.6, 0.32, v, size=11, color=G, font=MONO)
+    pill(s, 5.4, 4.4, 3.6, 0.45, 'Connection tested successfully', fill='1E9E50', size=11)
+
+    s = slide(p, 'TITLE_ONLY', 'Recap and your next steps', notes='Three takeaways, the Toolkit Setup activity and the quiz, then Video 6.')
+    tag(s, V)
+    recap(s, ['n8n is a recipe card: trigger, nodes, connections, executions.', 'Keys live only in n8n Credentials, with a spending safety rail.', 'AI is cheap when you brief it well.'],
+          [('FileSpreadsheet', 'Activity (25-35 min)', 'V05_Activity_Toolkit_Setup.xlsx: setup checklist, credentials safety log, cost estimator'),
+           ('HelpCircle', 'Knowledge check', '10 questions, about 10 minutes'), ('PlayCircle', 'Next: Video 6', 'Your First Agent: Stocky Reads the ERP')],
+          [[('Common mistakes: ', {'bold': True, 'color': G}), 'a key pasted in a chat or sheet, no spending limit, extra text in the Odoo Site URL.']])
+    credits(p, 'Video 5')
+    return p
+
+
+def build_v06():
+    p = new_deck()
+    V = 'VIDEO 6 · YOUR FIRST AGENT'
+    C6 = os.path.join(CAP, 'cap06')
+    s = slide(p, 'TITLE', 'Your First Agent', notes='In this lesson: build Stocky v1, a read-only chat agent that answers stock questions from live Odoo data.')
+    text(s, 0.78, 2.9, 5.6, 0.5, 'Stocky Reads the ERP', size=22, color=G, bold=True)
+    text(s, 0.78, 3.9, 5.6, 0.4, 'The ERP Agent Blueprint · Video 6', size=16, color=G, bold=True)
+    text(s, 0.78, 4.3, 5.6, 0.4, 'Beginner · 22 minutes · n8n + Odoo + Claude', size=13, color=MUTED)
+    icon(s, 'Bot', 6.85, 1.25, 2.3, bg=G)
+    pill(s, 6.75, 3.75, 2.5, 0.42, "What's running low?", fill=M, color=G, size=13)
+
+    s = slide(p, 'TITLE_ONLY', '40 minutes vs 10 seconds', notes="Sarah's morning stock check takes about 40 minutes a day. With Stocky, one question.")
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.6, 3.8, fill=CARD, shadow=True)
+    text(s, 1.0, 1.42, 4.2, 0.3, "SARAH'S MORNING TODAY", size=10, bold=True, color=RED)
+    for i, t_ in enumerate(['Export stock from Odoo', "Open last week's Excel", 'VLOOKUP the reorder points', 'Colour the red rows', 'Email Tom']):
+        y = 1.8 + i * 0.46
+        numdot(s, i + 1, 1.0, y, d=0.34, fill=TINT, size=11)
+        text(s, 1.45, y - 0.03, 3.8, 0.4, t_, size=12, anchor='m')
+    text(s, 1.0, 4.2, 4.2, 0.7, [[('≈ 40 min a day', {'bold': True, 'color': RED, 'size': 20})], '3+ hours a week'], size=12, color=MUTED)
+    box(s, 5.65, 1.3, 3.57, 3.8, fill=G, shadow=True)
+    text(s, 5.85, 1.42, 3.2, 0.3, 'WITH STOCKY', size=10, bold=True, color=M)
+    box(s, 5.85, 2.0, 3.17, 0.7, fill='FFFFFF', radius=0.3)
+    text(s, 5.85, 2.0, 3.17, 0.7, '"What\'s running low?"', size=15, bold=True, color=G, align='c', anchor='m')
+    text(s, 5.85, 3.2, 3.17, 1.0, '≈ 10 sec', size=40, bold=True, color=M, align='c', font=HEAD)
+
+    s = slide(p, 'TITLE_ONLY', 'What we build today: Stocky v1', notes='Chat Trigger, AI Agent, Claude, Simple Memory and three read-only Odoo tools.')
+    tag(s, V)
+    pic(s, crop(os.path.join(C6, 's2_full_canvas.png'), (760, 700, 3160, 1600), 'v6_canvas'), 0.78, 1.25, 5.4, 2.6)
+    for i, (ic, h1, b1) in enumerate([('MessageSquare', 'Chat Trigger', 'the doorbell'), ('Brain', 'Claude', 'the brain'), ('NotebookPen', 'Simple Memory', 'the notepad'), ('Wrench', '3 Odoo tools', 'the hands')]):
+        y = 1.25 + i * 0.68
+        icon(s, ic, 6.45, y + 0.05, 0.48, bg=G)
+        text(s, 7.05, y, 2.2, 0.3, h1, size=13, bold=True, color=G)
+        text(s, 7.05, y + 0.3, 2.2, 0.3, b1, size=11, color=MUTED)
+    box(s, 0.78, 4.15, 8.44, 0.95, fill=TINT)
+    icon(s, 'Eye', 1.0, 4.35, 0.55, bg=T)
+    text(s, 1.75, 4.15, 7.3, 0.95, [[('Read-only: ', {'bold': True, 'color': G}), 'Stocky can look, not touch. Safe to experiment with.']], size=14, anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', 'A brain without tools is just a chatbot', notes='The first test, with no tools: Stocky cannot see the inventory.')
+    tag(s, V)
+    for i, (ic, h1, q, a, dark) in enumerate([('MessageSquare', 'Chatbot: brain only', '"How many Pallet Jack Wheels do we have?"', '"I don\'t have access to your inventory data."', False),
+                                             ('Bot', 'Agent: brain + tools', '"How many Pallet Jack Wheels do we have?"', '"18 sets of BL-1005, below the reorder point of 25."', True)]):
+        x = 0.78 + i * 4.32
+        box(s, x, 1.3, 4.12, 2.6, fill=(G if dark else CARD), shadow=True)
+        icon(s, ic, x + 0.25, 1.5, 0.55, bg=(M if dark else 'B8C4C0'), color=('g' if dark else 'w'))
+        text(s, x + 0.95, 1.5, 3.0, 0.55, h1, size=16, bold=True, color=('FFFFFF' if dark else G), anchor='m')
+        text(s, x + 0.25, 2.25, 3.7, 0.6, q, size=12, color=(LM if dark else MUTED))
+        text(s, x + 0.25, 2.9, 3.7, 0.9, a, size=13, bold=True, color=('FFFFFF' if dark else RED))
+    box(s, 0.78, 4.15, 8.44, 0.95, fill=TINT)
+    text(s, 1.0, 4.15, 8.0, 0.95, [[('Agent = ', {'bold': True, 'color': G}), ('brain + tools + instructions', {'bold': True, 'color': T})]], size=18, anchor='m', align='c')
+
+    s = slide(p, 'TITLE_ONLY', "Simple Memory = the intern's notepad", notes='Context Window Length 10: Stocky remembers the last 10 messages of this conversation.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.0, 3.8, fill='FFF4CC', shadow=True)
+    icon(s, 'NotebookPen', 1.0, 1.5, 0.6, bg='E0A100')
+    text(s, 1.75, 1.5, 2.9, 0.6, 'Context Window Length = 10', size=14, bold=True, color=G, anchor='m')
+    text(s, 1.0, 2.35, 3.6, 2.6, ['"Which supplier provides BL-1005?"', '→ Global Lift Parts, 21 days', '"And what about the hydraulic oil?"', '→ Gulf Lubricants, 14 days'], size=12, space=6)
+    for i, (ic, h1, b1, ok) in enumerate([('CircleCheck', 'Remembers', 'the last 10 messages of THIS conversation', True), ('CircleCheck', 'Makes follow-ups work', '"And what about…?" makes sense', True), ('CircleX', 'Does NOT remember forever', 'A new chat starts with a blank page', False)]):
+        card(s, 5.05, 1.3 + i * 1.28, 4.17, 1.12, h1, b1, ic=ic, icon_bg=('1E9E50' if ok else RED), head_size=14, body_size=11)
+
+    s = slide(p, 'TITLE_ONLY', 'Three drawers, three tools', notes='Each tool opens one drawer in Odoo and reads only the fields it needs.')
+    tag(s, V)
+    for i, (nm, model, fl) in enumerate([('get_products_and_stock', 'product.product', 'default_code · name · qty_available · standard_price'),
+                                       ('get_reorder_rules', 'stock.warehouse.orderpoint', 'product_id · product_min_qty · product_max_qty'),
+                                       ('get_supplier_info', 'product.supplierinfo', 'partner_id · product_tmpl_id · price · min_qty · delay')]):
+        y = 1.3 + i * 1.12
+        box(s, 0.78, y, 8.44, 0.98, fill=(G if i == 0 else CARD), shadow=True)
+        numdot(s, i + 1, 0.98, y + 0.27, fill=(M if i == 0 else TINT))
+        text(s, 1.6, y + 0.1, 4.0, 0.4, nm, size=14, bold=True, color=('FFFFFF' if i == 0 else G), font=MONO)
+        text(s, 5.6, y + 0.1, 3.5, 0.4, model, size=11, color=(LM if i == 0 else T), align='r', font=MONO)
+        text(s, 1.6, y + 0.52, 7.5, 0.4, fl, size=11, color=('FFFFFF' if i == 0 else MUTED))
+    text(s, 0.78, 4.7, 8.44, 0.4, [[('Watch out: ', {'bold': True, 'color': RED}), 'in Odoo, delay = the lead time in days, not "late".']], size=13)
+
+    s = slide(p, 'TITLE_ONLY', 'Setting up an Odoo tool', notes='Credential, Custom Resource, Get Many, Return All, and only the fields you need.')
+    tag(s, V)
+    pic(s, crop(os.path.join(C6, 's2_tool1_ndv.png'), (1480, 180, 2380, 1480), 'v6_tool'), 0.78, 1.2, 3.4, 3.9)
+    for i, (k, v) in enumerate([('Credential', 'Odoo – BrightLeaf'), ('Resource', 'Custom Resource → product.product'), ('Operation', 'Get Many · Return All ON'),
+                                ('Fields to Include', 'only what the job needs'), ('Tool Description', 'the label on the drawer, in plain English')]):
+        y = 1.3 + i * 0.75
+        numdot(s, i + 1, 4.55, y + 0.08, d=0.4, size=12)
+        text(s, 5.1, y, 4.1, 0.3, k, size=13, bold=True, color=G)
+        text(s, 5.1, y + 0.3, 4.1, 0.35, v, size=11, color=MUTED)
+
+    s = slide(p, 'TITLE_ONLY', 'Give the intern the page, not the binder', notes='Empty Fields to Include means dozens of fields per product: more tokens, more cost, more confusion.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.0, 2.6, fill=CARD, shadow=True)
+    icon(s, 'BookOpen', 1.0, 1.5, 0.6, bg=RED)
+    text(s, 1.75, 1.5, 2.9, 0.6, 'The whole binder', size=15, bold=True, color=RED, anchor='m')
+    text(s, 1.0, 2.3, 3.6, 1.5, ['Fields to Include left empty', 'Dozens of fields per product'], size=12, bullets=True, space=4)
+    box(s, 5.22, 1.3, 4.0, 2.6, fill=G, shadow=True)
+    icon(s, 'FileText', 5.44, 1.5, 0.6, bg=M, color='g')
+    text(s, 6.19, 1.5, 2.9, 0.6, 'The page they need', size=15, bold=True, color='FFFFFF', anchor='m')
+    text(s, 5.44, 2.3, 3.6, 1.5, ['default_code (the SKU)', 'name · qty_available · standard_price'], size=12, color='FFFFFF', bullets=True, space=4)
+    for i, t_ in enumerate(['Fewer tokens = lower cost', 'Faster answers', 'Less room for confusion']):
+        pill(s, 0.78 + i * 2.88, 4.3, 2.68, 0.5, t_, fill=TINT, color=G, size=12)
+
+    s = slide(p, 'TITLE_ONLY', 'The prompt anatomy', notes='A system prompt is a job description in five parts.')
+    tag(s, V)
+    pic(s, crop(os.path.join(C6, 's3_sys_full.png'), (1480, 780, 2300, 1960), 'v6_sys'), 6.2, 1.2, 3.0, 3.9)
+    for i, (h1, b1) in enumerate([('Role', 'Who it is and who it works for'), ('Goal', 'What success looks like'), ('Tools', 'What it can use, and when'),
+                                  ('Rules', 'Guardrails and business definitions'), ('Output format', 'How the answer should look')]):
+        y = 1.3 + i * 0.75
+        box(s, 0.78, y, 5.1, 0.62, fill=(G if i % 2 == 0 else CARD), shadow=True)
+        text(s, 0.98, y, 1.8, 0.62, h1, size=15, bold=True, color=(M if i % 2 == 0 else G), anchor='m')
+        text(s, 2.8, y, 3.0, 0.62, b1, size=11, color=('FFFFFF' if i % 2 == 0 else TX), anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', 'Rules are where your expertise lives', notes='The rules turn your business knowledge into instructions.')
+    tag(s, V)
+    for i, (ic, h1, b1, red) in enumerate([('ShieldCheck', 'Only answer from tool data', 'Never guess numbers, dates or orders', True), ('MessageCircleQuestion', 'Say "I don\'t know"', 'Then point to where to check in Odoo', True),
+                                         ('TriangleAlert', 'Running low', 'On hand at or below the reorder point', False), ('Eye', 'Watch list', 'Above the reorder point by 15% or less', False),
+                                         ('Lock', 'Read-only', "Can't create, change or delete anything", False), ('IdCard', 'Show the SKU', 'Always with the product name, e.g. BL-1005', False)]):
+        card(s, 0.78 + (i % 2) * 4.32, 1.25 + (i // 2) * 1.3, 4.12, 1.18, h1, b1, ic=ic, icon_bg=(RED if red else G), head_size=14, body_size=11)
+
+    s = slide(p, 'TITLE_ONLY', 'Output format', notes='One-line answer, a table sorted by percentage shortfall, and a source line.')
+    tag(s, V)
+    for i, t_ in enumerate(['Start with a one-line answer', 'Table: SKU | Product | On hand | Reorder point | Gap', 'Sort by % shortfall, the most urgent first', 'End with "Source: Odoo (live) –" + the tools used']):
+        y = 1.3 + i * 0.95
+        numdot(s, i + 1, 0.78, y + 0.12)
+        text(s, 1.35, y, 4.2, 0.7, t_, size=13, anchor='m')
+    pic(s, crop(os.path.join(C6, 's4_q1_answer.png'), (60, 560, 1180, 2100), 'v6_answer'), 5.7, 1.2, 3.5, 3.9)
+
+    s = slide(p, 'TITLE_ONLY', '"What\'s running low?" The answer', notes='Sorted by percentage shortfall, not units. That is why the boxes are last.')
+    tag(s, V)
+    rows = [('BL-1004', 'Safety Gloves', 420, 600, '-30%'), ('BL-1005', 'Pallet Jack Wheels', 18, 25, '-28%'), ('BL-1007', 'Hydraulic Oil 20L', 31, 40, '-23%'), ('BL-1002', 'Shipping Box', 1180, 1500, '-21%'), ('BL-1008', 'LED Light (watch)', 34, 30, '+13%')]
+    for i, (sku, nm, oh, rp, pc) in enumerate(rows):
+        y = 1.3 + i * 0.66
+        watch = i == 4
+        col = 'E0A100' if watch else RED
+        text(s, 0.78, y, 0.95, 0.5, sku, size=11, bold=True, color=G, anchor='m', font=MONO)
+        text(s, 1.75, y, 1.75, 0.5, nm, size=11, anchor='m')
+        frac = min(oh / rp, 1.2) / 1.2
+        box(s, 3.55, y + 0.1, 3.6, 0.3, fill='EEF2F1', radius=0.05, shape=MSO_SHAPE.RECTANGLE)
+        box(s, 3.55, y + 0.1, 3.6 * frac, 0.3, fill=col, radius=0.05, shape=MSO_SHAPE.RECTANGLE)
+        box(s, 3.55 + 3.6 / 1.2 - 0.01, y + 0.02, 0.03, 0.46, fill=TX, shape=MSO_SHAPE.RECTANGLE)
+        text(s, 7.25, y, 1.2, 0.5, f'{oh:,} / {rp:,}', size=11, anchor='m')
+        text(s, 8.4, y, 0.82, 0.5, pc, size=12, bold=True, color=col, anchor='m', align='r')
+    text(s, 3.55, 4.6, 5.6, 0.45, 'Bars: on hand vs reorder point (the black line). Boxes are last because they are sorted by % shortfall (-21%), not by units (-320).', size=10, color=MUTED)
+
+    s = slide(p, 'TITLE_ONLY', 'Supplier, lead time and memory', notes='The follow-up question works because of Simple Memory.')
+    tag(s, V)
+    for i, (q, sup, city, days, extra) in enumerate([('"Which supplier provides BL-1005 and what\'s the lead time?"', 'Global Lift Parts', 'Shenzhen', '21 days', '$38.00 per set · minimum order 10'),
+                                                     ('"And what about the hydraulic oil?"', 'Gulf Lubricants', 'Dubai', '14 days', '$54.00 per unit · memory at work')]):
+        x = 0.78 + i * 4.32
+        box(s, x, 1.3, 4.12, 3.0, fill=(G if i else CARD), shadow=True)
+        text(s, x + 0.2, 1.45, 3.7, 0.8, q, size=12, color=(LM if i else MUTED))
+        icon(s, 'Truck', x + 0.2, 2.35, 0.55, bg=(M if i else G), color=('g' if i else 'w'))
+        text(s, x + 0.9, 2.3, 3.0, 0.35, sup, size=15, bold=True, color=('FFFFFF' if i else G))
+        text(s, x + 0.9, 2.65, 3.0, 0.3, city, size=11, color=(LM if i else MUTED))
+        text(s, x + 0.2, 3.1, 3.7, 0.6, days, size=26, bold=True, color=(M if i else T), font=HEAD)
+        text(s, x + 0.2, 3.75, 3.7, 0.4, extra, size=11, color=('FFFFFF' if i else TX))
+    text(s, 0.78, 4.55, 8.44, 0.5, '"And what about…?" only works because Simple Memory keeps the conversation.', size=12, color=MUTED, align='c')
+
+    s = slide(p, 'TITLE_ONLY', 'Pause & think', notes='Compare the gap with the lead time.')
+    tag(s, V)
+    think(s, 'If you were Sarah, which product would you order FIRST, and why?',
+          ['Wheels (BL-1005): 7 below the reorder point, 21-day lead time from Shenzhen', 'Boxes (BL-1002): 320 below the reorder point, 5-day lead time from Chicago', 'Hint: compare the gap with the lead time, not just the size of the gap.'])
+
+    s = slide(p, 'TITLE_ONLY', 'Watch the agent think', notes='The Logs panel is the step-by-step diary; the Executions tab is the permanent logbook.')
+    tag(s, V)
+    for i, (ic, t_) in enumerate([('Brain', 'Think'), ('Wrench', 'Use a tool'), ('Search', 'Read the result'), ('MessageSquare', 'Answer')]):
+        x = 0.78 + i * 2.15
+        box(s, x, 1.3, 1.85, 1.5, fill=(G if i == 3 else CARD), shadow=True)
+        icon(s, ic, x + 0.6, 1.45, 0.62, bg=(M if i == 3 else G), color=('g' if i == 3 else 'w'))
+        text(s, x, 2.2, 1.85, 0.45, t_, size=13, bold=True, color=('FFFFFF' if i == 3 else G), align='c')
+        if i < 3:
+            icon(s, 'ArrowRight', x + 1.88, 1.85, 0.25, color='m', bg=None)
+    text(s, 0.78, 2.9, 8.44, 0.35, 'Loop: think → use a tool → read can repeat several times before the answer.', size=11, color=MUTED)
+    for i, (ic, h1, b1) in enumerate([('Activity', 'Logs panel', 'The step-by-step diary of one run'), ('History', 'Executions tab', 'The permanent logbook of every run')]):
+        card(s, 0.78 + i * 2.6, 3.4, 2.45, 1.7, h1, b1, ic=ic, head_size=13, body_size=11)
+    code(s, 6.0, 3.4, 3.22, 1.7, ['{"partner_id":', ' "Global Lift Parts",', ' "price": 38.0,', ' "delay": 21}'], size=11)
+
+    s = slide(p, 'TITLE_ONLY', 'The confident intern', notes='Jake said "Tuesday, sir." The LED lights had a 28-day lead time.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.0, 2.4, fill=CARD, shadow=True)
+    icon(s, 'ThumbsUp', 1.0, 1.5, 0.6, bg=RED)
+    text(s, 1.75, 1.5, 2.9, 0.6, 'Jake, the intern', size=15, bold=True, color=G, anchor='m')
+    text(s, 1.0, 2.3, 3.6, 0.6, '"Tuesday, sir."', size=22, bold=True, color=RED, font=HEAD)
+    text(s, 1.0, 2.95, 3.6, 0.7, 'The LED lights had a 28-day lead time from Shenzhen.', size=12, color=MUTED)
+    box(s, 5.05, 1.3, 4.17, 2.4, fill=G, shadow=True)
+    text(s, 5.25, 1.45, 3.8, 0.3, 'AI HALLUCINATION', size=10, bold=True, color=M)
+    text(s, 5.25, 1.85, 3.8, 1.8, ['AI produces the most likely-sounding words', 'Without data, it can still sound sure'], size=13, color='FFFFFF', bullets=True, space=8)
+    box(s, 0.78, 3.95, 8.44, 1.15, fill=TINT)
+    icon(s, 'TriangleAlert', 1.0, 4.25, 0.55, bg=RED)
+    text(s, 1.75, 3.95, 7.3, 1.15, [[('In supply chain, a confident wrong answer is worse than no answer.', {'bold': True, 'color': G})]], size=15, anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', 'Catch it, then fix it', notes='Weak prompt: invents an arrival date. Full prompt: I don\'t know, plus where to check.')
+    tag(s, V)
+    for i, (h1, a, b1, col) in enumerate([('Weak prompt', '"You are a helpful inventory assistant."', '"Expected to arrive in about three weeks, around the end of the month." Made up: Stocky never saw P00027.', RED),
+                                         ('Full prompt', 'Role · Goal · Tools · Rules · Output format', '"I don\'t know. That information isn\'t in the Odoo data I can see." Then: check Purchase → Orders.', '1E9E50')]):
+        x = 0.78 + i * 2.6
+        box(s, x, 1.3, 2.45, 3.8, fill=CARD, shadow=True)
+        pill(s, x + 0.2, 1.45, 2.05, 0.4, h1, fill=col, size=12)
+        text(s, x + 0.2, 2.0, 2.05, 0.8, a, size=10, bold=True, color=G)
+        text(s, x + 0.2, 2.8, 2.05, 2.2, b1, size=10)
+    box(s, 6.08, 1.3, 3.14, 3.8, fill=G, shadow=True)
+    text(s, 6.28, 1.42, 2.8, 0.3, '5 WAYS TO REDUCE HALLUCINATION', size=9, bold=True, color=M)
+    for i, t_ in enumerate(['Give real data through tools', '"Only answer from tool data"', '"Say I don\'t know"', 'Ask for the source', 'Test with trap questions']):
+        y = 1.8 + i * 0.62
+        numdot(s, i + 1, 6.28, y, d=0.36, size=11)
+        text(s, 6.75, y - 0.05, 2.4, 0.46, t_, size=11, color='FFFFFF', anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', 'Recap and your next steps', notes='Three takeaways, two activities and the quiz, then Video 7.')
+    tag(s, V)
+    recap(s, ['Agent = brain + tools + instructions, with clear tool names, descriptions and fields.', 'Prompt anatomy: Role, Goal, Tools, Rules, Output format.', 'Trust but verify: logs, ERP checks, trap questions.'],
+          [('FileText', 'Activities (about 1 hour)', 'V06_Activity_Stocky_Prompt_Builder.docx + V06_Activity_Test_Question_Bank.xlsx (target 18/20)'),
+           ('HelpCircle', 'Knowledge check', '10 questions, about 10 minutes'), ('PlayCircle', 'Next: Video 7', 'Agents That Take Action: draft purchase orders with human approval')],
+          [[('Common mistakes: ', {'bold': True, 'color': G}), 'empty Fields to Include, vague tool descriptions, a one-line prompt, never testing with traps.']])
+    credits(p, 'Video 6')
+    return p
+
+
 if __name__ == '__main__':
     only = sys.argv[2:]
-    for v, fn in [('01', build_v01), ('02', build_v02), ('03', build_v03), ('04', build_v04)]:
+    for v, fn in [('01', build_v01), ('02', build_v02), ('03', build_v03), ('04', build_v04), ('05', build_v05), ('06', build_v06)]:
         if not only or v in only:
             fn().save(os.path.join(ROOT, f'Video_{v}', f'V{v}_Slides.pptx'))
     print('ok')

@@ -1,0 +1,1 @@
+Here's a mistake I see all the time. The alarm clock needs to know which time zone it lives in. Click the three dots, Settings, and set Timezone to America/New_York, because Columbus runs on Eastern Time, or whatever your warehouse uses. Otherwise 8am might be 8am in London.

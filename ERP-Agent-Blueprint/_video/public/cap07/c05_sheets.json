@@ -1,0 +1,32 @@
+{
+ "Every Morning 8am": {
+  "x": 453,
+  "y": 354,
+  "w": 96,
+  "h": 96
+ },
+ "Get Stock from Odoo": {
+  "x": 693,
+  "y": 354,
+  "w": 96,
+  "h": 96
+ },
+ "Below Reorder Point": {
+  "x": 933,
+  "y": 354,
+  "w": 96,
+  "h": 96
+ },
+ "Calculate Order": {
+  "x": 1173,
+  "y": 354,
+  "w": 96,
+  "h": 96
+ },
+ "Find Supplier": {
+  "x": 1413,
+  "y": 354,
+  "w": 96,
+  "h": 96
+ }
+}

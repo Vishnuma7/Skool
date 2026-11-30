@@ -1,0 +1,1 @@
+Duplicate that node, connect the copy to the false exit, call it "Ask Sarah", and change the email address. Same email, different approver.

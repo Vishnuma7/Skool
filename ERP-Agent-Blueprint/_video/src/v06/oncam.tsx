@@ -11,7 +11,7 @@ import {clipInfo, C16A_END, C16B_START, C16B_END, QUOTE_LEAD} from './timeline';
 import {Graphic} from '../components/OnCam';
 import {Chip, Counter, Heading, Item, Kicker, NameBar, Stage as BaseStage} from '../components/Gfx';
 /** Stage with bigger content (V06: less empty space in the side cards). */
-const Stage: React.FC<{f: number; children: React.ReactNode; style?: React.CSSProperties; z?: number}> = ({f, children, style, z = 1.45}) => (
+const Stage: React.FC<{f: number; children: React.ReactNode; style?: React.CSSProperties; z?: number}> = ({f, children, style, z = 1.3}) => (
   <BaseStage f={f} style={style}><div style={{zoom: z}}>{children}</div></BaseStage>
 );
 import {Face, StockyBot} from '../components/Art';
@@ -30,7 +30,7 @@ const NEVER = 1e9;
 // ================================================================ INTRO
 const STEPS = ['Opens Odoo, exports the stock list', "Finds last week's Excel with reorder points", 'Runs a VLOOKUP, fixes rows that don\'t match', 'Highlights what\'s running low', 'Sends Tom a list'];
 const Morning: React.FC<{f: number; mins: number; steps: number[]; boxes: number; week: number; secs: number}> = ({f, mins, steps, boxes, week, secs}) => (
-  <Stage f={f} style={{padding: '40px 50px'}} z={1.3}>
+  <Stage f={f} style={{padding: '40px 50px'}} z={1.15}>
     <Kicker f={f}>Every morning</Kicker>
     <div style={{display: 'flex', alignItems: 'center', gap: 20, marginTop: 4}}>
       <Face name="sarah" size={84} />
@@ -54,7 +54,7 @@ const Morning: React.FC<{f: number; mins: number; steps: number[]; boxes: number
   </Stage>
 );
 const Journey: React.FC<{f: number; ats: number[]; now: number}> = ({f, ats, now}) => (
-  <Stage f={f}>
+  <Stage f={f} z={1.2}>
     <Kicker f={f}>Today: Stocky v1</Kicker>
     <div style={{display: 'flex', alignItems: 'center', gap: 24}}>
       <StockyBot size={150} f={f} wave={f < 60} />
@@ -69,7 +69,7 @@ const Journey: React.FC<{f: number; ats: number[]; now: number}> = ({f, ats, now
   </Stage>
 );
 const Parts: React.FC<{f: number; ats: number[]; table: number}> = ({f, ats, table}) => (
-  <Stage f={f} style={{padding: '40px 50px'}} z={1.25}>
+  <Stage f={f} style={{padding: '40px 50px'}} z={1.12}>
     <Kicker f={f}>What Stocky gets today</Kicker>
     {[{t: 'A chat window', s: 'Sarah asks questions', I: MessageSquare as I, c: C.blue},
       {t: 'A brain powered by Claude', s: 'Anthropic Chat Model', logo: 'claude_mark' as const, c: '#D97757'},
@@ -86,7 +86,7 @@ const Parts: React.FC<{f: number; ats: number[]; table: number}> = ({f, ats, tab
   </Stage>
 );
 const Trace: React.FC<{f: number; ats: number[]; src: number; hall: number}> = ({f, ats, src, hall}) => (
-  <Stage f={f} z={1.3}>
+  <Stage f={f} z={1.2}>
     <Kicker f={f}>Don't take it on trust</Kicker>
     <Heading f={f} size={44}>Open the execution log</Heading>
     <div style={{marginTop: 22}}>
@@ -172,7 +172,7 @@ const PART5 = [
   {t: 'Output format', s: 'How the answer looks', ex: 'One-line answer → table (SKU · Product · On hand · Reorder point · Gap), sorted by urgency → Source', c: '#7C3AED'},
 ];
 const Anatomy: React.FC<{f: number; ats: number[]; active: number}> = ({f, ats, active}) => (
-  <Stage f={f} style={{padding: '38px 46px'}} z={1.3}>
+  <Stage f={f} style={{padding: '38px 46px'}} z={1.2}>
     <Kicker f={f}>The five-part prompt anatomy</Kicker>
     {PART5.map((p, i) => {
       const on = i === active;
@@ -199,7 +199,7 @@ const c8 = (): Graphic[] => {
       <Stage f={f}>
         <Kicker f={f}>Stocky so far</Kicker>
         {[{t: 'Chat window', I: MessageSquare}, {t: 'Brain', I: Brain}, {t: 'Memory', I: NotebookPen}, {t: '3 tools that read Odoo', I: Hand}].map((x, i) => (
-          <Item key={x.t} f={f} at={6 + i * 6} icon={ic(x.I as I)} color={C.green} size={28}>{x.t}</Item>))}
+          <Item key={x.t} f={f} at={[rel(a, cue(8, 'a chat window')), rel(a, cue(8, 'a brain')), rel(a, cue(8, 'some memory')), rel(a, cue(8, 'and 3 tools'))][i]} icon={ic(x.I as I)} color={C.green} size={28}>{x.t}</Item>))}
       </Stage>)},
     {a: miss, b: think - 0.3, side: true, el: ({f}) => (
       <Stage f={f}>
@@ -488,7 +488,7 @@ export const JakeQuote: React.FC<{f: number}> = ({f}) => <QuoteScene f={f} who="
 // ================================================================ OUTRO
 const CAN = ['Connect to Odoo', 'Read live inventory', 'Compare stock to reorder points', 'Look up supplier details', 'Answer in plain English', 'Show where answers came from', "Admit when it doesn't know"];
 const Recap: React.FC<{f: number; ats: number[]; code: number}> = ({f, ats, code}) => (
-  <Stage f={f} style={{padding: '38px 48px'}} z={1.3}>
+  <Stage f={f} style={{padding: '38px 48px'}} z={1.2}>
     <Kicker f={f}>What we built</Kicker>
     <div style={{display: 'flex', alignItems: 'center', gap: 18}}><StockyBot size={90} f={f} /><Heading f={f} size={42}>Stocky can now…</Heading></div>
     <div style={{marginTop: 14, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 18px'}}>
@@ -506,7 +506,7 @@ const Takeaways: React.FC<{f: number; ats: number[]; active: number; subs?: numb
     {t: 'Trust, but verify', s: ['Check the execution log · compare with Odoo', 'Test with questions it shouldn\'t be able to answer']},
   ];
   return (
-    <Stage f={f} style={{padding: '40px 48px'}} z={1.4}>
+    <Stage f={f} style={{padding: '40px 48px'}} z={1.3}>
       <Kicker f={f}>3 things to remember</Kicker>
       {T3.map((x, i) => (
         <div key={x.t} style={{display: 'flex', gap: 18, padding: '16px 18px', marginBottom: 12, borderRadius: 20, background: i === active ? C.blueSoft : '#F8FAFC',
@@ -522,7 +522,7 @@ const Takeaways: React.FC<{f: number; ats: number[]; active: number; subs?: numb
   );
 };
 const Activity: React.FC<{f: number; a1: number; a2: number; chips: number[]; goal: number; quiz: number}> = ({f, a1, a2, chips, goal, quiz}) => (
-  <Stage f={f} style={{padding: '40px 48px'}} z={1.35}>
+  <Stage f={f} style={{padding: '40px 48px'}} z={1.25}>
     <Kicker f={f}>Put it into practice</Kicker>
     <div style={{padding: '18px 22px', borderRadius: 20, background: C.blueSoft, opacity: pop(f, a1)}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 14}}><div style={{width: 54, height: 54, borderRadius: 14, background: '#2B579A', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><FileText size={30} color={C.white} /></div>
@@ -543,7 +543,7 @@ const Activity: React.FC<{f: number; a1: number; a2: number; chips: number[]; go
   </Stage>
 );
 const Next7: React.FC<{f: number; read: number; act: number; prep: number; human: number; step: number}> = ({f, read, act, prep, human, step}) => (
-  <Stage f={f} z={1.3}>
+  <Stage f={f} z={1.2}>
     <Kicker f={f}>Next · Video 7</Kicker>
     <Heading f={f} size={44}>Agents That Take Action</Heading>
     <div style={{fontSize: 24, fontWeight: 700, color: C.slate, marginTop: 4}}>Draft purchase orders with human approval</div>

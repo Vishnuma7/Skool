@@ -1,0 +1,1 @@
+Now Stocky joins the party. Add an AI Agent node, call it "Stocky Writes Request", and plug in the Claude chat model, the intern's brain, just like in Video 6. This time there's no chat box, so set "Source for Prompt" to "Define below".

@@ -1,0 +1,1 @@
+Last thing: switch the workflow on with the Active toggle, or the Publish button in newer versions of n8n. From tomorrow, 8am, it runs by itself.

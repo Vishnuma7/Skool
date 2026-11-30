@@ -1,0 +1,74 @@
+{
+ "parameter-item": {
+  "x": 41,
+  "y": 120,
+  "w": 448,
+  "h": 63
+ },
+ "Trigger Interval FixedExpression": {
+  "x": 41,
+  "y": 195,
+  "w": 448,
+  "h": 398.1953125
+ },
+ "Trigger Interval FixedExpression+": {
+  "x": 41,
+  "y": 195,
+  "w": 448,
+  "h": 398.1953125
+ },
+ "Trigger Interval FixedExpression++": {
+  "x": 54,
+  "y": 264,
+  "w": 422,
+  "h": 56
+ },
+ "Trigger Interval FixedExpression+++": {
+  "x": 54,
+  "y": 264,
+  "w": 422,
+  "h": 56
+ },
+ "parameter-input-field": {
+  "x": 54,
+  "y": 290,
+  "w": 422,
+  "h": 30
+ },
+ "Days Between Triggers FixedExpressionMus": {
+  "x": 54,
+  "y": 332,
+  "w": 422,
+  "h": 74.1953125
+ },
+ "Days Between Triggers FixedExpressionMus+": {
+  "x": 54,
+  "y": 332,
+  "w": 422,
+  "h": 74.1953125
+ },
+ "Trigger at Hour FixedExpression": {
+  "x": 54,
+  "y": 418.1953125,
+  "w": 422,
+  "h": 56
+ },
+ "Trigger at Hour FixedExpression+": {
+  "x": 54,
+  "y": 418.1953125,
+  "w": 422,
+  "h": 56
+ },
+ "Trigger at Minute FixedExpression": {
+  "x": 54,
+  "y": 486.1953125,
+  "w": 422,
+  "h": 54
+ },
+ "Trigger at Minute FixedExpression+": {
+  "x": 54,
+  "y": 486.1953125,
+  "w": 422,
+  "h": 54
+ }
+}

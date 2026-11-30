@@ -1,0 +1,1 @@
+Each row is one labelled shopping list. Product name, quantity, reorder point. Exactly like the JSON we saw in Video 3. Rename this node "Get Stock from Odoo". Notice that everything so far is green. We're only looking.

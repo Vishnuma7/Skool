@@ -1,0 +1,104 @@
+{
+ "Credential *": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 116.1953125
+ },
+ "Resource": {
+  "x": 767,
+  "y": 180.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "Operation+": {
+  "x": 767,
+  "y": 248.1953125,
+  "w": 387,
+  "h": 56
+ },
+ "To FixedExpression": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 58
+ },
+ "To FixedExpression+": {
+  "x": 767,
+  "y": 316.1953125,
+  "w": 387,
+  "h": 58
+ },
+ "parameter-input-field": {
+  "x": 767,
+  "y": 342.1953125,
+  "w": 387,
+  "h": 32
+ },
+ "Subject FixedExpressionDraft RFQ created": {
+  "x": 767,
+  "y": 386.1953125,
+  "w": 387,
+  "h": 76.3125
+ },
+ "Subject FixedExpressionDraft RFQ created+": {
+  "x": 767,
+  "y": 386.1953125,
+  "w": 387,
+  "h": 76.3125
+ },
+ "Email Type": {
+  "x": 767,
+  "y": 474.5078125,
+  "w": 387,
+  "h": 56
+ },
+ "Email Type+": {
+  "x": 767,
+  "y": 474.5078125,
+  "w": 387,
+  "h": 56
+ },
+ "Message FixedExpressionDone. Draft RFQ #": {
+  "x": 767,
+  "y": 542.5078125,
+  "w": 387,
+  "h": 144
+ },
+ "Message FixedExpressionDone. Draft RFQ #+": {
+  "x": 767,
+  "y": 542.5078125,
+  "w": 387,
+  "h": 144
+ },
+ "Append n8n Attribution FixedExpression": {
+  "x": 767,
+  "y": 698.5078125,
+  "w": 387,
+  "h": 115
+ },
+ "Append n8n Attribution FixedExpression+": {
+  "x": 767,
+  "y": 698.5078125,
+  "w": 387,
+  "h": 115
+ },
+ "Append n8n Attribution FixedExpression++": {
+  "x": 767,
+  "y": 743.5078125,
+  "w": 387,
+  "h": 30
+ },
+ "Append n8n Attribution FixedExpression+++": {
+  "x": 767,
+  "y": 743.5078125,
+  "w": 387,
+  "h": 30
+ }
+}

@@ -1,0 +1,1 @@
+Back in n8n. Both email nodes now connect into one IF node called "Approved?". When someone clicks a button, n8n receives a little labelled shopping list that says approved: true or approved: false. Our condition: approved is true. Rejected or expired requests go out the false exit and simply stop. Next video, we'll log those too.
