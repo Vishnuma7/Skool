@@ -1,0 +1,59 @@
+{
+ "name": {
+  "x": 166.0234375,
+  "y": 23.9921875,
+  "w": 130.359375,
+  "h": 14
+ },
+ "When chat message received": {
+  "x": 469,
+  "y": 394,
+  "w": 96,
+  "h": 96
+ },
+ "AI Agent": {
+  "x": 725,
+  "y": 394,
+  "w": 224,
+  "h": 96
+ },
+ "Anthropic Chat Model": {
+  "x": 549,
+  "y": 634,
+  "w": 80,
+  "h": 80
+ },
+ "Simple Memory": {
+  "x": 757,
+  "y": 634,
+  "w": 80,
+  "h": 80
+ },
+ "get_products_and_stock": {
+  "x": 965,
+  "y": 634,
+  "w": 80,
+  "h": 80
+ },
+ "get_reorder_rules": {
+  "x": 1189,
+  "y": 634,
+  "w": 80,
+  "h": 80
+ },
+ "get_supplier_info": {
+  "x": 1413,
+  "y": 634,
+  "w": 80,
+  "h": 80
+ },
+ "get_weather": null,
+ "get_exchange_rates": null,
+ "get_public_holidays": null,
+ "toolPlus": {
+  "x": 1005,
+  "y": 430.75,
+  "w": 20,
+  "h": 20
+ }
+}

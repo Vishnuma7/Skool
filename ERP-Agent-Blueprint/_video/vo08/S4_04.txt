@@ -1,0 +1,1 @@
+Third tool: get public holidays. Again, the description says what's covered and what isn't. And the URL has two blanks for Stocky to fill: the year and the country code.

@@ -1,0 +1,74 @@
+{
+ "Source for Prompt (User Message) FixedEx": {
+  "x": 767,
+  "y": 120,
+  "w": 372,
+  "h": 56
+ },
+ "Source for Prompt (User Message) FixedEx+": {
+  "x": 767,
+  "y": 120,
+  "w": 372,
+  "h": 56
+ },
+ "Prompt (User Message) {{ $json.chatInput": {
+  "x": 767,
+  "y": 188,
+  "w": 372,
+  "h": 58
+ },
+ "Prompt (User Message) {{ $json.chatInput+": {
+  "x": 767,
+  "y": 188,
+  "w": 372,
+  "h": 58
+ },
+ "Require Specific Output Format": {
+  "x": 767,
+  "y": 258,
+  "w": 372,
+  "h": 30
+ },
+ "Require Specific Output Format+": {
+  "x": 767,
+  "y": 258,
+  "w": 372,
+  "h": 30
+ },
+ "Enable Fallback Model": {
+  "x": 767,
+  "y": 300,
+  "w": 372,
+  "h": 30
+ },
+ "Enable Fallback Model+": {
+  "x": 767,
+  "y": 300,
+  "w": 372,
+  "h": 30
+ },
+ "System Message FixedExpression": {
+  "x": 767,
+  "y": 342,
+  "w": 372,
+  "h": 1233
+ },
+ "System Message FixedExpression+": {
+  "x": 767,
+  "y": 387,
+  "w": 372,
+  "h": 1148
+ },
+ "System Message FixedExpression++": {
+  "x": 767,
+  "y": 387,
+  "w": 372,
+  "h": 1148
+ },
+ "parameter-input-field": {
+  "x": 767,
+  "y": 413,
+  "w": 372,
+  "h": 1122
+ }
+}

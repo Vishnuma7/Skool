@@ -1,0 +1,68 @@
+{
+ "Source for Prompt (User Message) FixedEx": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 56
+ },
+ "Source for Prompt (User Message) FixedEx+": {
+  "x": 767,
+  "y": 120,
+  "w": 387,
+  "h": 56
+ },
+ "Prompt (User Message) {{ $json.chatInput": {
+  "x": 767,
+  "y": 188,
+  "w": 387,
+  "h": 58
+ },
+ "Prompt (User Message) {{ $json.chatInput+": {
+  "x": 767,
+  "y": 188,
+  "w": 387,
+  "h": 58
+ },
+ "Require Specific Output Format": {
+  "x": 767,
+  "y": 258,
+  "w": 387,
+  "h": 30
+ },
+ "Require Specific Output Format+": {
+  "x": 767,
+  "y": 258,
+  "w": 387,
+  "h": 30
+ },
+ "Enable Fallback Model": {
+  "x": 767,
+  "y": 300,
+  "w": 387,
+  "h": 30
+ },
+ "Enable Fallback Model+": {
+  "x": 767,
+  "y": 300,
+  "w": 387,
+  "h": 30
+ },
+ "System Message FixedExpressionYou are St": {
+  "x": 767,
+  "y": 342,
+  "w": 387,
+  "h": 249.1953125
+ },
+ "System Message FixedExpressionYou are St+": {
+  "x": 767,
+  "y": 387,
+  "w": 387,
+  "h": 164.1953125
+ },
+ "System Message FixedExpressionYou are St++": {
+  "x": 767,
+  "y": 387,
+  "w": 387,
+  "h": 164.1953125
+ }
+}

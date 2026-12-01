@@ -1,0 +1,1 @@
+Look at the logs this time: just two calls, both to the currency tool, for the 25th of August and the 24th of September. No weather call, because we gave it the weather. And no holiday call either: it already had China's 2026 holidays from the morning run, in its memory.

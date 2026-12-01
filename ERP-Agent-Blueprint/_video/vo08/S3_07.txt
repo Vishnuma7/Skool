@@ -1,0 +1,1 @@
+If you're curious what the sparkle button did, it wrote a little placeholder that says "the AI fills this in". You never need to type it yourself. One tool down, two to go.

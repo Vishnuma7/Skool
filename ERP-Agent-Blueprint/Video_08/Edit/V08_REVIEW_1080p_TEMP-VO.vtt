@@ -1,0 +1,1441 @@
+WEBVTT
+
+00:00:00.117 --> 00:00:04.052
+Let me tell you about a week Sarah
+at BrightLeaf would rather forget.
+
+00:00:04.092 --> 00:00:05.402
+It's late September.
+
+00:00:05.510 --> 00:00:09.411
+A big customer is fitting out a new
+warehouse outside Columbus and they
+
+00:00:09.451 --> 00:00:12.961
+need 60 LED warehouse lights
+by the end of October.
+
+00:00:13.167 --> 00:00:17.415
+Sarah checks Odoo. The lights are
+coming from Shenzhen BrightTech and
+
+00:00:17.455 --> 00:00:19.785
+the supplier's lead time is 28 days.
+
+00:00:19.825 --> 00:00:22.433
+She places the order on September 24th.
+
+00:00:22.493 --> 00:00:24.993
+28 days later is October 22nd.
+
+00:00:25.033 --> 00:00:27.883
+So, on paper everything looks fine.
+
+00:00:28.333 --> 00:00:30.523
+The order should arrive
+with time to spare.
+
+00:00:30.887 --> 00:00:33.468
+But the ERP is missing
+some important information.
+
+00:00:33.508 --> 00:00:37.768
+It doesn't know that China has Golden
+Week from October 1st to 7th when
+
+00:00:37.808 --> 00:00:38.934
+many factories close.
+
+00:00:38.974 --> 00:00:42.574
+It doesn't know a storm is heading
+towards the South China coast and
+
+00:00:42.614 --> 00:00:44.870
+that the port could be
+closed for two days.
+
+00:00:44.910 --> 00:00:49.049
+And it doesn't know that shipments
+often build up after a major holiday.
+
+00:00:49.089 --> 00:00:51.000
+The lights arrive 11 days late.
+
+00:00:51.040 --> 00:00:53.475
+The customer's opening is delayed and Mr.
+
+00:00:53.515 --> 00:00:56.285
+Harrison has a very
+uncomfortable phone call to make.
+
+00:00:56.325 --> 00:00:58.632
+Now, none of this information was secret.
+
+00:00:58.672 --> 00:01:00.291
+The holiday dates were public.
+
+00:01:00.331 --> 00:01:02.022
+The weather forecast was public.
+
+00:01:02.062 --> 00:01:06.002
+The problem was that none of
+it was inside BrightLeaf's ERP.
+
+00:01:06.200 --> 00:01:08.100
+And that's what we are fixing today.
+
+00:01:08.140 --> 00:01:11.797
+We are going to give Stocky three
+new windows into the outside world.
+
+00:01:11.837 --> 00:01:16.066
+One for weather, one for currency
+movements and one for public holidays.
+
+00:01:16.386 --> 00:01:19.986
+Then Stocky will combine that
+information with what it already knows
+
+00:01:20.026 --> 00:01:24.253
+from Odoo and calculate this simple
+supplier risk score out of 10.
+
+00:01:24.293 --> 00:01:28.814
+The aim is not to let Stocky make
+decisions for Sarah, it is to help her
+
+00:01:28.854 --> 00:01:30.324
+spot trouble earlier.
+
+00:01:30.500 --> 00:01:34.244
+For example, it could tell her
+Shenzhen BrightTech high risk,
+
+00:01:34.403 --> 00:01:36.613
+Golden Week holiday
+plus a typhoon warning.
+
+00:01:36.861 --> 00:01:39.651
+Consider ordering the LED
+lights 10 days earlier.
+
+00:01:39.776 --> 00:01:43.011
+That kind of warning given early
+enough could have made a real
+
+00:01:43.051 --> 00:01:44.350
+difference to Sarah's week.
+
+00:01:44.390 --> 00:01:48.240
+And the interesting part is that
+we will connect all three services
+
+00:01:48.290 --> 00:01:51.415
+without signing up for an
+account or managing API keys.
+
+00:01:51.455 --> 00:01:53.155
+Let's give Stocky a view beyond the ERP.
+
+00:01:54.400 --> 00:01:57.725
+Remember from Video 3, an API is a waiter.
+
+00:01:58.337 --> 00:02:01.510
+You don't walk into the kitchen; you
+give your order to the waiter and
+
+00:02:01.550 --> 00:02:04.050
+they bring back exactly
+what you asked for.
+
+00:02:04.663 --> 00:02:07.250
+Today we're visiting
+three new restaurants.
+
+00:02:07.863 --> 00:02:11.550
+And here's the lovely part: none
+of them asks for a key card.
+
+00:02:12.163 --> 00:02:16.088
+No sign-up, no API key, no credit card.
+
+00:02:16.700 --> 00:02:19.500
+You can test all three
+right now in your browser.
+
+00:02:20.698 --> 00:02:23.910
+First, weather, from a
+service called Open-Meteo.
+
+00:02:24.523 --> 00:02:27.336
+Let me read this web address
+like a restaurant order.
+
+00:02:27.948 --> 00:02:29.573
+"forecast" is the menu.
+
+00:02:30.186 --> 00:02:36.570
+Latitude 22.54, longitude
+114.06: that's the map pin
+
+00:02:36.610 --> 00:02:41.721
+for Shenzhen. "daily equals
+precipitation sum, wind speed max" means:
+
+00:02:41.760 --> 00:02:45.173
+for each day, tell me total
+rain and the strongest wind.
+
+00:02:45.785 --> 00:02:49.323
+"timezone equals auto" means
+use Shenzhen's local time.
+
+00:02:49.936 --> 00:02:53.210
+And "forecast days equals
+7" means the next week.
+
+00:02:54.412 --> 00:02:57.187
+And here's the answer, a
+labelled shopping list.
+
+00:02:57.800 --> 00:03:00.062
+Tick pretty-print and it's easy to read.
+
+00:03:00.675 --> 00:03:05.010
+Rain for the next seven days, in
+millimetres: zeros, with less than one
+
+00:03:05.050 --> 00:03:07.000
+millimetre on two of the days.
+
+00:03:07.612 --> 00:03:11.835
+Wind, in kilometres per hour: between
+ten and eighteen, nowhere near
+
+00:03:11.875 --> 00:03:15.125
+forty. That's a calm week in Shenzhen.
+
+00:03:15.737 --> 00:03:20.322
+For comparison, a typhoon brings
+winds of 120 kilometres an hour and
+
+00:03:20.362 --> 00:03:23.750
+more, and 100-plus
+millimetres of rain in a day.
+
+00:03:24.934 --> 00:03:28.559
+Here are the map pins for all
+five BrightLeaf supplier cities.
+
+00:03:29.172 --> 00:03:34.557
+Shenzhen, Dubai, Monterrey in Mexico,
+Chicago, and Columbus, right here
+
+00:03:34.597 --> 00:03:39.057
+at home. Notice the minus signs on
+the longitudes for the three American
+
+00:03:39.097 --> 00:03:41.834
+cities: minus just means west of London.
+
+00:03:42.447 --> 00:03:46.272
+You find these by searching the city
+name plus the word "coordinates".
+
+00:03:46.884 --> 00:03:50.659
+They're in your activity file too,
+so no need to write them down.
+
+00:03:51.856 --> 00:03:55.631
+Second window: currency, from
+a service called Frankfurter.
+
+00:03:56.243 --> 00:04:00.179
+You met it in Video 3, and remember,
+the restaurant moved: the old
+
+00:04:00.218 --> 00:04:03.666
+frankfurter dot app address now
+forwards to frankfurter dot dev,
+
+00:04:03.706 --> 00:04:05.381
+so that's the one we use.
+
+00:04:05.993 --> 00:04:10.643
+"latest", from USD, to the
+Chinese yuan and the Mexican peso.
+
+00:04:11.256 --> 00:04:14.841
+Our Columbus and Chicago suppliers
+bill in dollars, so they need no
+
+00:04:14.881 --> 00:04:16.468
+exchange rate at all.
+
+00:04:17.081 --> 00:04:23.619
+And the answer: one US dollar
+buys 6.65 yuan and 19.70 pesos.
+
+00:04:24.231 --> 00:04:27.678
+The date says the 30th of November,
+because the rates are published once
+
+00:04:27.718 --> 00:04:32.703
+per working day. Now, did you notice
+I didn't ask for the UAE dirham,
+
+00:04:32.744 --> 00:04:35.194
+AED, for our Dubai supplier?
+
+00:04:36.394 --> 00:04:41.854
+That's on purpose. As we said in
+Video 3, an API only serves what its
+
+00:04:41.894 --> 00:04:46.604
+kitchen stocks. Frankfurter uses the
+European Central Bank's reference
+
+00:04:46.644 --> 00:04:50.869
+rates, and the ECB doesn't publish
+the dirham, so it isn't on the menu.
+
+00:04:51.482 --> 00:04:54.867
+And it turns out we don't need it,
+because the UAE dirham is pegged to
+
+00:04:54.907 --> 00:05:00.807
+the US dollar at about 3.67 dirhams
+per dollar, and has been since 1997.
+
+00:05:01.419 --> 00:05:03.344
+It basically never moves.
+
+00:05:03.957 --> 00:05:08.482
+So for Gulf Lubricants in Dubai,
+dollar-to-dirham currency risk is zero.
+
+00:05:09.094 --> 00:05:12.417
+That's the kind of thing an experienced
+buyer knows, and we'll teach it
+
+00:05:12.457 --> 00:05:13.256
+to Stocky.
+
+00:05:14.452 --> 00:05:17.802
+Swap "latest" for a date, and
+you get the rate on that day.
+
+00:05:18.415 --> 00:05:21.477
+I asked for the 1st of
+November, thirty days ago.
+
+00:05:22.090 --> 00:05:25.749
+That was a Sunday, and there are no
+rates at weekends, so it gives me
+
+00:05:25.790 --> 00:05:28.077
+Friday, the 30th of October.
+
+00:05:28.689 --> 00:05:32.015
+Back then the dollar bought 18.91 pesos.
+
+00:05:32.627 --> 00:05:35.390
+Today it buys 19.70.
+
+00:05:36.002 --> 00:05:39.689
+That's a move of about
+4.2% in a month, a big one.
+
+00:05:40.302 --> 00:05:42.364
+The yuan barely moved at all.
+
+00:05:42.977 --> 00:05:44.677
+Keep those numbers in mind.
+
+00:05:45.862 --> 00:05:48.797
+Third window: public
+holidays, from Nager.Date.
+
+00:05:48.837 --> 00:05:55.400
+Date The address is the year, 2026,
+and the country code, CN for China.
+
+00:05:56.012 --> 00:06:00.585
+Back comes the list: New Year, Chinese
+New Year on the 17th of February,
+
+00:06:00.625 --> 00:06:04.885
+Labour Day, Dragon Boat Festival,
+Mid-Autumn Festival on the 25th of
+
+00:06:04.925 --> 00:06:08.112
+September, and National
+Day on the 1st of October.
+
+00:06:09.304 --> 00:06:13.889
+Change CN to US: Thanksgiving on the
+26th of November, and Christmas on
+
+00:06:13.929 --> 00:06:15.554
+the 25th of December.
+
+00:06:16.167 --> 00:06:20.439
+MX for Mexico: Revolution Day on
+the 16th of November, and Christmas
+
+00:06:20.479 --> 00:06:25.092
+again. Now watch. AE for the UAE.
+
+00:06:25.704 --> 00:06:27.142
+Nothing comes back.
+
+00:06:27.754 --> 00:06:30.129
+Not an error, just an empty answer.
+
+00:06:30.742 --> 00:06:34.302
+Nager.Date Date doesn't cover every
+country, and the UAE isn't on its
+
+00:06:34.342 --> 00:06:38.142
+list today. That's real
+life with free tools.
+
+00:06:38.754 --> 00:06:42.652
+So for the UAE, we'll give Stocky a
+short holiday list in its rulebook
+
+00:06:42.692 --> 00:06:47.267
+instead. Good agents work
+around gaps; they don't pretend.
+
+00:06:50.348 --> 00:06:54.168
+So, we have just looked at three
+sources of information that sit outside
+
+00:06:54.208 --> 00:06:58.908
+the ERP, weather, exchange rates and
+public holidays, but why does that
+
+00:06:58.948 --> 00:07:02.310
+matter so much? Think about
+what your ERP already knows.
+
+00:07:02.350 --> 00:07:06.685
+It knows your stock, your orders,
+your suppliers, your prices and your
+
+00:07:06.725 --> 00:07:09.307
+lead times. It's a
+company's filing cabinet.
+
+00:07:09.417 --> 00:07:12.707
+It's very good at telling you what's
+happening inside the business.
+
+00:07:12.864 --> 00:07:15.835
+But it can't automatically tell
+you what's happening outside.
+
+00:07:15.875 --> 00:07:18.796
+Think about the last few
+times a supplier let you down.
+
+00:07:18.836 --> 00:07:22.132
+Was it delayed because the
+information inside your ERP was wrong?
+
+00:07:22.172 --> 00:07:23.893
+Or was it something external?
+
+00:07:23.933 --> 00:07:28.613
+A storm, a port closure, a public
+holiday, or a sudden change in the
+
+00:07:28.653 --> 00:07:32.468
+exchange rate? Your ERP might
+still show a lead time of 28 days,
+
+00:07:32.508 --> 00:07:35.888
+but that number doesn't know that
+the factory is about to close for a
+
+00:07:35.928 --> 00:07:39.087
+week. Experienced buyers often
+carry this knowledge around in their
+
+00:07:39.127 --> 00:07:43.084
+heads. Sarah knows that the Chinese
+New Year can bring production to a
+
+00:07:43.124 --> 00:07:47.037
+halt in China. She knows that
+the holidays in Mexico can affect
+
+00:07:47.077 --> 00:07:51.127
+deliveries too. But imagine asking
+her to check 5 supplier cities,
+
+00:07:51.177 --> 00:07:55.807
+3 currencies and several holiday
+calendars every morning across 40
+
+00:07:55.847 --> 00:07:56.757
+different products.
+
+00:07:56.899 --> 00:07:59.092
+That's not a sensible use of her time.
+
+00:07:59.132 --> 00:08:00.759
+This is where Stocky can help.
+
+00:08:00.799 --> 00:08:05.089
+It can repeat those checks every day,
+bring the information together and
+
+00:08:05.129 --> 00:08:07.239
+highlight the suppliers
+that deserve attention.
+
+00:08:07.467 --> 00:08:09.137
+Sarah still makes a decision.
+
+00:08:09.281 --> 00:08:11.251
+Stocky does the repetitive checking.
+
+00:08:11.348 --> 00:08:14.647
+Before we move on, think about
+your own top 3 suppliers.
+
+00:08:14.977 --> 00:08:16.632
+Which cities are they based in?
+
+00:08:16.672 --> 00:08:19.194
+And what outside event
+has affected them before?
+
+00:08:19.234 --> 00:08:22.795
+A storm, a holiday, a
+strike or something else?
+
+00:08:22.835 --> 00:08:24.279
+Keep those suppliers in mind.
+
+00:08:24.319 --> 00:08:26.709
+We will use them in the
+activity at the end.
+
+00:08:33.400 --> 00:08:36.950
+Before we build anything, let's
+agree on the scoring rules.
+
+00:08:37.563 --> 00:08:41.188
+If you can't explain a score on
+a napkin, an agent can't either.
+
+00:08:41.800 --> 00:08:44.137
+Ours has four parts and adds up to ten.
+
+00:08:45.322 --> 00:08:47.635
+Weather, zero to three points.
+
+00:08:48.247 --> 00:08:50.709
+Zero if the next seven days are calm.
+
+00:08:51.322 --> 00:08:55.760
+One point for a heavy-rain day,
+20 millimetres, or wind over 40.
+
+00:08:56.372 --> 00:08:59.472
+Two points for 50
+millimetres or wind over 60.
+
+00:09:00.084 --> 00:09:04.557
+And three points for storm or typhoon
+strength: 100 millimetres of rain,
+
+00:09:04.597 --> 00:09:06.922
+or wind over 90 kilometres an hour.
+
+00:09:08.116 --> 00:09:10.391
+Holidays, zero to three.
+
+00:09:11.003 --> 00:09:12.716
+Look 30 days ahead.
+
+00:09:13.329 --> 00:09:18.391
+No holidays, zero. One
+holiday day, one point.
+
+00:09:19.003 --> 00:09:21.378
+Two or more days, two points.
+
+00:09:21.991 --> 00:09:25.501
+And a major shutdown, where
+factories close for a week or more,
+
+00:09:25.541 --> 00:09:29.166
+like Golden Week or Chinese
+New Year, is the full three.
+
+00:09:30.358 --> 00:09:32.533
+Currency, zero to two.
+
+00:09:33.146 --> 00:09:37.058
+Compare today's rate with 30 days
+ago for the supplier's own currency.
+
+00:09:37.671 --> 00:09:41.820
+If the peso or the yuan moves a
+lot, suppliers start re-pricing.
+
+00:09:42.433 --> 00:09:47.521
+Under 1%, zero. One to
+three percent, one point.
+
+00:09:48.133 --> 00:09:50.658
+Three percent or more, two points.
+
+00:09:51.271 --> 00:09:55.281
+US suppliers we pay in dollars score
+zero, because there's no exchange
+
+00:09:55.320 --> 00:09:56.445
+rate involved.
+
+00:09:57.640 --> 00:10:01.178
+And lead time, zero to
+two, straight from Odoo.
+
+00:10:01.790 --> 00:10:04.252
+Seven days or less, zero.
+
+00:10:04.865 --> 00:10:06.865
+Eight to twenty days, one.
+
+00:10:07.478 --> 00:10:09.928
+Twenty-one days or more, two.
+
+00:10:10.540 --> 00:10:14.377
+A long lead time means less room
+to recover if something goes wrong.
+
+00:10:15.562 --> 00:10:19.825
+Add them up. Zero to
+three is low risk, green.
+
+00:10:20.437 --> 00:10:22.650
+Four to six is medium, amber.
+
+00:10:23.262 --> 00:10:25.450
+Seven to ten is high, red.
+
+00:10:26.062 --> 00:10:29.660
+That's it. Four simple questions
+any buyer could answer with a
+
+00:10:29.700 --> 00:10:34.472
+calculator. Stocky just answers
+them faster, for every supplier,
+
+00:10:34.512 --> 00:10:35.437
+every day.
+
+00:10:37.967 --> 00:10:40.117
+Here's Stocky from Video 6.
+
+00:10:40.729 --> 00:10:44.677
+I've duplicated it and called it
+"Stocky, Risk Radar", so the original
+
+00:10:44.717 --> 00:10:49.264
+stays safe. You can see the brain,
+the memory and the three Odoo tools
+
+00:10:49.304 --> 00:10:51.029
+hanging underneath the agent.
+
+00:10:51.642 --> 00:10:53.879
+Today we hang three more tools there.
+
+00:10:55.073 --> 00:11:00.635
+Click the plus under Tool, search
+HTTP, and choose HTTP Request Tool.
+
+00:11:01.248 --> 00:11:04.458
+This is a waiter that the agent can
+call whenever it decides it needs
+
+00:11:04.498 --> 00:11:08.398
+to. That's the big difference
+from a normal workflow step.
+
+00:11:09.010 --> 00:11:11.510
+We don't say "call the weather at step 3".
+
+00:11:12.123 --> 00:11:15.420
+We give Stocky the waiter's phone
+number, and Stocky decides when to
+
+00:11:15.460 --> 00:11:16.148
+call.
+
+00:11:17.339 --> 00:11:18.639
+Name it "get weather".
+
+00:11:19.251 --> 00:11:22.839
+Then the description, which is the
+most important box on this screen.
+
+00:11:23.451 --> 00:11:26.064
+This is how Stocky knows
+what the tool is for.
+
+00:11:26.676 --> 00:11:29.661
+Write it like you're briefing the
+intern: "Gets the seven-day weather
+
+00:11:29.701 --> 00:11:31.739
+forecast for one supplier city.
+
+00:11:32.351 --> 00:11:34.451
+Give it the latitude and longitude.
+
+00:11:35.064 --> 00:11:37.689
+Returns daily rain and maximum wind."
+
+00:11:38.885 --> 00:11:42.035
+Method: GET, which just
+means "fetch me something".
+
+00:11:42.647 --> 00:11:47.560
+URL: the Open-Meteo forecast address,
+only up to the word "forecast".
+
+00:11:48.172 --> 00:11:51.497
+We'll add the rest as separate
+fields so it's easy to read.
+
+00:11:52.703 --> 00:11:55.040
+Switch on "Send Query Parameters".
+
+00:11:55.653 --> 00:11:57.803
+These are the blanks on the order form.
+
+00:11:58.415 --> 00:12:01.925
+Add "latitude", and instead of
+typing a number, click this little
+
+00:12:01.965 --> 00:12:05.078
+sparkle button: "Let the
+model define this parameter".
+
+00:12:05.690 --> 00:12:10.000
+The box now says "Defined by agent":
+Stocky fills in this blank itself,
+
+00:12:10.040 --> 00:12:12.153
+depending on which city it's checking.
+
+00:12:12.765 --> 00:12:14.303
+Same for longitude.
+
+00:12:14.915 --> 00:12:18.938
+The other three never change, so we
+type them in: daily, precipitation
+
+00:12:18.978 --> 00:12:21.013
+sum comma wind speed 10m max.
+
+00:12:21.053 --> 00:12:25.228
+Timezone, auto. Forecast days, seven.
+
+00:12:26.417 --> 00:12:31.602
+Let's test it. Execute step, and
+n8n asks for the values Stocky would
+
+00:12:31.642 --> 00:12:38.254
+normally fill in. Let's
+use Dubai: 25.20 and 55.27.
+
+00:12:38.867 --> 00:12:40.742
+And back comes Dubai's week.
+
+00:12:41.354 --> 00:12:45.954
+Practically no rain, about a millimetre
+on a single day, and light wind.
+
+00:12:46.567 --> 00:12:48.892
+Exactly what you'd expect in December.
+
+00:12:50.099 --> 00:12:52.971
+If you're curious what the sparkle
+button did, it wrote a little
+
+00:12:53.011 --> 00:12:55.699
+placeholder that says
+"the AI fills this in".
+
+00:12:56.311 --> 00:12:58.336
+You never need to type it yourself.
+
+00:12:58.949 --> 00:13:01.074
+One tool down, two to go.
+
+00:13:03.600 --> 00:13:06.063
+Second tool: get exchange rates.
+
+00:13:06.675 --> 00:13:10.348
+The description tells Stocky three
+things: what it gets, how to ask for
+
+00:13:10.388 --> 00:13:14.910
+today or for a past date, and,
+importantly, not to ask for the dirham,
+
+00:13:14.950 --> 00:13:19.323
+and why. If we don't say that, Stocky
+might order something the kitchen
+
+00:13:19.363 --> 00:13:21.575
+doesn't stock and think
+the tool is broken.
+
+00:13:22.770 --> 00:13:25.995
+For the URL, paste this
+from the activity file.
+
+00:13:26.608 --> 00:13:29.905
+The part in curly brackets is the
+same placeholder the sparkle button
+
+00:13:29.945 --> 00:13:35.143
+makes. It means "Stocky, fill in the
+date here: either the word latest,
+
+00:13:35.183 --> 00:13:41.068
+or a date". Then two fixed
+blanks: from, USD; to, CNY comma
+
+00:13:41.108 --> 00:13:42.070
+MXN.
+
+00:13:43.260 --> 00:13:44.710
+Test with "latest".
+
+00:13:45.323 --> 00:13:49.910
+6.65 yuan, 19.70 pesos.
+
+00:13:50.522 --> 00:13:51.397
+Working.
+
+00:13:52.590 --> 00:13:55.153
+Third tool: get public holidays.
+
+00:13:55.765 --> 00:13:58.928
+Again, the description says
+what's covered and what isn't.
+
+00:13:59.540 --> 00:14:03.250
+And the URL has two blanks for Stocky
+to fill: the year and the country
+
+00:14:03.290 --> 00:14:04.028
+code.
+
+00:14:05.232 --> 00:14:08.982
+Let's test with next year: 2027, China.
+
+00:14:09.594 --> 00:14:14.320
+And there it is: Chinese New
+Year, 6th of February 2027.
+
+00:14:14.932 --> 00:14:18.619
+If you buy from China, put that
+date in your calendar right now.
+
+00:14:19.232 --> 00:14:22.805
+Factories often close for two to
+three weeks around it, not just the
+
+00:14:22.844 --> 00:14:24.020
+official days.
+
+00:14:25.218 --> 00:14:27.305
+Zoom out and look at Stocky now.
+
+00:14:27.918 --> 00:14:32.366
+One brain, one memory, and six tools:
+the three Odoo tools inside the
+
+00:14:32.406 --> 00:14:35.543
+building, and three windows
+to the outside world.
+
+00:14:36.156 --> 00:14:40.406
+No code, and no API keys to
+manage for any of the new ones.
+
+00:14:42.139 --> 00:14:45.621
+Before we ask Stocky to run its
+first supplier risk assessment,
+
+00:14:45.661 --> 00:14:48.011
+there's something important
+I want to make clear.
+
+00:14:48.063 --> 00:14:50.654
+The risk score is guidance,
+it's not the truth.
+
+00:14:50.694 --> 00:14:54.184
+And it is definitely not an instruction
+to take action automatically.
+
+00:14:54.349 --> 00:14:58.629
+For example, a seven-day weather
+forecast can be useful, but it can
+
+00:14:58.669 --> 00:15:02.640
+change. Open-Meteo give us forecast
+information about rain and wind.
+
+00:15:02.680 --> 00:15:06.180
+It doesn't replace an official
+typhoon warning from your national
+
+00:15:06.220 --> 00:15:10.174
+weather service. If you are making a
+real decision about a supplier near
+
+00:15:10.214 --> 00:15:13.851
+the South China coast, you should
+still check an official source,
+
+00:15:13.893 --> 00:15:15.743
+such as the Hong Kong Observatory.
+
+00:15:15.863 --> 00:15:18.473
+And we have already
+seen another limitation.
+
+00:15:18.617 --> 00:15:21.207
+The holiday API doesn't
+cover every country.
+
+00:15:21.247 --> 00:15:23.779
+The UAE was not available in our test.
+
+00:15:23.819 --> 00:15:27.579
+So we need to use the holiday
+information we have included in Stocky's
+
+00:15:27.619 --> 00:15:28.695
+instructions instead.
+
+00:15:28.735 --> 00:15:31.085
+There are three mistakes
+I want you to avoid.
+
+00:15:31.147 --> 00:15:33.877
+The first is treating a
+high score like a command.
+
+00:15:34.015 --> 00:15:36.436
+If Stocky marks a supplier as high risk?
+
+00:15:36.476 --> 00:15:38.888
+That means Sarah should
+look into it today.
+
+00:15:38.928 --> 00:15:42.877
+It doesn't mean she should automatically
+cancel an order or double the
+
+00:15:42.917 --> 00:15:44.930
+quantity. The score is a signal.
+
+00:15:44.970 --> 00:15:47.099
+The human still decides what to do.
+
+00:15:47.139 --> 00:15:50.849
+The second mistake is allowing the
+agent to fill in missing information.
+
+00:15:51.027 --> 00:15:55.001
+If a tool fails or a country is
+not covered, Stocky must tell us.
+
+00:15:55.041 --> 00:15:58.977
+It must not invent a weather reading
+or pretend it found a holiday date.
+
+00:15:59.017 --> 00:16:02.918
+Missing data should be visible, not
+hidden behind a confident answer.
+
+00:16:02.958 --> 00:16:06.368
+And a third mistake is never checking
+whether the score is actually
+
+00:16:06.418 --> 00:16:10.800
+useful. Once a month, look back at
+the suppliers Stocky marked as high
+
+00:16:10.840 --> 00:16:13.456
+risk. Did those suppliers
+really experience delays?
+
+00:16:13.496 --> 00:16:15.787
+Did the warning help the team act earlier?
+
+00:16:15.827 --> 00:16:19.836
+If the score keeps raising alarms
+that lead nowhere, the rules need
+
+00:16:19.986 --> 00:16:22.602
+adjusting. Think of it like
+the weather app on your phone.
+
+00:16:22.642 --> 00:16:26.895
+If it says there's an 80% chance of
+rain, you might take an umbrella.
+
+00:16:26.968 --> 00:16:29.401
+You probably wouldn't
+cancel your entire day.
+
+00:16:29.441 --> 00:16:33.238
+That's how Sarah should use Stocky's
+Risk Score as an early warning,
+
+00:16:33.278 --> 00:16:34.608
+not a final decision.
+
+00:16:35.600 --> 00:16:40.698
+Now the rulebook. Open the agent,
+Options, System Message, and paste
+
+00:16:40.738 --> 00:16:43.850
+this in. It's in your activity file.
+
+00:16:44.463 --> 00:16:47.438
+Let me walk you through it,
+because it's all plain English.
+
+00:16:48.050 --> 00:16:51.660
+First, today's date: that little
+placeholder fills in today
+
+00:16:51.700 --> 00:16:55.838
+automatically, so Stocky knows
+what "next 30 days" means.
+
+00:16:56.450 --> 00:17:00.510
+Then the six suppliers, with their
+cities, map pins, currencies and
+
+00:17:00.550 --> 00:17:02.125
+longest lead times.
+
+00:17:02.738 --> 00:17:05.162
+Then the scoring rules we just agreed on.
+
+00:17:05.775 --> 00:17:09.175
+Then the holidays the API
+can't give us, for the UAE.
+
+00:17:09.787 --> 00:17:11.650
+And then the rules of behaviour.
+
+00:17:12.263 --> 00:17:14.775
+Use the tools, never invent a number.
+
+00:17:15.388 --> 00:17:17.662
+If something fails, say so.
+
+00:17:18.275 --> 00:17:22.210
+Give me a table, then one plain
+sentence for anything medium or high,
+
+00:17:22.250 --> 00:17:24.625
+or for the top scorer
+if everything is low.
+
+00:17:25.238 --> 00:17:28.037
+And always end with "guidance, not truth".
+
+00:17:29.234 --> 00:17:32.097
+Let's try it. Open chat.
+
+00:17:32.709 --> 00:17:33.947
+"Good morning Stocky.
+
+00:17:34.559 --> 00:17:37.022
+Give me today's supplier risk scores."
+
+00:17:38.228 --> 00:17:41.603
+Watch the logs. This is the bit I love.
+
+00:17:42.216 --> 00:17:45.641
+Stocky called the weather tool
+five times, once per city.
+
+00:17:46.253 --> 00:17:49.413
+It didn't call it twice for Shenzhen,
+even though two suppliers are
+
+00:17:49.453 --> 00:17:54.601
+there. It called the holiday tool
+three times, for China, Mexico and the
+
+00:17:54.641 --> 00:17:59.253
+US, and skipped the UAE, because
+it knows the UAE isn't covered.
+
+00:17:59.866 --> 00:18:04.040
+And it called the currency tool
+twice: today, and thirty days ago.
+
+00:18:04.653 --> 00:18:06.316
+Nobody told it that order.
+
+00:18:06.928 --> 00:18:09.028
+It worked it out from the descriptions.
+
+00:18:11.214 --> 00:18:14.352
+Click any line and you see
+exactly what Stocky sent.
+
+00:18:14.964 --> 00:18:21.227
+Here: latitude 22.54, longitude 114.06.
+
+00:18:21.839 --> 00:18:26.074
+That's Shenzhen. And here, the
+currency tool asked for "latest",
+
+00:18:26.114 --> 00:18:27.727
+then the 1st of November.
+
+00:18:28.339 --> 00:18:30.202
+These logs are your receipts.
+
+00:18:30.814 --> 00:18:33.689
+You can always check exactly
+what the agent looked at.
+
+00:18:34.896 --> 00:18:38.034
+And here's the answer,
+about twenty seconds later.
+
+00:18:38.646 --> 00:18:40.571
+Calm weather everywhere this week.
+
+00:18:41.184 --> 00:18:44.919
+The Shenzhen suppliers score two,
+low, purely because of their long lead
+
+00:18:44.959 --> 00:18:50.206
+times. Gulf Lubricants gets two
+holiday points for UAE National Day,
+
+00:18:50.246 --> 00:18:53.784
+on the 2nd and 3rd of December,
+straight from our written list.
+
+00:18:54.396 --> 00:18:57.796
+And Christmas Day adds a
+point for Mexico and the US.
+
+00:18:59.986 --> 00:19:02.759
+And one supplier stands out: SafeHands Co.
+
+00:19:02.798 --> 00:19:06.524
+in Monterrey. Four out of ten, MEDIUM.
+
+00:19:07.136 --> 00:19:12.946
+Why? The peso moved about 4.2% in
+thirty days, the same move we saw in
+
+00:19:12.986 --> 00:19:17.446
+the browser. So the sentence is:
+place or lock in orders early,
+
+00:19:17.486 --> 00:19:19.961
+and check whether the
+price is fixed in dollars.
+
+00:19:20.574 --> 00:19:22.186
+That's a buyer's sentence.
+
+00:19:22.798 --> 00:19:27.159
+And notice: Stocky even shows its
+working, and its own judgement calls,
+
+00:19:27.199 --> 00:19:29.186
+then ends exactly as instructed.
+
+00:19:29.798 --> 00:19:31.724
+Guidance, not truth.
+
+00:19:32.908 --> 00:19:37.508
+Now, one medium supplier is useful,
+but let's test the alarm properly.
+
+00:19:38.121 --> 00:19:39.783
+Let's run a fire drill.
+
+00:19:40.396 --> 00:19:43.856
+A fire drill is when you feed the
+agent a pretend emergency to check it
+
+00:19:43.896 --> 00:19:47.333
+reacts properly, the same
+way you'd test a smoke alarm.
+
+00:19:48.526 --> 00:19:50.439
+I'll type: "Fire drill.
+
+00:19:51.051 --> 00:19:55.051
+Pretend today is the
+24th of September 2026.
+
+00:19:55.664 --> 00:19:58.476
+Use the real holiday and currency tools.
+
+00:19:59.088 --> 00:20:03.336
+For weather, assume Shenzhen shows
+110 kilometres an hour of wind and
+
+00:20:03.376 --> 00:20:06.949
+140 millimetres of rain
+on the 29th and 30th.
+
+00:20:06.989 --> 00:20:08.551
+Score Shenzhen BrightTech."
+
+00:20:09.164 --> 00:20:11.614
+This is the exact week from Sarah's story.
+
+00:20:12.808 --> 00:20:16.743
+Look at the logs this time: just two
+calls, both to the currency tool,
+
+00:20:16.783 --> 00:20:19.908
+for the 25th of August
+and the 24th of September.
+
+00:20:20.521 --> 00:20:23.046
+No weather call, because
+we gave it the weather.
+
+00:20:23.658 --> 00:20:28.256
+And no holiday call either: it
+already had China's 2026 holidays from
+
+00:20:28.296 --> 00:20:30.246
+the morning run, in its memory.
+
+00:20:32.450 --> 00:20:35.150
+Eight out of ten. HIGH.
+
+00:20:35.762 --> 00:20:37.288
+And read the reasons.
+
+00:20:37.900 --> 00:20:40.262
+Weather three: typhoon strength.
+
+00:20:40.875 --> 00:20:45.048
+Holiday three: the Mid-Autumn Festival
+on the 25th, then National Day on
+
+00:20:45.087 --> 00:20:47.913
+the 1st of October,
+which starts Golden Week.
+
+00:20:48.525 --> 00:20:52.613
+Currency zero: the yuan moved about 0.1%.
+
+00:20:53.225 --> 00:20:55.950
+And lead time two: twenty-eight days.
+
+00:20:57.140 --> 00:21:00.065
+And then the advice Sarah
+needed back in September.
+
+00:21:00.678 --> 00:21:04.025
+The factory could be out of action
+from about the 29th of September to
+
+00:21:04.065 --> 00:21:05.978
+the 7th of October or later.
+
+00:21:06.590 --> 00:21:11.013
+So: place any urgent LED light orders
+now, before the storm, ask about
+
+00:21:11.053 --> 00:21:14.538
+air freight or a backup supplier, and
+check whether current stock covers
+
+00:21:14.577 --> 00:21:17.865
+the gap. That's not the agent taking over.
+
+00:21:18.478 --> 00:21:21.978
+That's the agent making sure
+Sarah never gets surprised again.
+
+00:21:25.333 --> 00:21:30.368
+Pause and think. Stocky says: place
+any urgent orders now, before the
+
+00:21:30.408 --> 00:21:34.221
+storm. Before you act on
+that, what would you check?
+
+00:21:40.767 --> 00:21:43.297
+Alright, let's bring everything together.
+
+00:21:43.446 --> 00:21:46.971
+Until now, Stocky could see what's
+happening inside BrightLeaf.
+
+00:21:47.011 --> 00:21:51.271
+It could read stock levels, check
+suppliers and help prepare purchase
+
+00:21:51.321 --> 00:21:54.606
+requests. Now we have given it a
+view of what's happening outside the
+
+00:21:54.646 --> 00:21:58.440
+business too. There are three things
+I want you to remember from this
+
+00:21:58.480 --> 00:22:01.266
+video. First, your ERP has limits.
+
+00:22:01.306 --> 00:22:05.059
+It knows your internal data, but
+it doesn't automatically know about
+
+00:22:05.109 --> 00:22:07.818
+storms, public holidays
+or currency movements.
+
+00:22:07.858 --> 00:22:11.548
+We connected three external
+services to help fill that gap.
+
+00:22:11.672 --> 00:22:15.742
+Open-Meteo for weather, Frankfurter
+for exchange rates and Nager.Date
+
+00:22:15.782 --> 00:22:17.072
+for public holidays.
+
+00:22:17.167 --> 00:22:20.817
+Second, an agent needs clear
+tools and clear instructions.
+
+00:22:20.890 --> 00:22:24.738
+We didn't hard code every
+decision about which API to call.
+
+00:22:24.778 --> 00:22:28.786
+We gave Stocky tools with useful
+descriptions, and it decided when to
+
+00:22:28.826 --> 00:22:32.645
+use them. And when a source didn't
+cover a country like the UAE holiday
+
+00:22:32.685 --> 00:22:37.019
+data, we gave it an explicit rule
+rather than asking it to guess.
+
+00:22:37.146 --> 00:22:41.736
+And third, remember that the supplier
+score is guidance, not truth.
+
+00:22:41.776 --> 00:22:46.269
+It combines four parts, weather,
+holiday, currency and lead time.
+
+00:22:46.309 --> 00:22:50.359
+The total gives Sarah a simple
+low, medium or high signals.
+
+00:22:50.401 --> 00:22:53.024
+But Sarah still check the
+facts and make the actions.
+
+00:22:53.064 --> 00:22:54.134
+Now it's your turn.
+
+00:22:54.331 --> 00:22:58.218
+Open the V08 activity, Supplier
+Risk Scorecard workbook.
+
+00:22:58.258 --> 00:23:02.478
+Start by opening the three API links
+yourself and bringing today's real
+
+00:23:02.518 --> 00:23:04.025
+information into the live data sheets.
+
+00:23:04.065 --> 00:23:07.582
+The scorecard will use that information
+to calculate your risk score for
+
+00:23:07.622 --> 00:23:08.912
+each BrightLeaf supplier.
+
+00:23:09.047 --> 00:23:12.337
+Then add your own two or three
+suppliers, enter their cities and their
+
+00:23:12.377 --> 00:23:14.927
+relevant details, and see
+how their scores compare.
+
+00:23:14.967 --> 00:23:18.707
+You might find that the supplier you
+thought was the safest is actually
+
+00:23:18.747 --> 00:23:20.667
+the one that needs the most attention.
+
+00:23:20.707 --> 00:23:23.077
+Once you have finished,
+take the video 8 quiz.
+
+00:23:23.125 --> 00:23:26.308
+And in the next video, we are
+going to solve another problem.
+
+00:23:26.348 --> 00:23:30.498
+Right now, Stocky's risk score
+disappears when you close the chat.
+
+00:23:30.606 --> 00:23:33.660
+Sarah needs a record of what
+the agent found, and Mr.
+
+00:23:33.700 --> 00:23:36.836
+Harrison wants to see how
+supplier risk changes over time.
+
+00:23:36.876 --> 00:23:41.369
+So in Video 9, Memory and Reports,
+we will teach Stocky to write its
+
+00:23:41.409 --> 00:23:44.727
+decisions into our Google
+Sheets database and send Mr.
+
+00:23:44.767 --> 00:23:48.461
+Harrison a Monday stock report
+automatically before he's even had his
+
+00:23:48.501 --> 00:23:50.870
+first coffee. I will see you in Video 9.

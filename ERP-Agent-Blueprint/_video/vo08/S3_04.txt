@@ -1,0 +1,1 @@
+Method: GET, which just means "fetch me something". URL: the Open-Meteo forecast address, only up to the word "forecast". We'll add the rest as separate fields so it's easy to read.

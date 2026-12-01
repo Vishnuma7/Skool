@@ -1,0 +1,1 @@
+Now, one medium supplier is useful, but let's test the alarm properly. Let's run a fire drill. A fire drill is when you feed the agent a pretend emergency to check it reacts properly, the same way you'd test a smoke alarm.

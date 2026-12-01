@@ -1,0 +1,1 @@
+Remember from Video 3, an API is a waiter. You don't walk into the kitchen; you give your order to the waiter and they bring back exactly what you asked for. Today we're visiting three new restaurants. And here's the lovely part: none of them asks for a key card. No sign-up, no API key, no credit card. You can test all three right now in your browser.

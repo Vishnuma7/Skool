@@ -10,6 +10,8 @@ import {layout as layout04, fullLayout as fullLayout04, FULL_TOTAL as TOTAL04} f
 import {Main06} from './v06/Main';
 import {Main07} from './v07/Main';
 import {fullLayout as fullLayout07, FULL_TOTAL as TOTAL07} from './v07/timeline';
+import {Main08} from './v08/Main';
+import {fullLayout as fullLayout08, FULL_TOTAL as TOTAL08} from './v08/timeline';
 import {fullLayout as fullLayout06, FULL_TOTAL as TOTAL06} from './v06/timeline';
 import {layout as layout02, TOTAL_FRAMES as TOTAL02} from './v02/timeline';
 
@@ -34,6 +36,10 @@ export const Root: React.FC = () => (
       <Composition id="V06" component={Main06} durationInFrames={TOTAL06} fps={FPS} width={W} height={H} defaultProps={{}} />
       {fullLayout06().map(({seg, dur}) => (
         <Composition key={`v06-${seg.id}`} id={`v06-${seg.id}`} component={Main06} durationInFrames={dur} fps={FPS} width={W} height={H} defaultProps={{only: seg.id}} />
+      ))}
+      <Composition id="V08" component={Main08} durationInFrames={TOTAL08} fps={FPS} width={W} height={H} defaultProps={{}} />
+      {fullLayout08().map(({seg, dur}) => (
+        <Composition key={`v08-${seg.id}`} id={`v08-${seg.id}`} component={Main08} durationInFrames={dur} fps={FPS} width={W} height={H} defaultProps={{only: seg.id}} />
       ))}
       <Composition id="V07" component={Main07} durationInFrames={TOTAL07} fps={FPS} width={W} height={H} defaultProps={{}} />
       {fullLayout07().map(({seg, dur}) => (

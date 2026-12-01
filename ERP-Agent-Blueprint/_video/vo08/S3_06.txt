@@ -1,0 +1,1 @@
+Let's test it. Execute step, and n8n asks for the values Stocky would normally fill in. Let's use Dubai: 25.20 and 55.27. And back comes Dubai's week. Practically no rain, about a millimetre on a single day, and light wind. Exactly what you'd expect in December.

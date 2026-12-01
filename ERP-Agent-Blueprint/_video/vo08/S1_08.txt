@@ -1,0 +1,1 @@
+Third window: public holidays, from Nager.Date. The address is the year, 2026, and the country code, CN for China. Back comes the list: New Year, Chinese New Year on the 17th of February, Labour Day, Dragon Boat Festival, Mid-Autumn Festival on the 25th of September, and National Day on the 1st of October.

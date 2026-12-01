@@ -47,10 +47,34 @@ const splitAmount = (t: number, os: OverlaySpec[]) => {
 /** True inside the side panel: FloatCard ignores its x/y and flows in the panel column. */
 const PanelCtx = React.createContext(false);
 export type LowerSpec = {a: number; b: number; text: string};
+/** Drag-and-drop: a field chip is picked up at `a` (page px `from`) and dropped at `b` on `to`. The cursor keys are added automatically. */
+export type DragSpec = {a: number; b: number; from: {x: number; y: number}; to: {x: number; y: number}; label: string};
+const DRAG_MOVE = 0.65; // same as the cursor glide
+const DragChip: React.FC<{d: DragSpec}> = ({d}) => {
+  const f = useCurrentFrame();
+  const t = f / FPS;
+  if (t < d.a - 0.05 || t > d.b + 0.45) return null;
+  const p = interpolate(t, [d.b - DRAG_MOVE, d.b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
+  const x = d.from.x + (d.to.x - d.from.x) * p, y = d.from.y + (d.to.y - d.from.y) * p;
+  const lift = pop(f, d.a * FPS + 2, 8);
+  const drop = interpolate(t, [d.b, d.b + 0.4], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const ring = interpolate(t, [d.b, d.b + 0.45], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <>
+      {/* source field glows while it is picked up */}
+      <div style={{position: 'absolute', left: d.from.x - 70, top: d.from.y - 17, width: 140, height: 34, borderRadius: 8, border: `3px dashed ${C.hi}`, opacity: lift * (1 - p) * 0.9}} />
+      <div style={{position: 'absolute', left: x + 6, top: y + 4, transform: `scale(${0.9 + 0.1 * lift})`, transformOrigin: '0 0', opacity: lift * drop,
+        padding: '6px 12px', borderRadius: 8, background: '#FFFFFF', border: '2px solid #FF6D5A', boxShadow: '0 10px 24px rgba(15,23,42,0.30)',
+        fontFamily: 'monospace', fontSize: 17, fontWeight: 700, color: '#1F2937', whiteSpace: 'nowrap'}}>{d.label}</div>
+      {ring > 0 && ring < 1 && <div style={{position: 'absolute', left: d.to.x - 40 - 30 * ring, top: d.to.y - 22 - 10 * ring, width: 80 + 60 * ring, height: 44 + 20 * ring, borderRadius: 12,
+        border: `4px solid ${C.hi}`, opacity: 1 - ring}} />}
+    </>
+  );
+};
 
 /** One screen section: views cross-fade at their `at` times; boxes, cursor and overlays are timed in section seconds. */
-export const SectionView: React.FC<{tabs: string[]; views: View[]; boxes?: BoxSpec[]; keys?: KeySpec[]; overlays?: OverlaySpec[]; lowers?: LowerSpec[]; full?: OverlaySpec[]}> = ({
-  tabs, views, boxes = [], keys = [], overlays = [], lowers = [], full = [],
+export const SectionView: React.FC<{tabs: string[]; views: View[]; boxes?: BoxSpec[]; keys?: KeySpec[]; overlays?: OverlaySpec[]; lowers?: LowerSpec[]; full?: OverlaySpec[]; drags?: DragSpec[]}> = ({
+  tabs, views, boxes = [], keys = [], overlays = [], lowers = [], full = [], drags = [],
 }) => {
   const f = useCurrentFrame();
   const t = f / FPS;
@@ -58,7 +82,9 @@ export const SectionView: React.FC<{tabs: string[]; views: View[]; boxes?: BoxSp
   const cur = views[idx];
   const titles: Record<string, string> = {};
   for (let i = 0; i <= idx; i++) if (views[i].title) titles[views[i].tab] = views[i].title!;
-  const ck: CK[] = keys.map((k) => {
+  const allKeys: KeySpec[] = [...keys, ...drags.flatMap((d) => [{t: d.a, x: d.from.x, y: d.from.y, click: true}, {t: d.b, x: d.to.x, y: d.to.y}])]
+    .sort((p, q) => p.t - q.t);
+  const ck: CK[] = allKeys.map((k) => {
     if (k.tab) return {t: k.t, ...tabPoint(tabs, k.tab), click: k.click};
     if (k.shot && k.key) { const m = mid(R(k.shot, k.key), k.dx ?? 0, k.dy ?? 0); return {t: k.t, x: m.x, y: m.y, click: k.click}; }
     return {t: k.t, x: k.x ?? 1500, y: k.y ?? 800, click: k.click};
@@ -84,6 +110,7 @@ export const SectionView: React.FC<{tabs: string[]; views: View[]; boxes?: BoxSp
         </BrowserFrame>
         <Overlay>
           {boxes.map((b, i) => <Box key={i} r={R(b.shot, b.key)} a={b.a} b={b.b} pad={b.pad} radius={b.radius} color={b.color} />)}
+          {drags.map((d, i) => <DragChip key={i} d={d} />)}
           <Cursor keys={ck} />
         </Overlay>
         {overlays.map((o, i) => (o.stage && t > o.a - 0.05 && t < o.b + 0.5 ? (

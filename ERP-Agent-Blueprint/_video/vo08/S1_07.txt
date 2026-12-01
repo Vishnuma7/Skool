@@ -1,0 +1,1 @@
+Swap "latest" for a date, and you get the rate on that day. I asked for the 1st of November, thirty days ago. That was a Sunday, and there are no rates at weekends, so it gives me Friday, the 30th of October. Back then the dollar bought 18.91 pesos. Today it buys 19.70. That's a move of about 4.2% in a month, a big one. The yuan barely moved at all. Keep those numbers in mind.

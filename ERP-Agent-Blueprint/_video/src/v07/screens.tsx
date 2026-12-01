@@ -8,6 +8,8 @@ import {Chip} from '../components/Gfx';
 import {Logo} from '../components/Logo';
 import {FloatCard, SectionView, StageBox, URL_BAR} from './engine';
 import {Crop, FocusCrop, fr, Patch, Patched, PR} from './kit7';
+import {Img, staticFile} from 'remotion';
+import {SYSTEM_TEXT, PROMPT_TEXT, SUBJECT_TEXT, MESSAGE_TEXT} from './texts7';
 import {CalcTable, Inbox7, OrderRule, WaitingOverlay} from './gfx7';
 import {PauseCard} from '../v06/gfx6';
 import {EXTRA_AFTER} from './timeline';
@@ -38,6 +40,36 @@ const tipCard = (label: string, body: React.ReactNode, mistake?: boolean) => car
     {mistake ? <AlertTriangle size={22} /> : <Lightbulb size={22} />}{label}</div>
   <div style={{fontSize: 23, fontWeight: 700, lineHeight: 1.38}}>{body}</div></>, mistake ? C.red : C.amber);
 const R = (shot: string, key: string) => RECTS[shot][key];
+/** Paste a region (sx, sy, w, h) of another capture at page position (dx, dy). */
+const Piece: React.FC<{shot: string; sx: number; sy: number; w: number; h: number; dx: number; dy: number}> = ({shot, sx, sy, w, h, dx, dy}) => (
+  <div style={{position: 'absolute', left: dx, top: dy, width: w, height: h, overflow: 'hidden'}}>
+    <Img src={staticFile(`cap07/${shot}.png`)} style={{position: 'absolute', left: -sx, top: -sy, width: 1920, height: 1080}} />
+  </div>
+);
+/** IF node with "Calculate Order" expanded in the input list, so order_value can be dragged (fields pasted from the Find Supplier capture). */
+const IfExpanded: React.FC<{dropped: boolean}> = ({dropped}) => (
+  <Patched shot="s5_if_ndv">
+    <Patch r={{x: 30, y: 290, w: 606, h: 770}} bg="#F5F5F5" />
+    <Piece shot="s4_sheets_ndv" sx={30} sy={112} w={440} h={293} dx={30} dy={252} />
+    <Piece shot="s5_if_ndv" sx={30} sy={290} w={606} h={170} dx={30} dy={545} />
+    {!dropped && <Patch r={{x: 706, y: 152, w: 300, h: 42}} />}
+  </Patched>
+);
+/** n8n-style expression text: {{ ... }} parts shown as green chips, like in the editor. */
+const Expr: React.FC<{text: string; size?: number}> = ({text, size = 16}) => (
+  <div style={{fontFamily: 'monospace', fontSize: size, lineHeight: 1.5, color: '#1F2937', whiteSpace: 'pre-wrap', wordBreak: 'break-word'}}>
+    {text.split(/(\{\{[\s\S]*?\}\})/).map((p, i) => (p.startsWith('{{') ? <span key={i} style={{background: '#DCFCE7', color: '#15803D', borderRadius: 4, padding: '0 2px'}}>{p}</span> : <span key={i}>{p}</span>))}
+  </div>
+);
+/** Full text of a long n8n field (nothing cut off), in a field-style box. */
+const FullText = (k: string, label: string, text: string, note?: React.ReactNode, accent?: string, size?: number) => (f: number) => (
+  <FloatCard f={f} x={0} y={0} w={500} accent={accent}>
+    {kicker(k, accent ?? C.blue)}
+    <div style={{fontSize: 17, fontWeight: 700, color: C.slate, marginBottom: 6}}>{label}</div>
+    <div style={{padding: '12px 14px', borderRadius: 10, background: '#FFFFFF', border: `3px solid ${C.hi}`, boxShadow: `0 0 0 5px ${C.hi}33`}}><Expr text={text} size={size} /></div>
+    {note && <div style={{fontSize: 20, fontWeight: 700, color: C.slate, marginTop: 12, lineHeight: 1.35}}>{note}</div>}
+  </FloatCard>
+);
 const nodeBox = (shot: string, n: string, a: number, b: number, color?: string) => ({shot, key: n, a, b, pad: 10, color});
 /** hide the n8n account email shown in Workflow settings ("This workflow can be called by") */
 const settingsView = <Patched shot="s2_settings"><Patch r={{x: 864, y: 322, w: 680, h: 32}} style={{display: 'flex', alignItems: 'center', fontFamily: INTER, fontSize: 15.5, color: '#2B2B2B', paddingLeft: 6}}>Workflows created by Sarah Mitchell</Patch></Patched>;
@@ -46,8 +78,8 @@ const P = {
   odoo: {cred: {x: 767, y: 120, w: 387, h: 52}, res: {x: 767, y: 180, w: 387, h: 56}, op: {x: 767, y: 248, w: 387, h: 56}, name: {x: 767, y: 316, w: 387, h: 56}, all: {x: 767, y: 384, w: 387, h: 30}, fields: {x: 767, y: 426, w: 387, h: 60}},
   sched: {interval: {x: 54, y: 266, w: 422, h: 56}, days: {x: 54, y: 332, w: 422, h: 56}, hour: {x: 54, y: 418, w: 422, h: 56}, minute: {x: 54, y: 486, w: 422, h: 54}},
   filter: {c1: {x: 656, y: 150, w: 607, h: 60}, c2: {x: 656, y: 255, w: 607, h: 65}, kept: {x: 1205, y: 112, w: 230, h: 30}},
-  set: {f1: {x: 767, y: 315, w: 387, h: 140}, f2: {x: 767, y: 465, w: 387, h: 135}, incl: {x: 767, y: 690, w: 387, h: 30}},
-  sheets: {doc: {x: 767, y: 486, w: 387, h: 56}, sheet: {x: 767, y: 554, w: 387, h: 56}, filter: {x: 767, y: 650, w: 387, h: 180}},
+  set: {f1: {x: 791, y: 232, w: 360, h: 140}, f2: {x: 791, y: 396, w: 360, h: 112}, incl: {x: 767, y: 607, w: 387, h: 34}},
+  sheets: {doc: {x: 767, y: 316, w: 387, h: 56}, sheet: {x: 767, y: 384, w: 387, h: 56}, filter: {x: 767, y: 452, w: 387, h: 268}},
   agent: {source: {x: 767, y: 120, w: 387, h: 56}, prompt: {x: 767, y: 188, w: 387, h: 144}, sys: {x: 767, y: 428, w: 387, h: 244}},
   ifc: {cond: {x: 656, y: 120, w: 607, h: 110}},
   gtop: {to: {x: 680, y: 320, w: 400, h: 60}, subj: {x: 680, y: 390, w: 400, h: 92}, msg: {x: 680, y: 498, w: 400, h: 50}, resp: {x: 680, y: 566, w: 400, h: 50}},
@@ -166,7 +198,7 @@ export const V7S2: React.FC<{starts: Starts}> = ({starts}) => {
         {a: starts.S2_07, b: E('S2_07') + 0.2, el: (f) => (
           <FloatCard f={f} x={0} y={0} w={500}>
             {kicker('Fields to Include: only five')}
-            <Crop f={f} shot="s2_odoo_ndv" r={{x: 760, y: 418, w: 400, h: 70}} scale={1.1} radius={10} hl={[{r: P.odoo.fields, at: 4}]} />
+            <Crop f={f} shot="s2_odoo_ndv" r={{x: 760, y: 464, w: 400, h: 74}} scale={1.1} radius={10} hl={[{r: {x: 767, y: 472, w: 387, h: 60}, at: 4}]} />
             {[['default_code', 'Internal Reference (SKU)', 'Internal'], ['name', 'Name', 'Name'], ['qty_available', 'Quantity On Hand', 'Quantity On'], ['reordering_min_qty', 'Min = reorder point', 'Min'], ['standard_price', 'Cost', 'And Cost']].map(([a, b, p]) => (
               <div key={a} style={{display: 'flex', justifyContent: 'space-between', gap: 10, fontSize: 19, fontWeight: 700, marginTop: 8, opacity: pop(f, fr(starts.S2_07, T('S2_07', p)))}}>{mono(a)}<span style={{color: C.slate}}>{b}</span></div>))}
           </FloatCard>)},
@@ -176,9 +208,9 @@ export const V7S2: React.FC<{starts: Starts}> = ({starts}) => {
       full={[
         {a: toOut + 0.5, b: E('S2_08') + 0.2, el: (f) => {
           const r = (p: string) => fr(toOut + 0.5, T('S2_08', p));
-          const row = (y: number) => ({x: 1186, y, w: 700, h: 40});
+          const row = (y: number, h: number) => ({x: 1186, y, w: 700, h});
           return <FocusCrop f={f} kicker="Get Stock from Odoo · Table" title="10 products, straight from Odoo" shot="s2_odoo_out" r={{x: 1180, y: 140, w: 712, h: 470}} scale={1.75}
-            hl={[{r: row(222), at: r('BL-1002')}, {r: row(358), at: r('BL-1004')}, {r: row(402), at: r('BL-1005')}, {r: row(492), at: r('BL-1007')}]} />;
+            hl={[{r: row(218, 44), at: r('BL-1002')}, {r: row(308, 44), at: r('BL-1004')}, {r: row(353, 44), at: r('BL-1005')}, {r: row(442, 28), at: r('BL-1007')}]} />;
         }},
       ]}
     />
@@ -192,12 +224,17 @@ export const V7S3: React.FC<{starts: Starts}> = ({starts}) => {
   const toSetS = starts.S3_05 + 0.2, toSet = T('S3_05', 'and call it') + 0.2;
   const q = starts.S3_10q, qEnd = E('S3_10q') + EXTRA_AFTER.S3_10q;
   const c = (k: string, p: string) => fr(starts[k], T(k, p));
+  const drop1 = T('S3_02', 'into the first') + 0.3, drop2 = T('S3_02', 'into the second') + 0.3;
   return (
     <SectionView tabs={['n8n7']}
+      drags={[{a: T('S3_02', 'I drag'), b: drop1, from: {x: 150, y: 262}, to: {x: 830, y: 166}, label: 'qty_available'},
+        {a: T('S3_02', 'And I drag'), b: drop2, from: {x: 170, y: 294}, to: {x: 830, y: 197}, label: 'reordering_min_qty'}]}
       views={[
         {at: 0, tab: 'n8n7', shot: 'c02_odoo', url: N8N, title: 'Stocky – Morning Reorder - n8n'},
         {at: toSearch, tab: 'n8n7', shot: 'c02_odoo_search'},
-        {at: toFilter, tab: 'n8n7', shot: 's3_filter_ndv'},
+        {at: toFilter, tab: 'n8n7', el: <Patched shot="s3_filter_ndv"><Patch r={{x: 708, y: 153, w: 228, h: 26}} /><Patch r={{x: 708, y: 185, w: 228, h: 26}} /></Patched>},
+        {at: drop1, tab: 'n8n7', el: <Patched shot="s3_filter_ndv"><Patch r={{x: 708, y: 185, w: 228, h: 26}} /></Patched>},
+        {at: drop2, tab: 'n8n7', shot: 's3_filter_ndv'},
         {at: toSetS - 0.9, tab: 'n8n7', shot: 'c03_filter'},
         {at: toSetS, tab: 'n8n7', shot: 'c03_filter_search'},
         {at: toSet, tab: 'n8n7', shot: 's3_set_ndv'},
@@ -208,8 +245,6 @@ export const V7S3: React.FC<{starts: Starts}> = ({starts}) => {
       ]}
       keys={[
         {t: 0.3, x: 1500, y: 700}, {t: toSearch - 0.1, x: 1212, y: 402, click: true}, {t: toFilter - 0.1, shot: 'c02_odoo_search', key: 'item', dx: -40, click: true},
-        {t: T('S3_02', 'I drag'), x: 120, y: 170}, {t: T('S3_02', 'into the first') + 0.3, x: 840, y: 166, click: true},
-        {t: T('S3_02', 'And I drag'), x: 120, y: 165}, {t: T('S3_02', 'into the second') + 0.3, x: 840, y: 197, click: true},
         {t: starts.S3_03 + 0.2, x: 740, y: 344, click: true},
         {t: starts.S3_04, x: 1210, y: 86, click: true},
         {t: toSetS - 1.0, x: 1876, y: 45, click: true}, {t: toSetS - 0.1, x: 1332, y: 402, click: true}, {t: toSet - 0.1, shot: 'c03_filter_search', key: 'item', dx: -40, click: true},
@@ -225,14 +260,14 @@ export const V7S3: React.FC<{starts: Starts}> = ({starts}) => {
         {a: starts.S3_04, b: E('S3_04') + 0.2, el: (f) => (
           <FloatCard f={f} x={0} y={0} w={500} accent={C.green}>
             {kicker('Kept 4 · Discarded 6', C.green)}
-            <Crop f={f} shot="s3_filter_ndv" r={{x: 1205, y: 108, w: 300, h: 40}} scale={1.45} radius={10} hl={[{r: P.filter.kept, at: 6, color: C.green}]} />
+            <Crop f={f} shot="s3_filter_ndv" r={{x: 1262, y: 96, w: 300, h: 60}} scale={1.45} radius={10} hl={[{r: {x: 1284, y: 106, w: 112, h: 40}, at: 6, color: C.green}]} />
             <div style={{display: 'flex', gap: 12, marginTop: 16, opacity: pop(f, c('S3_04', 'Now you could'))}}>
               <div style={{flex: 1, padding: '12px 14px', borderRadius: 14, background: '#F1F5F9', fontSize: 19, fontWeight: 700}}>IF<div style={{color: C.slate, fontWeight: 600}}>two exits: true / false</div></div>
               <div style={{flex: 1, padding: '12px 14px', borderRadius: 14, background: C.blueSoft, fontSize: 19, fontWeight: 700}}>Filter<div style={{color: C.blue, fontWeight: 600}}>one exit, drops the rest</div></div>
             </div>
           </FloatCard>)},
         {a: toSet + 0.3, b: starts.S3_06 - 0.1, el: zoom('Edit Fields = new columns', 's3_set_ndv', {x: 760, y: 600, w: 400, h: 110}, [{r: P.set.incl, at: c('S3_05', 'And switch')}], 'Include Other Input Fields keeps the name and SKU.')},
-        {a: starts.S3_07, b: E('S3_08') + 0.2, el: zoom('Two formulas', 's3_set_ndv', {x: 760, y: 305, w: 400, h: 300}, [
+        {a: starts.S3_07, b: E('S3_08') + 0.2, el: zoom('Two formulas', 's3_set_ndv', {x: 770, y: 222, w: 390, h: 296}, [
           {r: P.set.f1, at: 4, until: fr(starts.S3_07, starts.S3_08)}, {r: P.set.f2, at: fr(starts.S3_07, starts.S3_08)}],
           <>{mono('{{ }}')} = "this is a formula", like = in Excel</>)},
         {a: T('S3_09', 'Check my'), b: E('S3_09') + 0.3, el: tipCard('Pro tip', <>Let the calculator do the maths and the brain do the words. An AI model can slip on arithmetic; an Edit Fields formula never does.</>)},
@@ -258,15 +293,18 @@ export const V7S4: React.FC<{starts: Starts}> = ({starts}) => {
   const toSearch = starts.S4_03 + 0.2, toNdv = T('S4_03', 'and choose') + 0.6;
   const toAgS = starts.S4_05 + 0.3, toAg = T('S4_05', 'Add an AI') + 1.0, toOut = starts.S4_08 - 0.6;
   const c = (k: string, p: string) => fr(starts[k], T(k, p));
+  const dropV = T('S4_03', 'So for each') - 0.2;
   const URL = (t: number) => (t >= idOn ? <span>{ODOO}/contacts/<b style={{color: C.navy, background: `${C.hi}88`, padding: '0 4px', borderRadius: 4}}>12</b></span> : `${ODOO}/contacts/12`);
   return (
     <SectionView tabs={['odoo7', 'sheet7', 'n8n7']}
+      drags={[{a: T('S4_03', 'drag in'), b: dropV, from: {x: 150, y: 198}, to: {x: 900, y: 630}, label: 'default_code'}]}
       views={[
         {at: 0, tab: 'odoo7', shot: 'o_contacts', url: `${ODOO}/contacts`, title: 'Contacts - Odoo'},
         {at: toGlp, tab: 'odoo7', shot: 'o_glp', url: URL, title: 'Global Lift Parts - Odoo'},
         {at: toSheet, tab: 'sheet7', shot: 's4_sheet_map', title: 'BrightLeaf - Google Sheets'},
         {at: toSearch, tab: 'n8n7', shot: 'c04_calc_search', url: N8N, title: 'Stocky – Morning Reorder - n8n'},
-        {at: toNdv, tab: 'n8n7', shot: 's4_sheets_ndv'},
+        {at: toNdv, tab: 'n8n7', el: <Patched shot="s4_sheets_ndv"><Patch r={{x: 806, y: 618, w: 200, h: 26}} /><Patch r={{x: 776, y: 647, w: 90, h: 22}} /></Patched>},
+        {at: dropV, tab: 'n8n7', shot: 's4_sheets_ndv'},
         {at: toAgS - 0.9, tab: 'n8n7', shot: 'c05_sheets'},
         {at: toAgS, tab: 'n8n7', shot: 'c05_sheets_search'},
         {at: toAg, tab: 'n8n7', shot: 's4_agent_ndv'},
@@ -284,8 +322,7 @@ export const V7S4: React.FC<{starts: Starts}> = ({starts}) => {
         {t: 0.3, x: 1500, y: 700}, {t: toGlp - 0.1, shot: 'o_contacts', key: 'glp', click: true}, {t: idOn, x: 600, y: -40},
         {t: toSheet - 0.1, tab: 'sheet7', click: true}, {t: toSheet + 1.2, x: 612, y: 1054, click: true},
         {t: toSearch - 0.1, tab: 'n8n7', click: true}, {t: toNdv - 0.1, shot: 'c04_calc_search', key: 'item', dx: -60, click: true},
-        {t: T('S4_03', 'Under Filters'), x: 960, y: 700}, {t: T('S4_03', 'drag in'), x: 120, y: 250}, {t: T('S4_03', 'So for each') - 0.2, x: 960, y: 628, click: true},
-        {t: starts.S4_04, x: 1100, y: 86, click: true},
+        {t: T('S4_03', 'Under Filters'), x: 960, y: 700},         {t: starts.S4_04, x: 1100, y: 86, click: true},
         {t: toAgS - 1.0, x: 1876, y: 45, click: true}, {t: toAgS - 0.1, x: 1572, y: 402, click: true}, {t: toAg - 0.1, shot: 'c05_sheets_search', key: 'item', dx: -60, click: true},
         {t: starts.S4_06, x: 960, y: 260}, {t: starts.S4_07, x: 960, y: 550},
         {t: toOut - 0.1, x: 1100, y: 86, click: true}, {t: E('S4_08'), x: 1500, y: 860},
@@ -294,15 +331,16 @@ export const V7S4: React.FC<{starts: Starts}> = ({starts}) => {
         {a: starts.S4_01 + 0.3, b: toGlp, el: card(big('Odoo knows suppliers by a number', 'Like an employee badge number. Here is how to find it.'), C.blue)},
         {a: toGlp + 0.3, b: E('S4_01') + 0.3, el: card(<>{kicker('Vendor ID', C.amber)}{big(<>The number at the end of the address: <span style={{color: C.blue}}>12</span></>, 'Yours will be different, and that is fine.')}</>, C.amber)},
         {a: T('S4_02', 'This is our'), b: E('S4_02') + 0.3, el: card(big('"Who do we buy this from?"', 'Supplier Map: SKU → Supplier → Odoo Vendor ID. Ten rows, typed once.'), C.green)},
-        {a: toNdv + 0.3, b: starts.S4_04 - 0.1, el: zoom('Get row(s) in sheet', 's4_sheets_ndv', {x: 760, y: 478, w: 400, h: 360}, [
+        {a: toNdv + 0.3, b: starts.S4_04 - 0.1, el: zoom('Get row(s) in sheet', 's4_sheets_ndv', {x: 760, y: 308, w: 400, h: 420}, [
           {r: P.sheets.doc, at: c('S4_03', 'Pick our')}, {r: P.sheets.sheet, at: c('S4_03', 'and the Supplier')}, {r: P.sheets.filter, at: c('S4_03', 'Under Filters')}], 'Exactly like a VLOOKUP, for each low product.')},
-        {a: starts.S4_04, b: E('S4_04') + 0.6, el: zoom('Four suppliers found', 's4_sheets_ndv', {x: 1182, y: 370, w: 712, h: 150}, [{r: {x: 1186, y: 410, w: 704, h: 110}, at: 6, color: C.green}])},
+        {a: starts.S4_04, b: E('S4_04') + 0.6, el: zoom('Four suppliers found', 's4_sheets_ndv', {x: 1180, y: 202, w: 700, h: 156}, [{r: {x: 1184, y: 242, w: 670, h: 112}, at: 6, color: C.green}], 'PackRight · SafeHands · Global Lift · Gulf, each with its Odoo Vendor ID')},
         {a: toAg + 0.2, b: starts.S4_06 - 0.1, el: zoom('Stocky Writes Request', 's4_agent_ndv', {x: 760, y: 112, w: 400, h: 70}, [{r: P.agent.source, at: c('S4_05', 'so set')}], <><Logo name="claude_mark" w={22} style={{verticalAlign: 'middle'}} /> Claude chat model: the intern's brain, like Video 6</>)},
-        {a: starts.S4_06, b: E('S4_06') + 0.2, el: zoom('The brief (facts dragged in)', 's4_agent_ndv', {x: 760, y: 182, w: 400, h: 156}, [{r: P.agent.prompt, at: 4}], 'Product · SKU · on hand · reorder point · quantity · unit cost · value · supplier')},
+        {a: starts.S4_06, b: E('S4_06') + 0.2, el: FullText('The brief (facts dragged in)', 'Prompt (User Message)', PROMPT_TEXT, 'Product · SKU · on hand · reorder point · quantity · unit cost · value · supplier', undefined, 15)},
         {a: starts.S4_07, b: E('S4_07') + 0.3, el: (f) => (
           <FloatCard f={f} x={0} y={0} w={500} accent={C.amber}>
             {kicker('The rulebook (system message)', C.amber)}
-            <Crop f={f} shot="s4_agent_ndv" r={{x: 760, y: 422, w: 400, h: 254}} scale={1.1} radius={10} hl={[{r: P.agent.sys, at: 4}]} />
+            <div style={{fontSize: 17, fontWeight: 700, color: C.slate, marginBottom: 6}}>System Message</div>
+            <div style={{padding: '12px 14px', borderRadius: 10, background: '#FFFFFF', border: `3px solid ${C.hi}`, boxShadow: `0 0 0 5px ${C.hi}33`}}><Expr text={SYSTEM_TEXT} size={15} /></div>
             <div style={{display: 'flex', alignItems: 'center', gap: 10, marginTop: 14, padding: '10px 14px', borderRadius: 12, background: C.amberSoft, fontSize: 20, fontWeight: 800, color: '#92400E', opacity: pop(f, c('S4_07', 'guardrail three'))}}>
               <ShieldCheck size={24} /> Guardrail 3: "CHECK THIS FIRST:" if qty &gt; 3× reorder point or value &gt; $5,000</div>
           </FloatCard>)},
@@ -326,13 +364,16 @@ export const V7S5: React.FC<{starts: Starts}> = ({starts}) => {
   const hIn = starts.S5_07 + 0.1, hOpen = T('S5_07', 'The Hydraulic') - 0.1, hClick = T('S5_07', 'and clicks') + 0.4;
   const sIn = starts.S5_08 + 0.1, sBox = T('S5_08', 'Shipping boxes'), sWh = T('S5_08', 'Pallet Jack') + 0.4, sGl = T('S5_08', 'Safety gloves'), sRej = T('S5_08', 'she rejects') + 0.3, sList = T('S5_08', 'This right here');
   const c = (k: string, p: string) => fr(starts[k], T(k, p));
+  const dropIf = T('S5_01', 'is greater') - 0.2;
   const wf = <Patched shot="c09_sarah"><WFLive at={run} /></Patched>;
   return (
     <SectionView tabs={['n8n7', 'harrison7', 'sarah7']}
+      drags={[{a: T('S5_01', 'Drag in'), b: dropIf, from: {x: 146, y: 530}, to: {x: 850, y: 166}, label: 'order_value'}]}
       views={[
         {at: 0, tab: 'n8n7', shot: 'c06_agent', url: N8N, title: 'Stocky – Morning Reorder - n8n'},
         {at: toIfS, tab: 'n8n7', shot: 'c06_agent_search'},
-        {at: toIf, tab: 'n8n7', shot: 's5_if_ndv'},
+        {at: toIf, tab: 'n8n7', el: <IfExpanded dropped={false} />},
+        {at: dropIf, tab: 'n8n7', el: <IfExpanded dropped />},
         {at: toGS - 0.9, tab: 'n8n7', shot: 'c07_if'},
         {at: toGS, tab: 'n8n7', shot: 'c07_if_search'},
         {at: toG, tab: 'n8n7', shot: 's5_gmail_top'},
@@ -355,7 +396,6 @@ export const V7S5: React.FC<{starts: Starts}> = ({starts}) => {
       ]}
       keys={[
         {t: 0.3, x: 1500, y: 700}, {t: toIfS - 0.1, x: 1737, y: 298, click: true}, {t: toIf - 0.1, x: 1640, y: 262, click: true},
-        {t: T('S5_01', 'Drag in'), x: 120, y: 260}, {t: T('S5_01', 'is greater') - 0.2, x: 840, y: 166, click: true},
         {t: toGS - 1.0, x: 1876, y: 45, click: true}, {t: toGS - 0.1, x: 464, y: 620, click: true}, {t: toG - 0.1, shot: 'c07_if_search', key: 'item', dx: -60, click: true},
         {t: starts.S5_03 + 0.2, x: 900, y: 356, click: true}, {t: T('S5_03', 'Subject'), x: 900, y: 420, click: true}, {t: T('S5_03', 'Message'), x: 900, y: 520, click: true},
         {t: toApp + 0.2, x: 900, y: 330, click: true}, {t: T('S5_03', "I'll label"), x: 900, y: 397, click: true}, {t: T('S5_03', 'and Reject'), x: 900, y: 535, click: true},
@@ -377,8 +417,22 @@ export const V7S5: React.FC<{starts: Starts}> = ({starts}) => {
             </div>
           </FloatCard>)},
         {a: toG + 0.3, b: starts.S5_03 - 0.1, el: card(<><div style={{display: 'flex', alignItems: 'center', gap: 12}}><Mail size={36} color={C.red} />{kicker('Send message and wait for response', C.red)}</div>{big('Human-in-the-loop in one block', 'The email goes out, and the workflow pauses until somebody clicks.')}</>, C.red)},
-        {a: starts.S5_03, b: toApp - 0.1, el: zoom('To · Subject · Message', 's5_gmail_top', {x: 676, y: 312, w: 408, h: 310}, [
-          {r: P.gtop.to, at: 4}, {r: P.gtop.subj, at: c('S5_03', 'Subject')}, {r: P.gtop.msg, at: c('S5_03', 'Message')}, {r: P.gtop.resp, at: c('S5_03', 'Response type')}])},
+        {a: starts.S5_03, b: toApp - 0.1, el: (f) => {
+          const on = (at: number, until?: number) => f >= at && (until === undefined || f < until);
+          const sub = c('S5_03', 'Subject'), msg = c('S5_03', 'Message');
+          const fld = (label: string, body: React.ReactNode, hi: boolean) => (
+            <div style={{marginTop: 10}}>
+              <div style={{fontSize: 17, fontWeight: 700, color: C.slate, marginBottom: 4}}>{label}</div>
+              <div style={{padding: '10px 12px', borderRadius: 10, background: '#FFFFFF', border: `3px solid ${hi ? C.hi : '#E2E8F0'}`, boxShadow: hi ? `0 0 0 5px ${C.hi}33` : undefined}}>{body}</div>
+            </div>);
+          return (
+            <FloatCard f={f} x={0} y={0} w={500}>
+              {kicker('To · Subject · Message')}
+              {fld('To', <div style={{fontFamily: 'monospace', fontSize: 16}}>harrison@brightleaf.example</div>, on(4, sub))}
+              {fld('Subject', <><Expr text={SUBJECT_TEXT} size={15} /><div style={{fontSize: 16, fontWeight: 700, color: C.blue, marginTop: 6}}>→ Approval needed: Hydraulic Oil 20L – $2646</div></>, on(sub, msg))}
+              {fld('Message', <Expr text={MESSAGE_TEXT} size={15} />, on(msg))}
+            </FloatCard>);
+        }},
         {a: toApp + 0.1, b: E('S5_03') + 0.2, el: (f) => (
           <FloatCard f={f} x={0} y={0} w={500} accent={C.green}>
             {kicker('Approval buttons', C.green)}

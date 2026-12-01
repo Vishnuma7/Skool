@@ -1,0 +1,1 @@
+Before we build anything, let's agree on the scoring rules. If you can't explain a score on a napkin, an agent can't either. Ours has four parts and adds up to ten.

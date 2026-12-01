@@ -1,0 +1,1 @@
+Second tool: get exchange rates. The description tells Stocky three things: what it gets, how to ask for today or for a past date, and, importantly, not to ask for the dirham, and why. If we don't say that, Stocky might order something the kitchen doesn't stock and think the tool is broken.

@@ -410,6 +410,62 @@ def lesson6():
     return ''.join(out)
 
 
+def lesson7():
+    L = 'LESSON 7'
+    out = [skool_page(1, 5, L, 'Watch: Agents That Take Action',
+        [('Video', 'Upload <code>Final_4K/V07_Final_4K.mp4</code> with the ▶ (video) button. Captions are already in the video.')],
+        p('In Video 6, Stocky could tell Sarah what was running low. She still spent about 25 minutes every morning clicking through Odoo to create the purchase requests. Today Stocky prepares them for her at 8am and asks for a signature: Sarah taps <b>Approve</b> or <b>Reject</b> in an email, and only approved orders become draft RFQs in Odoo.')
+        + h('In this video, you\'ll see:')
+        + ul(['The traffic-light rule: green = read, amber = draft, red = commit, and why Stocky works in amber',
+              'Human-in-the-loop: the manager\'s signature before the check goes out',
+              'An 8am Schedule Trigger, and the timezone trap',
+              'Reading stock from Odoo, keeping only the low items and calculating the order: reorder point × 2 − on hand',
+              'Finding the supplier with a Google Sheets "Supplier Map" (a VLOOKUP as a block)',
+              'Stocky writing the approval request, and the email that waits for Approve or Reject',
+              'The story of the order that was ten times too big, and the three guardrails that stop it',
+              'Draft RFQs appearing in Odoo, with Confirm Order left to a human'])
+        + h('Key takeaways')
+        + ol(['Green / Amber / Red: Stocky works in amber.', 'Human-in-the-loop is one block: send and wait for approval.', 'Guardrails beat cleverness.'])),
+        skool_page(2, 5, L, 'Slides & Notes',
+        [('File', 'Attach <code>Video_07/V07_Slides.pdf</code> · Label: <b>Lesson 7 Slides (PDF)</b>')],
+        p('Download the slides to review the lesson at your own pace.')
+        + h('The traffic-light rule')
+        + ul(['<b>Green = Read</b>: look at stock, prices and suppliers. Worst case: a wrong answer.',
+              '<b>Amber = Draft</b>: create an RFQ that nobody has seen yet. Worst case: delete it in two clicks.',
+              '<b>Red = Commit</b>: confirm a PO, email a supplier, approve a payment. Real money. Stays with a human.'])
+        + h('Key terms')
+        + ul(['<b>Human-in-the-loop</b>: the agent prepares the work, a person approves the important action.',
+              '<b>Schedule Trigger</b>: the alarm-clock doorbell. Set <b>Settings → Timezone</b> to where your warehouse is.',
+              '<b>Order rule</b>: suggested quantity = reorder point × 2 − on hand ("fill the shelf back up to twice the reorder point").',
+              '<b>Send message and wait for response</b>: the Gmail action that sends Approve / Reject buttons and pauses the workflow. Limit Wait Time: 1 day. Silence never means yes.',
+              '<b>RFQ</b>: a Request for Quotation, a draft purchase order. Nothing is committed until someone clicks <b>Confirm Order</b>.',
+              '<b>Forecasted Quantity</b>: on hand plus incoming orders. Use it so you don\'t reorder stock that is already on the way.'])
+        + h('The three guardrails')
+        + ol(['Human approval before anything is created in Odoo', 'A maximum order value: over $2,000 goes to Mr. Harrison, over $10,000 is blocked', 'A sanity check: more than 3 × the reorder point or over $5,000 starts the email with "CHECK THIS FIRST"'])),
+        skool_page(3, 5, L, 'Activity: Reorder Simulator & Approval Rules',
+        [('File 1', 'Attach <code>Video_07/V07_Activity_ReorderSimulator.xlsx</code> · Label: <b>Activity 1: Reorder Simulator (Excel)</b>'),
+         ('File 2', 'Attach <code>Video_07/V07_Activity_ApprovalRules.docx</code> · Label: <b>Activity 2: Approval Rules Designer (Word)</b>')],
+        p('<b>Time:</b> about 1 hour in total · Works in Excel or Google Sheets, and Word or Google Docs.')
+        + h('Activity 1: Reorder Simulator (30-40 min)')
+        + p('The workbook does exactly what the n8n workflow does. You play Sarah and make the final call.')
+        + ol(['<b>Simulator</b>: check the Settings box (multiplier 2, Mr. Harrison\'s limit $2,000, sanity multiple 3, hard ceiling $10,000). See which SKUs need a reorder, and check one quantity with a calculator.',
+              'Read the <b>Notes from Sarah\'s desk</b>, then choose Approve / Reject / Change qty for every SKU and write your reason.',
+              '<b>Scenarios</b>: work through the 5 what-if questions. Scenario 4 recreates the "ten times too big" story. Does the sanity check catch it?',
+              '<b>Your Company</b> (optional): type 5-10 of your own products and set your own approval limit.'])
+        + h('Activity 2: Approval Rules Designer (about 25 min)')
+        + ol(['Sort 6 actions an agent could take in your job into green, amber and red.',
+              'Set your approval limits: who signs what, and who is the backup approver. Write a role, not just a name.',
+              'Write your sanity checks: what looks "weird" enough to stop and show a human?',
+              'Decide what happens when nobody answers, then complete your week-one rules checklist.'])
+        + p('<b>You\'re done when:</b> every reorder row in the Simulator has your decision and reason, and you have a one-page rulebook that says what your agent may do alone, what it may draft and who must sign what. Keep it: you\'ll use it again in Videos 9 and 10.')),
+        kc(7, 'Lesson 8'),
+        skool_page(5, 5, L, 'Share Your Result', [('Nothing to attach', '—')],
+        p('Head to the <b>Community</b> tab and post:')
+        + ul(['One <b>green</b>, one <b>amber</b> and one <b>red</b> action from your own job', 'Your <b>approval limit</b>: up to what value can your agent\'s request go to you, and who signs above it?', 'Your best <b>sanity check</b> rule, the one that would have caught the "ten times too big" order in your company'])
+        + p('No company secrets, real supplier prices or API keys, please. Seeing where other supply chain pros draw the red line is one of the best ways to set your own.'))]
+    return ''.join(out)
+
+
 CSS = '''
 @page { size: A4; margin: 14mm 14mm 16mm; }
 * { box-sizing: border-box; }
@@ -463,7 +519,13 @@ code { font-family: "Inconsolata", Menlo, monospace; background: #E2F5EF; color:
 
 
 def build():
-    if SET == '56':
+    if SET == '7':
+        META = 'Lesson 7'
+        ROWS = ('<tr><td>7</td><td>Watch</td><td><code>Final_4K/V07_Final_4K.mp4</code></td></tr>'
+                '<tr><td>7</td><td>Slides &amp; Notes</td><td><code>Video_07/V07_Slides.pdf</code></td></tr>'
+                '<tr><td>7</td><td>Activity</td><td><code>Video_07/V07_Activity_ReorderSimulator.xlsx</code> + <code>Video_07/V07_Activity_ApprovalRules.docx</code></td></tr>')
+        MODS = '"Lesson 7: Agents That Take Action".'
+    elif SET == '56':
         META = 'Lesson 5 + Lesson 6'
         ROWS = ('<tr><td>5</td><td>Watch</td><td>Already uploaded</td></tr>'
                 '<tr><td>5</td><td>Slides &amp; Notes</td><td><code>Video_05/V05_Slides.pdf</code></td></tr>'
@@ -521,6 +583,8 @@ def build():
 <div class="tip"><b>Module names to create:</b> {MODS} The Knowledge Check pages link to the Google Form quizzes made with the Apps Script file.</div>
 '''
     parts = [
+        ('MODULE 7', 'Lesson 7: Agents That Take Action', 'Video length 24:41 · five pages.', lesson7()),
+    ] if SET == '7' else [
         ('MODULE 5', 'Lesson 5: Your No-Code Toolkit', 'The video is already uploaded · add the other four pages.', lesson5()),
         ('MODULE 6', 'Lesson 6: Your First Agent', 'Video length 21:42 · five pages.', lesson6()),
     ] if SET == '56' else [
@@ -556,7 +620,9 @@ def build_copy():
         cards.append((lesson, n, total, title, add, body))
         return ''
     skool_page = collect
-    if SET == '56':
+    if SET == '7':
+        lesson7()
+    elif SET == '56':
         lesson5(); lesson6()
     elif SET == '34':
         lesson3(); lesson4()
@@ -591,8 +657,8 @@ const s=window.getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try
 s.removeAllRanges();const old=btn.textContent;btn.textContent=ok?'Copied ✓':'Select & copy manually';btn.classList.add('ok');
 setTimeout(()=>{btn.textContent=old;btn.classList.remove('ok')},1800)}"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skool Copy Text</title><style>{css}</style></head>
-<body><main><h1 class="top">Skool copy text: { {'56': 'Lessons 5-6', '34': 'Lessons 3-4'}.get(SET, 'Start Here, Lessons 1-2') }</h1>
-<p class="lead">Open a page in Skool, click <b>Copy title</b> and paste it into the Title box, then click <b>Copy text</b> and paste it under the video. Headings, bold and bullet lists paste in their proper format. The layout guide is in { {'56': 'Skool_Classroom_Setup_Guide_Lessons_5-6.pdf', '34': 'Skool_Classroom_Setup_Guide_Lessons_3-4.pdf'}.get(SET, 'Skool_Classroom_Setup_Guide.pdf') }.</p>
+<body><main><h1 class="top">Skool copy text: { {'7': 'Lesson 7', '56': 'Lessons 5-6', '34': 'Lessons 3-4'}.get(SET, 'Start Here, Lessons 1-2') }</h1>
+<p class="lead">Open a page in Skool, click <b>Copy title</b> and paste it into the Title box, then click <b>Copy text</b> and paste it under the video. Headings, bold and bullet lists paste in their proper format. The layout guide is in { {'7': 'Skool_Classroom_Setup_Guide_Lesson_7.pdf', '56': 'Skool_Classroom_Setup_Guide_Lessons_5-6.pdf', '34': 'Skool_Classroom_Setup_Guide_Lessons_3-4.pdf'}.get(SET, 'Skool_Classroom_Setup_Guide.pdf') }.</p>
 {''.join(out)}</main><script>{js}</script></body></html>"""
 
 

@@ -1,0 +1,1 @@
+Name it "get weather". Then the description, which is the most important box on this screen. This is how Stocky knows what the tool is for. Write it like you're briefing the intern: "Gets the seven-day weather forecast for one supplier city. Give it the latitude and longitude. Returns daily rain and maximum wind."

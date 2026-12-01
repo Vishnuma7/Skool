@@ -1,0 +1,1 @@
+For the URL, paste this from the activity file. The part in curly brackets is the same placeholder the sparkle button makes. It means "Stocky, fill in the date here: either the word latest, or a date". Then two fixed blanks: from, USD; to, CNY comma MXN.

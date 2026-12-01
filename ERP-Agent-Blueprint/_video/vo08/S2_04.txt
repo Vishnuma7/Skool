@@ -1,0 +1,1 @@
+Currency, zero to two. Compare today's rate with 30 days ago for the supplier's own currency. If the peso or the yuan moves a lot, suppliers start re-pricing. Under 1%, zero. One to three percent, one point. Three percent or more, two points. US suppliers we pay in dollars score zero, because there's no exchange rate involved.

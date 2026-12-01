@@ -1542,10 +1542,184 @@ def build_v06():
     credits(p, 'Video 6')
     return p
 
+def build_v07():
+    p = new_deck()
+    V = 'VIDEO 7 · AGENTS THAT TAKE ACTION'
+    C7 = os.path.join(CAP, 'cap07')
+    AMB = 'E0A100'
+    s = slide(p, 'TITLE', 'Agents That Take Action', notes='In this lesson: Stocky prepares draft purchase orders every morning and asks a human to approve them.')
+    text(s, 0.78, 2.9, 5.6, 0.5, 'Draft POs with Human Approval', size=22, color=G, bold=True)
+    text(s, 0.78, 3.9, 5.6, 0.4, 'The ERP Agent Blueprint · Video 7', size=16, color=G, bold=True)
+    text(s, 0.78, 4.3, 5.6, 0.4, 'Beginner · 25 minutes · n8n + Odoo + Gmail', size=13, color=MUTED)
+    icon(s, 'ClipboardList', 6.85, 1.25, 2.3, bg=G)
+    pill(s, 6.75, 3.75, 2.5, 0.42, 'Shall I order it?', fill=M, color=G, size=13)
+
+    s = slide(p, 'TITLE_ONLY', '"What\'s low?" → "Shall I order it?"', notes='Video 6: Stocky reads and answers. Today: Stocky prepares the order and asks for a signature.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.1, 3.8, fill=CARD, shadow=True)
+    text(s, 1.0, 1.42, 3.7, 0.3, 'VIDEO 6: STOCKY READS', size=10, bold=True, color=T)
+    icon(s, 'Search', 1.0, 1.85, 0.6, bg=G)
+    text(s, 1.0, 2.6, 3.7, 1.2, ['Answers "What\'s running low?"', 'Sarah still clicks through Odoo to create every RFQ'], size=12, bullets=True, space=6)
+    text(s, 1.0, 4.0, 3.7, 0.9, [[('≈ 25 min', {'bold': True, 'color': RED, 'size': 22})], 'every morning'], size=12, color=MUTED)
+    box(s, 5.12, 1.3, 4.1, 3.8, fill=G, shadow=True)
+    text(s, 5.32, 1.42, 3.7, 0.3, 'TODAY: STOCKY PREPARES THE ORDER', size=10, bold=True, color=M)
+    icon(s, 'UserCheck', 5.32, 1.85, 0.6, bg=M, color='g')
+    text(s, 5.32, 2.6, 3.7, 1.2, ['Drafts the RFQs at 8am', 'Sarah taps Approve or Reject'], size=12, color='FFFFFF', bullets=True, space=6)
+    text(s, 5.32, 4.0, 3.7, 0.9, [[('≈ 40 sec', {'bold': True, 'color': M, 'size': 22})], '≈ 2.5 hours saved a week'], size=12, color=LM)
+
+    s = slide(p, 'TITLE_ONLY', 'The traffic-light rule', notes='Green = read, amber = draft, red = commit. Stocky works in amber.')
+    tag(s, V)
+    for i, (col, ic, h1, ex, worst) in enumerate([('1E9E50', 'Search', 'GREEN = Read', 'Look at stock, prices, suppliers', 'Worst case: a wrong answer'),
+                                                 (AMB, 'FileText', 'AMBER = Draft', 'Create an RFQ, nothing sent', 'Worst case: delete it in 2 clicks'),
+                                                 (RED, 'Banknote', 'RED = Commit', 'Confirm a PO, email a supplier, approve a payment', 'Real money, real suppliers')]):
+        y = 1.3 + i * 1.28
+        box(s, 0.78, y, 8.44, 1.12, fill=CARD, shadow=True)
+        box(s, 0.78, y, 0.16, 1.12, fill=col, shape=MSO_SHAPE.RECTANGLE)
+        icon(s, ic, 1.15, y + 0.26, 0.6, bg=col)
+        text(s, 1.95, y + 0.12, 3.2, 0.4, h1, size=16, bold=True, color=G)
+        text(s, 1.95, y + 0.55, 3.4, 0.5, ex, size=11, color=MUTED)
+        text(s, 5.5, y, 3.5, 1.12, worst, size=13, bold=True, color=col, anchor='m', align='r')
+
+    s = slide(p, 'TITLE_ONLY', 'Human-in-the-loop', notes="The manager's signature before the check goes out.")
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.6, 3.8, fill=G, shadow=True)
+    icon(s, 'PencilLine', 1.0, 1.5, 0.7, bg=M, color='g')
+    text(s, 1.0, 2.4, 4.2, 0.9, "= the manager's signature before the check goes out", size=18, bold=True, color='FFFFFF')
+    text(s, 1.0, 3.5, 4.2, 1.4, ['The agent prepares the paperwork', 'A human signs'], size=13, color=LM, bullets=True, space=6)
+    box(s, 5.65, 1.3, 3.57, 3.8, fill='FFF4CC', shadow=True)
+    icon(s, 'Hand', 5.85, 1.5, 0.6, bg=AMB)
+    text(s, 5.85, 2.3, 3.2, 2.6, [[('Would you let a week-one intern sign POs?', {'bold': True, 'color': G})], 'Neither should your agent.'], size=15, space=10)
+
+    s = slide(p, 'TITLE_ONLY', 'Pause & think', notes='Pause the video and sort three of your own tasks.')
+    tag(s, V)
+    think(s, 'Name one GREEN, one AMBER and one RED task in your job.',
+          ['Green: something you only look at', 'Amber: something you prepare but nobody sees yet', 'Red: something that spends money or reaches a supplier or customer. Which would you hand to an intern first?'])
+
+    s = slide(p, 'TITLE_ONLY', "Today's recipe card", notes='The whole workflow: 13 nodes from the 8am doorbell to the confirmation email.')
+    tag(s, V)
+    pic(s, crop(os.path.join(C7, 'c13_full.png'), (640, 150, 3300, 1470), 'v7_canvas'), 0.78, 1.2, 8.44, 3.3)
+    for i, (lab, col) in enumerate([('READ', '1E9E50'), ('DECIDE', MUTED), ('ASK A HUMAN', 'E07A00'), ('DRAFT', AMB)]):
+        pill(s, 0.78 + i * 2.15, 4.65, 1.98, 0.36, lab, fill=col, size=11)
+
+    s = slide(p, 'TITLE_ONLY', 'The 8am doorbell', notes='Schedule Trigger every day at 8am, and the workflow timezone set to America/New_York.')
+    tag(s, V)
+    card(s, 0.78, 1.3, 4.12, 1.75, 'Schedule Trigger', 'Trigger Interval: Days · Every 1 day · Hour 8am · Minute 0', ic='Clock', head_size=16, body_size=12)
+    card(s, 0.78, 3.3, 4.12, 1.8, 'Settings → Timezone', 'America/New_York: Columbus is on Eastern Time', ic='Settings', head_size=16, body_size=12)
+    box(s, 5.12, 1.3, 4.1, 3.8, fill=G, shadow=True)
+    text(s, 5.32, 1.42, 3.7, 0.3, 'THE TIMEZONE TRAP', size=10, bold=True, color=M)
+    for i, (a, b1) in enumerate([('8:00', 'Columbus (America/New_York)'), ('8:00 UTC', '= 3:00am in Columbus')]):
+        y = 1.9 + i * 1.4
+        text(s, 5.32, y, 3.7, 0.6, a, size=30, bold=True, color=(M if i == 0 else 'FF8A80'), font=HEAD)
+        text(s, 5.32, y + 0.65, 3.7, 0.4, b1, size=12, color='FFFFFF')
+
+    s = slide(p, 'TITLE_ONLY', 'Read stock and keep the low ones', notes='Odoo Get Many with five fields, then a Filter that keeps only the items below the reorder point.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.1, 3.8, fill=CARD, shadow=True)
+    text(s, 1.0, 1.42, 3.7, 0.3, 'ODOO NODE: ONLY FIVE FIELDS', size=10, bold=True, color=T)
+    text(s, 1.0, 1.75, 3.7, 0.3, 'Custom Resource → product.product → Get Many → Return All', size=10, color=MUTED)
+    for i, (k, v) in enumerate([('default_code', 'SKU'), ('name', 'Name'), ('qty_available', 'On hand'), ('reordering_min_qty', 'Reorder point'), ('standard_price', 'Cost')]):
+        y = 2.25 + i * 0.55
+        text(s, 1.0, y, 2.3, 0.45, k, size=11, bold=True, color=G, font=MONO, anchor='m')
+        text(s, 3.3, y, 1.45, 0.45, v, size=11, color=MUTED, anchor='m', align='r')
+    box(s, 5.12, 1.3, 4.1, 3.8, fill=G, shadow=True)
+    icon(s, 'Filter', 5.32, 1.5, 0.6, bg=M, color='g')
+    text(s, 6.05, 1.5, 3.0, 0.6, 'Filter: "Below Reorder Point"', size=13, bold=True, color='FFFFFF', anchor='m')
+    text(s, 5.32, 2.3, 3.7, 1.0, ['On hand < reorder point', 'AND reorder point > 0'], size=13, color='FFFFFF', bullets=True, space=6)
+    text(s, 5.32, 3.5, 3.7, 0.6, 'Kept 4 · Discarded 6', size=20, bold=True, color=M, font=HEAD)
+    text(s, 5.32, 4.15, 3.7, 0.8, 'BL-1002 · BL-1004 · BL-1005 · BL-1007', size=12, color=LM, font=MONO)
+
+    s = slide(p, 'TITLE_ONLY', 'The order rule', notes='Fill the shelf back up to twice the reorder point. Predictable beats clever in week one.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 8.44, 1.0, fill=G, shadow=True)
+    text(s, 0.98, 1.3, 8.04, 1.0, [[('Suggested qty = ', {'color': 'FFFFFF'}), ('Reorder point × 2 − On hand', {'color': M})]], size=22, bold=True, anchor='m', align='c', font=HEAD)
+    text(s, 0.78, 2.5, 8.44, 0.4, '"Fill the shelf back up to twice the reorder point."', size=14, color=MUTED, align='c')
+    box(s, 0.78, 3.1, 4.6, 2.0, fill=CARD, shadow=True)
+    text(s, 1.0, 3.2, 4.2, 0.35, 'Pallet Jack Wheels (BL-1005)', size=13, bold=True, color=G)
+    text(s, 1.0, 3.65, 4.2, 1.3, ['25 × 2 = 50', '50 − 18 on hand = 32'], size=16, color=TX, font=HEAD, space=4)
+    text(s, 3.3, 4.1, 1.9, 0.9, '32', size=44, bold=True, color=T, font=HEAD, align='r')
+    box(s, 5.65, 3.1, 3.57, 2.0, fill=TINT)
+    text(s, 5.85, 3.1, 3.2, 2.0, [[('Predictable beats clever ', {'bold': True, 'color': G}), 'in week one. Let the calculator do the maths and the brain do the words.']], size=13, anchor='m')
+
+    s = slide(p, 'TITLE_ONLY', "This morning's numbers", notes='Four low SKUs; the hydraulic oil is over the $2,000 limit.')
+    tag(s, V)
+    for i, (sku, nm, q, pr, tot, big) in enumerate([('BL-1002', 'Corrugated Shipping Box', '1,820', '$0.85', '$1,547.00', False), ('BL-1004', 'Industrial Safety Gloves', '780', '$2.40', '$1,872.00', False),
+                                                    ('BL-1005', 'Pallet Jack Wheels', '32', '$38.00', '$1,216.00', False), ('BL-1007', 'Hydraulic Oil 20L', '49', '$54.00', '$2,646.00', True)]):
+        x = 0.78 + (i % 2) * 4.32; y = 1.3 + (i // 2) * 1.8
+        box(s, x, y, 4.12, 1.6, fill=('FFE7CC' if big else CARD), line=('E07A00' if big else None), shadow=True)
+        text(s, x + 0.2, y + 0.12, 2.5, 0.3, sku, size=11, bold=True, color=T, font=MONO)
+        text(s, x + 0.2, y + 0.42, 3.7, 0.35, nm, size=13, bold=True, color=G)
+        text(s, x + 0.2, y + 0.85, 2.2, 0.6, f'{q} × {pr}', size=13, color=MUTED, anchor='m')
+        text(s, x + 2.0, y + 0.85, 1.95, 0.6, tot, size=19, bold=True, color=('C25E00' if big else G), align='r', anchor='m', font=HEAD)
+        if big:
+            pill(s, x + 2.55, y + 0.12, 1.4, 0.3, 'over $2,000', fill='E07A00', size=10)
+    text(s, 0.78, 4.85, 8.44, 0.3, 'Suggested total $7,281. Sarah rejected the gloves, so 3 draft RFQs ($5,409) reached Odoo.', size=12, color=MUTED, align='c')
+
+    s = slide(p, 'TITLE_ONLY', 'The order that was ten times too big', notes='Gloves changed from pairs to packs of 10, and the automation was never told.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.6, 3.8, fill=CARD, shadow=True)
+    icon(s, 'Boxes', 1.0, 1.5, 0.6, bg=RED)
+    text(s, 1.75, 1.5, 3.5, 0.6, 'Gloves: pairs → packs of 10', size=14, bold=True, color=G, anchor='m')
+    text(s, 1.0, 2.3, 4.2, 2.6, ['Nobody told the automation', 'It ordered 600 packs = 6,000 pairs', 'Auto-confirmed Friday 11pm, shipped Monday', '20% restocking fee to send it back'], size=12, bullets=True, space=6)
+    box(s, 5.65, 1.3, 3.57, 3.8, fill=G, shadow=True)
+    text(s, 5.85, 1.42, 3.2, 0.3, 'THE BILL', size=10, bold=True, color=M)
+    text(s, 5.85, 1.9, 3.2, 0.8, '$14,400', size=36, bold=True, color='FF8A80', font=HEAD)
+    text(s, 5.85, 2.75, 3.2, 0.4, 'instead of $1,440', size=14, color='FFFFFF')
+    text(s, 5.85, 3.5, 3.2, 1.4, 'The automation did exactly what it was told.', size=13, bold=True, color=LM)
+
+    s = slide(p, 'TITLE_ONLY', 'The three guardrails', notes='Any one of these would have caught the glove order. Stocky has all three.')
+    tag(s, V)
+    steps5(s, [('UserCheck', 'Human approval', 'Before anything is created in Odoo'), ('Scale', 'Maximum value', 'Over $2,000 → Mr. Harrison · over $10,000 → blocked'),
+               ('TriangleAlert', 'Sanity check', 'Qty > 3 × reorder point or value > $5,000 → "CHECK THIS FIRST"')], hi=0)
+    text(s, 0.78, 4.45, 8.44, 0.5, 'Guardrails beat cleverness.', size=15, bold=True, color=G, align='c')
+
+    s = slide(p, 'TITLE_ONLY', 'Finding the supplier', notes='The vendor ID is the number at the end of the Odoo contact URL. A Google Sheets Get rows node works like a VLOOKUP.')
+    tag(s, V)
+    pic(s, crop(os.path.join(C7, 's4_sheet_map.png'), (110, 494, 1110, 1360), 'v7_map'), 0.78, 1.2, 3.9, 3.9)
+    for i, (h1, b1) in enumerate([('Vendor ID', 'The number at the end of the Odoo contact URL, e.g. /odoo/contacts/12'), ('"Supplier Map" tab', 'SKU · Supplier · Odoo Vendor ID'),
+                                  ('Get row(s) in sheet', 'Filter column SKU = {{ $json.default_code }}: a VLOOKUP as a block')]):
+        y = 1.3 + i * 1.25
+        numdot(s, i + 1, 5.0, y + 0.05)
+        text(s, 5.55, y, 3.65, 0.35, h1, size=14, bold=True, color=G)
+        text(s, 5.55, y + 0.38, 3.65, 0.8, b1, size=11, color=MUTED)
+
+    s = slide(p, 'TITLE_ONLY', 'Stocky writes the request', notes='Facts are dragged in from earlier nodes; the system message holds the rules.')
+    tag(s, V)
+    box(s, 0.78, 1.3, 4.1, 3.8, fill=CARD, shadow=True)
+    text(s, 1.0, 1.42, 3.7, 0.3, 'FACTS DRAGGED IN', size=10, bold=True, color=T)
+    text(s, 1.0, 1.8, 3.7, 3.2, ['Product and SKU', 'On hand and reorder point', 'Suggested quantity and unit price', 'Order value', 'Supplier'], size=13, bullets=True, space=8)
+    box(s, 5.12, 1.3, 4.1, 3.8, fill=G, shadow=True)
+    text(s, 5.32, 1.42, 3.7, 0.3, 'RULES (SYSTEM MESSAGE)', size=10, bold=True, color=M)
+    text(s, 5.32, 1.8, 3.7, 3.2, ['Max 5 sentences', 'Start with "Approval needed: …"', 'Sanity check → "CHECK THIS FIRST:"', 'Never say the order is placed'], size=13, color='FFFFFF', bullets=True, space=8)
+
+    s = slide(p, 'TITLE_ONLY', 'Wait for a human', notes='Send message and wait for response, with Approve and Reject buttons and a one-day limit.')
+    tag(s, V)
+    pic(s, crop(os.path.join(C7, 's5_gmail_approval.png'), (1520, 520, 2320, 1260), 'v7_gmail'), 0.78, 1.2, 2.7, 3.9)
+    for i, (h1, b1) in enumerate([('Gmail → Send message and wait for response', 'Response Type: Approval · Approve and Disapprove'), ('Limit Wait Time: 1 day', 'Silence never means yes.'),
+                                  ('Over $2,000?', 'An IF node sends the email to Mr. Harrison instead of Sarah')]):
+        card(s, 3.65, 1.25 + i * 1.3, 5.57, 1.15, h1, b1, head_size=13, body_size=11)
+    s.notes_slide.notes_text_frame.text += ' Sarah rejected the safety gloves: 500 pairs are already arriving on Thursday.'
+
+    s = slide(p, 'TITLE_ONLY', 'The draft RFQ in Odoo', notes='Status stays RFQ. The Confirm Order button stays with Sarah.')
+    tag(s, V)
+    pic(s, crop(os.path.join(C7, 'o_rfqs.png'), (0, 0, 3840, 780), 'v7_rfqs'), 0.78, 1.2, 8.44, 1.75)
+    for i, (ic, h1, b1, col) in enumerate([('FileText', 'Header + line', 'Purchase Order (vendor, Source "Stocky") + product line (qty)', G),
+                                           ('Lock', 'Status stays RFQ', 'Confirm Order is a human-only button', RED),
+                                           ('TriangleAlert', 'Sarah rejected the gloves', '500 pairs already arriving Thursday', AMB)]):
+        card(s, 0.78 + i * 2.88, 3.2, 2.68, 1.9, h1, b1, ic=ic, icon_bg=col, head_size=13, body_size=10)
+
+    s = slide(p, 'TITLE_ONLY', 'Recap and your next steps', notes='Three takeaways, two activities and the quiz, then Video 8.')
+    tag(s, V)
+    recap(s, ['Green / Amber / Red: Stocky works in amber.', 'Human-in-the-loop is one block: send and wait for approval.', 'Guardrails beat cleverness.'],
+          [('FileSpreadsheet', 'Activities (about 50 min)', 'V07_Activity_ReorderSimulator.xlsx + V07_Activity_ApprovalRules.docx'),
+           ('HelpCircle', 'Knowledge check', '10 questions, about 10 minutes'), ('PlayCircle', 'Next: Video 8', 'Seeing Beyond the ERP: weather, currency and holiday APIs')],
+          [[('Common mistakes: ', {'bold': True, 'color': G}), 'auto-confirming in week one, ignoring incoming stock (use Forecasted Quantity), an over-powered API key, vague emails.']])
+    credits(p, 'Video 7')
+    return p
+
 
 if __name__ == '__main__':
     only = sys.argv[2:]
-    for v, fn in [('01', build_v01), ('02', build_v02), ('03', build_v03), ('04', build_v04), ('05', build_v05), ('06', build_v06)]:
+    for v, fn in [('01', build_v01), ('02', build_v02), ('03', build_v03), ('04', build_v04), ('05', build_v05), ('06', build_v06), ('07', build_v07)]:
         if not only or v in only:
             fn().save(os.path.join(ROOT, f'Video_{v}', f'V{v}_Slides.pptx'))
     print('ok')

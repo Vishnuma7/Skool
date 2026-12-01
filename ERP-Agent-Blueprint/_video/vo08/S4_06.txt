@@ -1,0 +1,1 @@
+Zoom out and look at Stocky now. One brain, one memory, and six tools: the three Odoo tools inside the building, and three windows to the outside world. No code, and no API keys to manage for any of the new ones.

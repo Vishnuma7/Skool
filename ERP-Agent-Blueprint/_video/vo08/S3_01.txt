@@ -1,0 +1,1 @@
+Here's Stocky from Video 6. I've duplicated it and called it "Stocky, Risk Radar", so the original stays safe. You can see the brain, the memory and the three Odoo tools hanging underneath the agent. Today we hang three more tools there.

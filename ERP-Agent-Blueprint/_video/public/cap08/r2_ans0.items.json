@@ -1,0 +1,110 @@
+{
+ "P0 Fire drill result, as if today were 24 Sep 2026: S": {
+  "x": 82,
+  "y": 363.875,
+  "w": 666,
+  "h": 48
+ },
+ "TR1 Supplier\nWeather\nHoliday\nCurrency\nLead time\nTotal\n": {
+  "x": 83,
+  "y": 428.875,
+  "w": 664,
+  "h": 63.875
+ },
+ "TR2 Shenzhen BrightTech\n3\n3\n0\n2\n8\nHIGH": {
+  "x": 83,
+  "y": 492.75,
+  "w": 664,
+  "h": 62.875
+ },
+ "LI3 Weather (3): The weather is your assumed scenario,": {
+  "x": 114,
+  "y": 572.625,
+  "w": 634,
+  "h": 48
+ },
+ "STRONG4 Weather (3):": {
+  "x": 114,
+  "y": 574.125,
+  "w": 91.2890625,
+  "h": 20.5
+ },
+ "LI5 Holiday (3):\n\nMid-Autumn Festival: The holiday too": {
+  "x": 114,
+  "y": 628.625,
+  "w": 634,
+  "h": 112
+ },
+ "STRONG6 Holiday (3):": {
+  "x": 114,
+  "y": 630.125,
+  "w": 83.7890625,
+  "h": 20.5
+ },
+ "LI7 Mid-Autumn Festival: The holiday tool lists it on ": {
+  "x": 138,
+  "y": 660.625,
+  "w": 610,
+  "h": 24
+ },
+ "STRONG8 Mid-Autumn Festival:": {
+  "x": 138,
+  "y": 662.125,
+  "w": 160.375,
+  "h": 20.5
+ },
+ "LI9 National Day: The tool lists it on 1 Oct, which fa": {
+  "x": 138,
+  "y": 692.625,
+  "w": 610,
+  "h": 48
+ },
+ "STRONG10 National Day:": {
+  "x": 138,
+  "y": 694.125,
+  "w": 99.7109375,
+  "h": 20.5
+ },
+ "LI11 Currency (0): The yuan moved from 6.7198 on 25 Aug": {
+  "x": 114,
+  "y": 748.625,
+  "w": 634,
+  "h": 48
+ },
+ "STRONG12 Currency (0):": {
+  "x": 114,
+  "y": 750.125,
+  "w": 96.515625,
+  "h": 20.5
+ },
+ "LI13 Lead time (2): The longest lead time is 28 days (L": {
+  "x": 114,
+  "y": 804.625,
+  "w": 634,
+  "h": 48
+ },
+ "STRONG14 Lead time (2):": {
+  "x": 114,
+  "y": 806.125,
+  "w": 102.1875,
+  "h": 20.5
+ },
+ "P15 Risk and what Sarah could do: A typhoon-strength s": {
+  "x": 82,
+  "y": 868.625,
+  "w": 666,
+  "h": 120
+ },
+ "STRONG16 Risk and what Sarah could do:": {
+  "x": 82,
+  "y": 870.125,
+  "w": 226.9453125,
+  "h": 20.5
+ },
+ "P17 This score is guidance, not truth. Please check be": {
+  "x": 82,
+  "y": 1004.625,
+  "w": 666,
+  "h": 24
+ }
+}

@@ -1,0 +1,1 @@
+Weather, zero to three points. Zero if the next seven days are calm. One point for a heavy-rain day, 20 millimetres, or wind over 40. Two points for 50 millimetres or wind over 60. And three points for storm or typhoon strength: 100 millimetres of rain, or wind over 90 kilometres an hour.

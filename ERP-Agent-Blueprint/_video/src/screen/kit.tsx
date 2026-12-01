@@ -108,7 +108,7 @@ export const Cursor: React.FC<{keys: CK[]; hideBefore?: number}> = ({keys, hideB
   return (
     <>
       {keys.filter((k) => k.click).map((k, i) => (
-        <Sequence key={i} from={Math.round(k.t * FPS)} durationInFrames={10} layout="none"><Audio src={staticFile('sfx/click.wav')} volume={0.4} /></Sequence>
+        <Sequence key={i} from={Math.round(k.t * FPS)} durationInFrames={10} layout="none"><Audio src={staticFile('sfx/click.wav')} volume={0.16} /></Sequence>
       ))}
       {click && (
         <div style={{position: 'absolute', left: click.x - 40 * cp, top: click.y - 40 * cp, width: 80 * cp, height: 80 * cp, borderRadius: '50%',

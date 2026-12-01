@@ -1,0 +1,206 @@
+{
+ "P0 Good morning. Here are today's (1 Dec 2026) suppli": {
+  "x": 82,
+  "y": -252.5,
+  "w": 666,
+  "h": 24
+ },
+ "TR1 Supplier\nWeather\nHoliday\nCurrency\nLead time\nTotal\n": {
+  "x": 83,
+  "y": -211.5,
+  "w": 664,
+  "h": 63.875
+ },
+ "TR2 Shenzhen BrightTech\n0\n0\n0\n2\n2\nLOW": {
+  "x": 83,
+  "y": -147.625,
+  "w": 664,
+  "h": 62.875
+ },
+ "TR3 Global Lift Parts\n0\n0\n0\n2\n2\nLOW": {
+  "x": 83,
+  "y": -84.75,
+  "w": 664,
+  "h": 44.4375
+ },
+ "TR4 Gulf Lubricants\n0\n2\n0\n1\n3\nLOW": {
+  "x": 83,
+  "y": -40.3125,
+  "w": 664,
+  "h": 44.4375
+ },
+ "TR5 SafeHands Co.\n0\n1\n2\n1\n4\nMEDIUM": {
+  "x": 83,
+  "y": 4.125,
+  "w": 664,
+  "h": 44.4375
+ },
+ "TR6 PackRight Industries\n0\n1\n0\n0\n1\nLOW": {
+  "x": 83,
+  "y": 48.5625,
+  "w": 664,
+  "h": 63.875
+ },
+ "TR7 Apex Fasteners\n0\n1\n0\n0\n1\nLOW": {
+  "x": 83,
+  "y": 112.4375,
+  "w": 664,
+  "h": 44.4375
+ },
+ "P8 SafeHands Co. (Monterrey): The Mexican peso has we": {
+  "x": 82,
+  "y": 173.875,
+  "w": 666,
+  "h": 96
+ },
+ "STRONG9 SafeHands Co. (Monterrey):": {
+  "x": 82,
+  "y": 175.375,
+  "w": 204.296875,
+  "h": 20.5
+ },
+ "P10 How I scored it:": {
+  "x": 82,
+  "y": 285.875,
+  "w": 666,
+  "h": 24
+ },
+ "LI11 Weather: All cities are calm for the next 7 days. ": {
+  "x": 114,
+  "y": 325.875,
+  "w": 634,
+  "h": 48
+ },
+ "STRONG12 Weather:": {
+  "x": 114,
+  "y": 327.375,
+  "w": 67.5703125,
+  "h": 20.5
+ },
+ "LI13 Holidays:\n\nChina: The API lists no holidays betwee": {
+  "x": 114,
+  "y": 381.875,
+  "w": 634,
+  "h": 272
+ },
+ "STRONG14 Holidays:": {
+  "x": 114,
+  "y": 383.375,
+  "w": 68.9609375,
+  "h": 20.5
+ },
+ "LI15 China: The API lists no holidays between 1 and 31 ": {
+  "x": 138,
+  "y": 413.875,
+  "w": 610,
+  "h": 24
+ },
+ "STRONG16 China:": {
+  "x": 138,
+  "y": 415.375,
+  "w": 48.1796875,
+  "h": 20.5
+ },
+ "LI17 Dubai: UAE National Day on 2–3 Dec is two days, ta": {
+  "x": 138,
+  "y": 445.875,
+  "w": 610,
+  "h": 48
+ },
+ "STRONG18 Dubai:": {
+  "x": 138,
+  "y": 447.375,
+  "w": 48.1015625,
+  "h": 20.5
+ },
+ "LI19 Mexico and US: Christmas Day on 25 Dec is one day,": {
+  "x": 138,
+  "y": 501.875,
+  "w": 610,
+  "h": 24
+ },
+ "STRONG20 Mexico and US:": {
+  "x": 138,
+  "y": 503.375,
+  "w": 115.3515625,
+  "h": 20.5
+ },
+ "LI21 Christmas–New Year week: The scoring rules count t": {
+  "x": 138,
+  "y": 533.875,
+  "w": 610,
+  "h": 120
+ },
+ "STRONG22 Christmas–New Year week:": {
+  "x": 138,
+  "y": 535.375,
+  "w": 205.2890625,
+  "h": 20.5
+ },
+ "LI23 Currency:\n\nRates used: Latest is 30 Nov and the co": {
+  "x": 114,
+  "y": 661.875,
+  "w": 634,
+  "h": 168
+ },
+ "STRONG24 Currency:": {
+  "x": 114,
+  "y": 663.375,
+  "w": 72.2578125,
+  "h": 20.5
+ },
+ "LI25 Rates used: Latest is 30 Nov and the comparison is": {
+  "x": 138,
+  "y": 693.875,
+  "w": 610,
+  "h": 48
+ },
+ "STRONG26 Rates used:": {
+  "x": 138,
+  "y": 695.375,
+  "w": 88.4140625,
+  "h": 20.5
+ },
+ "LI27 CNY: It is essentially flat (6.6529 to 6.6525), so": {
+  "x": 138,
+  "y": 749.875,
+  "w": 610,
+  "h": 24
+ },
+ "STRONG28 CNY:": {
+  "x": 138,
+  "y": 751.375,
+  "w": 37.3203125,
+  "h": 20.5
+ },
+ "LI29 AED and USD: AED is pegged to the USD and the US s": {
+  "x": 138,
+  "y": 781.875,
+  "w": 610,
+  "h": 48
+ },
+ "STRONG30 AED and USD:": {
+  "x": 138,
+  "y": 783.375,
+  "w": 104.7265625,
+  "h": 20.5
+ },
+ "LI31 Lead time: I used the longest lead times from the ": {
+  "x": 114,
+  "y": 837.875,
+  "w": 634,
+  "h": 48
+ },
+ "STRONG32 Lead time:": {
+  "x": 114,
+  "y": 839.375,
+  "w": 79.0546875,
+  "h": 20.5
+ },
+ "P33 This score is guidance, not truth. Please check be": {
+  "x": 82,
+  "y": 901.875,
+  "w": 666,
+  "h": 24
+ }
+}

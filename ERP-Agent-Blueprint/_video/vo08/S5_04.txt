@@ -1,0 +1,1 @@
+Click any line and you see exactly what Stocky sent. Here: latitude 22.54, longitude 114.06. That's Shenzhen. And here, the currency tool asked for "latest", then the 1st of November. These logs are your receipts. You can always check exactly what the agent looked at.

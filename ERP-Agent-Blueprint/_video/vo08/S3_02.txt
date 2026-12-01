@@ -1,0 +1,1 @@
+Click the plus under Tool, search HTTP, and choose HTTP Request Tool. This is a waiter that the agent can call whenever it decides it needs to. That's the big difference from a normal workflow step. We don't say "call the weather at step 3". We give Stocky the waiter's phone number, and Stocky decides when to call.
