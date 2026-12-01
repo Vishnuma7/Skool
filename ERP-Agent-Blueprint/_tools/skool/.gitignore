@@ -1,0 +1,4 @@
+# Member data and send logs never go into git
+*.json
+*.png
+*.md.bak
