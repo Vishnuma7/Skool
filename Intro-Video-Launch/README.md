@@ -17,6 +17,7 @@ Everything for the Agentic SCM intro video: the free lesson that turns free memb
 | `assets/ERP_Agent_Blueprint_Banner.png` | Course banner (used in the About video's Blueprint scene). |
 | `notes/About_Video_Feedback.docx` | Review notes on the first About cut (all fixed in the 4K version). |
 | `exports/` | Finished videos and thumbnails. Thumbnails are in git; videos stay local. |
+| `exports/LinkedIn/` | **4 LinkedIn promo posts** for the paid ERP AI Agent course: images plus ready-to-paste captions (see its README). Source: `ERP-Agent-Blueprint/_video/src/promo/`. |
 | `recording/About/`, `recording/Long_Intro/`, `recording/Short_Intro/` | Raw camera takes (`ab_*`, `lo_*`, `so_*`). Local only: video files are git-ignored. |
 | `audio/` | Voice-over files. |
 
