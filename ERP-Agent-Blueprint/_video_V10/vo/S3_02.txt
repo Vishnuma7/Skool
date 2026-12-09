@@ -1,0 +1,1 @@
+In n8n, the test system gets its own credential, with TEST in capital letters in its name. So now we have two: LIVE and TEST. Whenever I'm trying something new, the workflow points at TEST. Only when it passes do I switch it to LIVE.

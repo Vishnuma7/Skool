@@ -1,0 +1,1 @@
+Here's the five-minute rotation. As the bot, I make a new key, "n8n Stocky 2027-01". I paste it into the n8n credential, save, test. Green tick. Only then do I go back to Odoo and delete the old key with the Delete button. New one first, old one last, so Stocky never goes offline.

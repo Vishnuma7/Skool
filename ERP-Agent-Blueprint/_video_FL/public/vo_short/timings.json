@@ -1,0 +1,266 @@
+{
+ "S_01": {
+  "text": "I ask Stocky what's running low.",
+  "duration": 1.746,
+  "words": [
+   {
+    "w": "I",
+    "t": 0.12,
+    "d": 0.26
+   },
+   {
+    "w": "ask",
+    "t": 0.38,
+    "d": 0.3
+   },
+   {
+    "w": "Stocky",
+    "t": 0.68,
+    "d": 0.38
+   },
+   {
+    "w": "what's",
+    "t": 1.06,
+    "d": 0.32
+   },
+   {
+    "w": "running",
+    "t": 1.38,
+    "d": 0.28
+   },
+   {
+    "w": "low.",
+    "t": 1.66,
+    "d": 0.2
+   }
+  ]
+ },
+ "S_02": {
+  "text": "It reads the live stock in our ERP and finds four products below their reorder point.",
+  "duration": 4.878,
+  "words": [
+   {
+    "w": "It",
+    "t": 0.12,
+    "d": 0.28
+   },
+   {
+    "w": "reads",
+    "t": 0.4,
+    "d": 0.22
+   },
+   {
+    "w": "the",
+    "t": 0.62,
+    "d": 0.34
+   },
+   {
+    "w": "live",
+    "t": 0.96,
+    "d": 0.18
+   },
+   {
+    "w": "stock",
+    "t": 1.14,
+    "d": 0.18
+   },
+   {
+    "w": "in",
+    "t": 1.32,
+    "d": 0.14
+   },
+   {
+    "w": "our",
+    "t": 1.46,
+    "d": 0.2
+   },
+   {
+    "w": "ERP",
+    "t": 1.66,
+    "d": 0.8
+   },
+   {
+    "w": "and",
+    "t": 2.46,
+    "d": 0.32
+   },
+   {
+    "w": "finds",
+    "t": 2.78,
+    "d": 0.3
+   },
+   {
+    "w": "four",
+    "t": 3.08,
+    "d": 0.4
+   },
+   {
+    "w": "products",
+    "t": 3.48,
+    "d": 0.36
+   },
+   {
+    "w": "below",
+    "t": 3.84,
+    "d": 0.26
+   },
+   {
+    "w": "their",
+    "t": 4.1,
+    "d": 0.2
+   },
+   {
+    "w": "reorder",
+    "t": 4.3,
+    "d": 0.48
+   },
+   {
+    "w": "point.",
+    "t": 4.78,
+    "d": 0.2
+   }
+  ]
+ },
+ "S_03": {
+  "text": "It drafts the purchase order, but nothing happens until Sarah clicks Approve.",
+  "duration": 3.884,
+  "words": [
+   {
+    "w": "It",
+    "t": 0.14,
+    "d": 0.28
+   },
+   {
+    "w": "drafts",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "w": "the",
+    "t": 0.62,
+    "d": 0.26
+   },
+   {
+    "w": "purchase",
+    "t": 0.88,
+    "d": 0.34
+   },
+   {
+    "w": "order,",
+    "t": 1.22,
+    "d": 0.34
+   },
+   {
+    "w": "but",
+    "t": 1.56,
+    "d": 0.28
+   },
+   {
+    "w": "nothing",
+    "t": 1.84,
+    "d": 0.44
+   },
+   {
+    "w": "happens",
+    "t": 2.28,
+    "d": 0.4
+   },
+   {
+    "w": "until",
+    "t": 2.68,
+    "d": 0.28
+   },
+   {
+    "w": "Sarah",
+    "t": 2.96,
+    "d": 0.34
+   },
+   {
+    "w": "clicks",
+    "t": 3.3,
+    "d": 0.34
+   },
+   {
+    "w": "Approve.",
+    "t": 3.64,
+    "d": 0.2
+   }
+  ]
+ },
+ "S_04": {
+  "text": "One click. Order drafted, decision logged. Under a minute instead of half a morning.",
+  "duration": 4.785,
+  "words": [
+   {
+    "w": "One",
+    "t": 0.16,
+    "d": 0.3
+   },
+   {
+    "w": "click.",
+    "t": 0.46,
+    "d": 0.52
+   },
+   {
+    "w": "Order",
+    "t": 0.98,
+    "d": 0.44
+   },
+   {
+    "w": "drafted,",
+    "t": 1.42,
+    "d": 0.58
+   },
+   {
+    "w": "decision",
+    "t": 2.0,
+    "d": 0.36
+   },
+   {
+    "w": "logged.",
+    "t": 2.36,
+    "d": 0.76
+   },
+   {
+    "w": "Under",
+    "t": 3.12,
+    "d": 0.16
+   },
+   {
+    "w": "a",
+    "t": 3.28,
+    "d": 0.22
+   },
+   {
+    "w": "minute",
+    "t": 3.5,
+    "d": 0.4
+   },
+   {
+    "w": "instead",
+    "t": 3.9,
+    "d": 0.2
+   },
+   {
+    "w": "of",
+    "t": 4.1,
+    "d": 0.16
+   },
+   {
+    "w": "half",
+    "t": 4.26,
+    "d": 0.18
+   },
+   {
+    "w": "a",
+    "t": 4.44,
+    "d": 0.26
+   },
+   {
+    "w": "morning.",
+    "t": 4.7,
+    "d": 0.2
+   }
+  ]
+ }
+}

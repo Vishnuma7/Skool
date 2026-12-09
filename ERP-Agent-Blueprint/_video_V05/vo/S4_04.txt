@@ -1,0 +1,1 @@
+Watch this. If I open it again, I can't see the key. Only dots. That's the whole point. From now on, any workflow can use "Anthropic, BrightLeaf", but nobody can read the key, not even me. If you ever need it again, you don't copy it from here. You create a new one in the Claude Console.

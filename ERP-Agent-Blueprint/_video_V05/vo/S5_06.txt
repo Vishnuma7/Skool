@@ -1,0 +1,1 @@
+Pick "Anthropic Chat Model". In "Credential to connect with", choose the credential we just saved, "Anthropic, BrightLeaf". See? We never touch the key again. Then, in "Model", choose the newest Claude Sonnet you see in the list. Model names get updated every few months, so your list might look a little different from mine. Sonnet is the all-rounder: smart and affordable.

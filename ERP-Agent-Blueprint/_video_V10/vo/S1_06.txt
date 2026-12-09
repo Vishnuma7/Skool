@@ -1,0 +1,1 @@
+One more safety net while we're here. In Purchase, Configuration, Settings, I tick "Purchase Order Approval" and set the minimum to 5,000 dollars. Now any order above that needs a Purchase manager to approve it inside Odoo, on top of Sarah's email approval. Two locks on the same door. That answers Mr. Harrison's "10,000 boxes" question.

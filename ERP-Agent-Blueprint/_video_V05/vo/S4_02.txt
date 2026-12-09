@@ -1,0 +1,1 @@
+Search for "Anthropic", select it, and click "Continue". The field that matters is API Key. Paste your key here.

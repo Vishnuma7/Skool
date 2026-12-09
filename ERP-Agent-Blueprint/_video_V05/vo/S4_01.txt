@@ -1,0 +1,1 @@
+Back in n8n, on the Overview page, click the "Credentials" tab. This is the locked key cabinet. Now click "Create credential".

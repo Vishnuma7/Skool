@@ -1,0 +1,1 @@
+This is Stocky, BrightLeaf's inventory and procurement agent. Each box is one step, like a Lego block. No code anywhere. And this is the exact agent you build, step by step, in The ERP Agent Blueprint.

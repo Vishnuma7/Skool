@@ -162,12 +162,12 @@ Output: for each PO, the PO number, the email subject, and the email body.
 | Safety item | Done? | Notes |
 |---|---|---|
 | Least-privilege bot user | ☑ | Stocky Bot: Inventory User + Purchase User |
-| Own API key in n8n only | ☑ | n8n-Stocky-2026-11, rotate Feb 2027 |
-| TEST used while building | ☑ | brightleaf-test duplicate, credential "Odoo – Stocky Bot (TEST)" |
+| Own API key in n8n only | ☑ | n8n-Stocky-2026-12, rotated monthly (next key n8n-Stocky-2027-01) |
+| TEST used while building | ☑ | Odoo trial used as the test sandbox (on a paid plan: a brightleaf-test duplicate), credential "Odoo – Stocky Bot (TEST)" |
 | AI spend limit | ☑ | $20/month, alert at $10 |
 | Max Iterations | ☑ | 10 |
 | Error Trigger connected | ☑ | Stocky – Error Alerts |
-| Backup copy | ☑ | "Late Shipment Chaser – BACKUP 2026-11-20" + download in Drive |
+| Backup copy | ☑ | "Late Shipment Chaser – BACKUP 2026-12-01" + download in Drive |
 
 ### B7. Test plan (results)
 | # | Type | Situation | Expected | Actual | Pass? |

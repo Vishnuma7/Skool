@@ -1,0 +1,1 @@
+Now click your profile picture in the top right, then "My Preferences". You've seen this screen before, in Video 3. Open the tab called "Security". And there's the button: "Create API Key". Click it.

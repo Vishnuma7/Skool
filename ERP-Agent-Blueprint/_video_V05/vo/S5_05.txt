@@ -1,0 +1,1 @@
+Close the panel and look underneath the AI Agent node. Three little plugs: Chat Model, Memory and Tool. The chat model is the brain. Memory lets it remember a conversation. Tools are its hands, like the Odoo door. Today, we only need the brain. Click the plus under "Chat Model".

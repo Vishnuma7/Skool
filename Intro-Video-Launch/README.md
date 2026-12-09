@@ -14,6 +14,7 @@ Everything for the Agentic SCM intro video: the free lesson that turns free memb
 | `script/About_Video_Paced_Script.pdf` | The paced About script used on the shoot day. |
 | `Production_Plan` (.md / .docx / .pdf) | Step by step: prep, recording order, voice-over, editing both versions, export specs, quality check, publishing schedule. |
 | `About_Video_Editing_Process.md` | **How the About video was edited** (key, grade, voice EQ, jump cuts, graphics, captions, sound, 4K render). Reuse it for the next videos. |
+| `Intro_Videos_Production_Process.md` | **How the long, short and portrait intro videos were made** (eye contact, key, VO, edit, render, review loop, cleanup). Intro videos only: course lessons keep their original setup. |
 | `assets/ERP_Agent_Blueprint_Banner.png` | Course banner (used in the About video's Blueprint scene). |
 | `notes/About_Video_Feedback.docx` | Review notes on the first About cut (all fixed in the 4K version). |
 | `exports/` | Finished videos and thumbnails. Thumbnails are in git; videos stay local. |

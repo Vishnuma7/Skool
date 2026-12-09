@@ -1,0 +1,1 @@
+Door two is an API. An API is a waiter. You don't walk into the kitchen; you give your order, and the waiter brings back exactly what you asked for. I just asked a free weather service: what's the weather in Shenzhen right now? That's where two of BrightLeaf's suppliers are. No code. I opened a link.

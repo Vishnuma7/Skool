@@ -1,0 +1,1 @@
+When two nodes are joined, you get a line between them. That's a connection. It's the arrow on the recipe card that says "and then". Information flows along this line, from left to right. If two nodes are not connected, they don't talk to each other. A very common beginner mistake is building a beautiful node and forgetting to connect it.

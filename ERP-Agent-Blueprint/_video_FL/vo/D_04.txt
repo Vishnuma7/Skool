@@ -1,0 +1,1 @@
+Door three is a database: a super-organised Excel workbook. This is where the agent writes down everything it did, so there's always a paper trail. For beginners, a Google Sheet works perfectly.

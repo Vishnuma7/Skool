@@ -1,0 +1,1 @@
+Now n8n asks for an account name. This becomes your personal web address. I'll type "brightleaf", so my n8n lives at brightleaf dot app dot n8n dot cloud. Pick your company name or your own name. Write that address down, because it's where you'll log in from now on.

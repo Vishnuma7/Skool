@@ -1,0 +1,1 @@
+Three rules for keys. Rule one: never share them. Not in email, not on WhatsApp, not in a screenshot, not pasted into a prompt. A key lives in exactly one place: n8n Credentials, which stores it encrypted. If you ever see a key in a chat message, treat it as stolen.

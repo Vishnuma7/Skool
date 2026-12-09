@@ -1,0 +1,787 @@
+1
+00:00:00,450 --> 00:00:04,063
+Meet Sarah. She is the Procurement
+and Inventory Manager at a
+
+2
+00:00:04,103 --> 00:00:05,943
+distributor called BrightLeaf Supplies.
+
+3
+00:00:05,983 --> 00:00:10,323
+Every week, Sarah spends 12 hours
+copying numbers out of her ERP into
+
+4
+00:00:10,363 --> 00:00:11,803
+Excel. Then into emails.
+
+5
+00:00:11,843 --> 00:00:14,363
+Then into the Monday
+report for her director.
+
+6
+00:00:14,417 --> 00:00:18,825
+12 hours. That's a day and a half,
+every single week, spent being a
+
+7
+00:00:18,865 --> 00:00:20,090
+human copy-paste machine.
+
+8
+00:00:20,183 --> 00:00:21,633
+Now picture this instead.
+
+9
+00:00:21,673 --> 00:00:23,173
+It's Tuesday morning.
+
+10
+00:00:23,213 --> 00:00:26,843
+Before Sarah even opens her laptop,
+her phone buzzes: "Packing gloves
+
+11
+00:00:26,883 --> 00:00:28,283
+will run out in 6 days.
+
+12
+00:00:28,323 --> 00:00:31,093
+I have drafted an order with SafeHands Co.
+
+13
+00:00:31,133 --> 00:00:32,473
+Approve?" She taps yes.
+
+14
+00:00:32,513 --> 00:00:34,520
+Done. That's not science fiction.
+
+15
+00:00:34,687 --> 00:00:36,823
+That's an AI agent connected to an ERP.
+
+16
+00:00:36,863 --> 00:00:40,787
+And in about six minutes, we will
+watch one do exactly that, live.
+
+17
+00:00:40,850 --> 00:00:44,063
+I am Adithyan, co-founder of Agentic SCM.
+
+18
+00:00:44,103 --> 00:00:47,823
+And I started Agentic SCM because I
+wanted supply chain professionals to
+
+19
+00:00:47,863 --> 00:00:49,733
+move beyond just talking about AI...
+
+20
+00:00:49,883 --> 00:00:51,077
+And actually build with it.
+
+21
+00:00:51,117 --> 00:00:54,750
+Here, you learn how to create agents
+that connect to business systems,
+
+22
+00:00:54,790 --> 00:00:57,243
+and take on practical
+tasks in Supply Chain.
+
+23
+00:00:57,283 --> 00:01:00,843
+I built this lesson because the
+question you voted for most in the
+
+24
+00:01:00,883 --> 00:01:04,160
+community was: how do I
+actually connect AI to my ERP?
+
+25
+00:01:04,200 --> 00:01:05,443
+So let's answer it.
+
+26
+00:01:05,483 --> 00:01:09,957
+Here is your one job while you watch:
+Count how many times this week you
+
+27
+00:01:09,997 --> 00:01:13,777
+copied a number out of your
+ERP into an Excel or an email.
+
+28
+00:01:13,883 --> 00:01:15,443
+Keep that number in your head.
+
+29
+00:01:15,483 --> 00:01:17,433
+It's about to become very expensive.
+
+30
+00:01:17,473 --> 00:01:19,440
+So what actually is an AI agent?
+
+31
+00:01:19,480 --> 00:01:20,960
+People mix up three things.
+
+32
+00:01:21,000 --> 00:01:22,817
+A chatbot answers a question.
+
+33
+00:01:22,857 --> 00:01:25,740
+You ask ChatGPT "what's a reorder point?"
+
+34
+00:01:25,780 --> 00:01:28,243
+and it explains. But it
+can't see your stock.
+
+35
+00:01:28,283 --> 00:01:30,213
+An automation is a recipe card.
+
+36
+00:01:30,340 --> 00:01:32,987
+Same steps, same order, every time.
+
+37
+00:01:33,027 --> 00:01:34,303
+Great for fixed jobs.
+
+38
+00:01:34,343 --> 00:01:35,503
+But it cannot think.
+
+39
+00:01:35,543 --> 00:01:39,143
+If something unusual happens,
+it follows the recipe anyway.
+
+40
+00:01:39,217 --> 00:01:41,346
+An AI agent is a smart new intern.
+
+41
+00:01:41,386 --> 00:01:45,823
+It reads your reports, thinks about
+what they mean, uses tools like your
+
+42
+00:01:45,863 --> 00:01:48,403
+ERP and email, and takes action.
+
+43
+00:01:48,450 --> 00:01:52,650
+And like any new intern, it asks
+the manager before doing anything
+
+44
+00:01:52,690 --> 00:01:55,893
+important. The brain is a
+model like Claude or ChatGPT.
+
+45
+00:01:55,933 --> 00:01:58,193
+The hands are the tools
+that we connect to it.
+
+46
+00:01:58,233 --> 00:02:01,170
+But an intern locked in
+an empty room is useless.
+
+47
+00:02:01,210 --> 00:02:04,193
+The magic happens when you
+give it access to your data.
+
+48
+00:02:04,233 --> 00:02:06,350
+Which brings us to the three doors.
+
+49
+00:02:07,510 --> 00:02:10,932
+Every agent that does real supply
+chain work walks through one of three
+
+50
+00:02:10,972 --> 00:02:11,772
+doors.
+
+51
+00:02:12,952 --> 00:02:17,224
+Door one is your ERP: the company's
+central filing cabinet, plus the
+
+52
+00:02:17,264 --> 00:02:22,989
+rulebook. Stock levels, purchase
+orders, suppliers: it all lives here.
+
+53
+00:02:23,602 --> 00:02:28,737
+This is Odoo, a free ERP we use
+in the course, but SAP, Oracle and
+
+54
+00:02:28,777 --> 00:02:30,627
+NetSuite work the same way.
+
+55
+00:02:31,810 --> 00:02:33,422
+Door two is an API.
+
+56
+00:02:34,035 --> 00:02:35,735
+An API is a waiter.
+
+57
+00:02:36,347 --> 00:02:39,620
+You don't walk into the kitchen;
+you give your order, and the waiter
+
+58
+00:02:39,660 --> 00:02:42,122
+brings back exactly what you asked for.
+
+59
+00:02:42,735 --> 00:02:45,907
+I just asked a free weather service:
+what's the weather in Shenzhen
+
+60
+00:02:45,947 --> 00:02:49,985
+right now? That's where two
+of BrightLeaf's suppliers are.
+
+61
+00:02:50,597 --> 00:02:53,422
+No code. I opened a link.
+
+62
+00:02:54,604 --> 00:02:58,429
+Door three is a database: a
+super-organised Excel workbook.
+
+63
+00:02:59,041 --> 00:03:02,301
+This is where the agent writes down
+everything it did, so there's always
+
+64
+00:03:02,341 --> 00:03:07,004
+a paper trail. For beginners,
+a Google Sheet works perfectly.
+
+65
+00:03:08,432 --> 00:03:12,007
+Quick question: which door holds
+the data you copy most often?
+
+66
+00:03:12,619 --> 00:03:16,557
+Your ERP, an outside
+website, or a spreadsheet?
+
+67
+00:03:17,169 --> 00:03:19,282
+Most people say the ERP.
+
+68
+00:03:20,750 --> 00:03:22,207
+Let's get practical.
+
+69
+00:03:22,247 --> 00:03:26,487
+Here is where Sarah's 12 hours go,
+and what an agent does with each.
+
+70
+00:03:26,617 --> 00:03:28,040
+The daily stock check.
+
+71
+00:03:28,080 --> 00:03:30,927
+4 hours a week of exporting
+and comparing in Excel.
+
+72
+00:03:30,967 --> 00:03:34,887
+The agent does it every morning and
+messages her only what's running
+
+73
+00:03:34,927 --> 00:03:36,407
+low. Close to zero.
+
+74
+00:03:36,483 --> 00:03:38,000
+Drafting purchase orders.
+
+75
+00:03:38,040 --> 00:03:41,360
+3 hours a week. The agent
+drafts them; Sarah approves.
+
+76
+00:03:41,400 --> 00:03:43,543
+30 minutes. Supplier risk.
+
+77
+00:03:43,583 --> 00:03:47,903
+Two hours a week checking news, weather
+and exchange rates for suppliers
+
+78
+00:03:47,943 --> 00:03:49,427
+in Shenzhen and Dubai.
+
+79
+00:03:49,467 --> 00:03:52,060
+The agent checks and warns
+her in plain English.
+
+80
+00:03:52,100 --> 00:03:54,290
+Five minutes. The Monday report.
+
+81
+00:03:54,330 --> 00:03:55,613
+3 hours every Monday.
+
+82
+00:03:55,653 --> 00:03:58,460
+Now it lands in the director's
+inbox automatically.
+
+83
+00:03:58,500 --> 00:03:59,910
+10 minutes to review.
+
+84
+00:03:59,983 --> 00:04:01,903
+12 hours down to under 1.
+
+85
+00:04:01,943 --> 00:04:03,303
+Now do the math with me.
+
+86
+00:04:03,383 --> 00:04:08,950
+12 hours a week, at even $30 an hour,
+is over $18,000 a year of skilled
+
+87
+00:04:08,990 --> 00:04:10,127
+time spent copy-pasting.
+
+88
+00:04:10,167 --> 00:04:12,410
+In one role. At one company.
+
+89
+00:04:12,450 --> 00:04:14,518
+And Sarah still approves every order.
+
+90
+00:04:14,558 --> 00:04:17,843
+The agent prepares the
+check; the manager signs it.
+
+91
+00:04:18,660 --> 00:04:19,910
+Want your own number?
+
+92
+00:04:20,522 --> 00:04:24,360
+This lesson comes with a free
+ERP Time Drain Calculator.
+
+93
+00:04:24,972 --> 00:04:28,957
+Here's Sarah's week: twelve hours,
+which is five hundred and seventy-six
+
+94
+00:04:28,997 --> 00:04:33,345
+hours a year. Put in your own tasks
+and minutes, and it shows what
+
+95
+00:04:33,385 --> 00:04:35,272
+copy-paste really costs you.
+
+96
+00:04:35,885 --> 00:04:37,910
+Then post your number in the comments.
+
+97
+00:04:40,528 --> 00:04:43,953
+This is Stocky, BrightLeaf's
+inventory and procurement agent.
+
+98
+00:04:44,565 --> 00:04:47,565
+Each box is one step, like a Lego block.
+
+99
+00:04:48,178 --> 00:04:53,238
+No code anywhere. And this is the
+exact agent you build, step by step,
+
+100
+00:04:53,278 --> 00:04:55,415
+in The ERP Agent Blueprint.
+
+101
+00:04:56,728 --> 00:05:00,263
+Let me ask it the question Sarah
+asks every single morning: what's
+
+102
+00:05:00,303 --> 00:05:02,765
+running low, and who should I order from?
+
+103
+00:05:05,096 --> 00:05:09,718
+Watch. It went into Odoo, read the
+live stock, compared it with the
+
+104
+00:05:09,758 --> 00:05:12,658
+reorder points, and
+answered in plain English.
+
+105
+00:05:13,271 --> 00:05:14,733
+Four products are low.
+
+106
+00:05:15,346 --> 00:05:17,268
+Safety gloves from SafeHands Co.
+
+107
+00:05:17,308 --> 00:05:21,093
+in Monterrey, pallet jack wheels
+from Global Lift Parts in Shenzhen,
+
+108
+00:05:21,133 --> 00:05:24,996
+and so on. It even
+suggests how many to order.
+
+109
+00:05:26,312 --> 00:05:27,849
+Now the important bit.
+
+110
+00:05:28,462 --> 00:05:31,337
+I ask it to draft the
+purchase order for the gloves.
+
+111
+00:05:31,949 --> 00:05:33,774
+It doesn't go and buy things.
+
+112
+00:05:34,387 --> 00:05:37,909
+It emails Sarah for approval, and
+nothing happens until she clicks
+
+113
+00:05:37,949 --> 00:05:38,799
+Approve.
+
+114
+00:05:40,512 --> 00:05:44,809
+One click. The draft is in Odoo,
+and the decision is logged in the
+
+115
+00:05:44,849 --> 00:05:48,337
+sheet. Under a minute, start to finish.
+
+116
+00:05:48,949 --> 00:05:51,337
+It used to take Sarah half her morning.
+
+117
+00:05:52,956 --> 00:05:55,106
+What you just watched is the finish line.
+
+118
+00:05:55,718 --> 00:05:59,441
+The ERP Agent Blueprint is the route
+to it: I take you from an empty
+
+119
+00:05:59,481 --> 00:06:03,731
+screen to this exact agent, one
+step at a time, with no code.
+
+120
+00:06:04,343 --> 00:06:07,516
+You could try to piece it together
+from random videos for the next three
+
+121
+00:06:07,556 --> 00:06:11,053
+months, or you can follow one clear
+path and have it working in a few
+
+122
+00:06:11,093 --> 00:06:11,868
+weeks.
+
+123
+00:06:13,188 --> 00:06:17,235
+If you already know you want this:
+upgrade to the Agentic SCM paid tier
+
+124
+00:06:17,275 --> 00:06:18,938
+and build Stocky yourself.
+
+125
+00:06:19,550 --> 00:06:23,598
+It's in the Classroom, right next
+to this lesson: open The ERP Agent
+
+126
+00:06:23,638 --> 00:06:25,075
+Blueprint and unlock it.
+
+127
+00:06:25,688 --> 00:06:28,610
+If you're not sure yet, give me two
+more minutes and I'll show you the
+
+128
+00:06:28,650 --> 00:06:29,425
+path.
+
+129
+00:06:31,656 --> 00:06:37,206
+Here's the change. Today, you copy
+numbers out of your ERP by hand.
+
+130
+00:06:37,818 --> 00:06:41,591
+By the end of The ERP Agent Blueprint,
+you've built an agent that reads
+
+131
+00:06:41,631 --> 00:06:45,218
+your stock, drafts purchase orders
+and waits for your approval.
+
+132
+00:06:45,831 --> 00:06:48,131
+Here's the path, step by step.
+
+133
+00:06:49,214 --> 00:06:52,911
+In the first three videos, you
+have your own free ERP running,
+
+134
+00:06:52,951 --> 00:06:56,311
+loaded with real products, and
+you've called a live API from your
+
+135
+00:06:56,351 --> 00:06:57,214
+browser.
+
+136
+00:06:58,376 --> 00:07:02,311
+By video 5, you've set up your
+no-code toolkit and your AI brain,
+
+137
+00:07:02,351 --> 00:07:04,626
+and built your first working workflow.
+
+138
+00:07:05,810 --> 00:07:10,772
+By video 7, your agent reads your
+ERP, answers "what's running low?",
+
+139
+00:07:10,860 --> 00:07:13,835
+and drafts purchase orders,
+only with your approval.
+
+140
+00:07:14,996 --> 00:07:19,268
+And by video 10, it scores supplier
+risk with weather and currency data,
+
+141
+00:07:19,308 --> 00:07:22,643
+logs every decision, writes the
+Monday report on its own, and you've
+
+142
+00:07:22,683 --> 00:07:24,371
+taken it live, safely.
+
+143
+00:07:25,900 --> 00:07:28,412
+The Blueprint is the
+main reason to upgrade.
+
+144
+00:07:29,025 --> 00:07:32,447
+Every step is on screen, with
+an activity file to practise on,
+
+145
+00:07:32,487 --> 00:07:34,375
+so you're never guessing what to click.
+
+146
+00:07:35,542 --> 00:07:37,329
+And you won't be building alone.
+
+147
+00:07:37,942 --> 00:07:41,367
+When you get stuck, bring it
+to our weekly live sessions.
+
+148
+00:07:41,979 --> 00:07:45,454
+Copy our workflow templates
+instead of starting from blank.
+
+149
+00:07:46,067 --> 00:07:49,154
+And every new course we release
+comes with your membership.
+
+150
+00:07:49,767 --> 00:07:52,467
+The ERP Agent Blueprint is the first.
+
+151
+00:07:53,079 --> 00:07:54,442
+It's not the last.
+
+152
+00:07:55,897 --> 00:07:59,937
+If part of you is thinking, "this
+looks great, but it's not for someone
+
+153
+00:07:59,977 --> 00:08:02,390
+like me", this was actually built for you.
+
+154
+00:08:02,430 --> 00:08:05,787
+The Blueprint was made for supply
+chain people, not programmers.
+
+155
+00:08:05,827 --> 00:08:08,467
+If you can use Excel,
+you can build Stocky.
+
+156
+00:08:08,550 --> 00:08:12,430
+Every technical word gets an everyday
+example, like the waiter and the
+
+157
+00:08:12,470 --> 00:08:16,320
+filing cabinet. And you practise
+on a free ERP, so you can't break
+
+158
+00:08:16,360 --> 00:08:20,023
+anything at work. What you learnt
+is not tied to Odoo either.
+
+159
+00:08:20,233 --> 00:08:24,010
+SAP, Oracle, NetSuite: an agent reads
+them through the same three doors
+
+160
+00:08:24,050 --> 00:08:28,550
+you saw today. And it fits in a normal
+week: short videos, about 4 hours
+
+161
+00:08:28,590 --> 00:08:32,110
+in total. Less time than Sarah
+used to lose in two days.
+
+162
+00:08:32,150 --> 00:08:36,370
+So, the number I asked you to keep
+in your head: how many times did you
+
+163
+00:08:36,410 --> 00:08:38,917
+copy a number out of your ERP this week?
+
+164
+00:08:38,957 --> 00:08:40,217
+Put it in the comments.
+
+165
+00:08:40,257 --> 00:08:42,770
+I read every one. Now picture next month.
+
+166
+00:08:42,810 --> 00:08:46,173
+The number is close to zero, because
+you built the agent that does it
+
+167
+00:08:46,213 --> 00:08:50,010
+for you. And you are the person at
+your company who knows how to do it.
+
+168
+00:08:50,050 --> 00:08:52,910
+That's what The ERP
+Agent Blueprint gets you.
+
+169
+00:08:53,050 --> 00:08:56,943
+Upgrade to Agentic SCM paid
+tier and build Stocky yourself.
+
+170
+00:08:56,983 --> 00:09:00,763
+Open The ERP Agent Blueprint in
+the Classroom, right next to this
+
+171
+00:09:00,803 --> 00:09:02,243
+lesson, and unlock it.
+
+172
+00:09:02,283 --> 00:09:03,784
+You have copied enough numbers.
+
+173
+00:09:03,824 --> 00:09:05,877
+Now build the agent that does it for you.
+
+174
+00:09:05,917 --> 00:09:07,097
+I will see you inside.

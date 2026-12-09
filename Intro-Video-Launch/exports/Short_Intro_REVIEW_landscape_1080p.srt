@@ -1,0 +1,25 @@
+1
+00:00:19,210 --> 00:00:21,200
+I ask Stocky what's running low.
+
+2
+00:00:22,256 --> 00:00:26,396
+It reads the live stock in our ERP
+and finds four products below their
+
+3
+00:00:26,436 --> 00:00:30,554
+reorder point. It drafts the purchase
+order, but nothing happens until
+
+4
+00:00:30,594 --> 00:00:31,724
+Sarah clicks Approve.
+
+5
+00:00:32,771 --> 00:00:35,691
+One click. Order drafted, decision logged.
+
+6
+00:00:35,731 --> 00:00:37,761
+Under a minute instead of half a morning.

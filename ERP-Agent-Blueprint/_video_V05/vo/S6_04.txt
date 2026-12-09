@@ -1,0 +1,1 @@
+Back in n8n: "Create credential", search "Odoo", and select "Odoo API". This one has four fields. Think of it as a delivery address with four lines. Get any line wrong, and the waiter can't find the kitchen. You may also see a yellow note saying Odoo will retire this connection method in 2027. It works fine for this course, so carry on.

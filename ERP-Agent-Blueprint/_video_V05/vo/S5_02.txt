@@ -1,0 +1,1 @@
+The settings panel opens. The first setting is "Source for Prompt". That's a fancy way of asking, "Where does the instruction come from?" Next video, the instruction will come from a chat window. Today, we'll type it right here, so change it to "Define below".

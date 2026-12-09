@@ -1,0 +1,1 @@
+Click "Create Workflow". This dotted grid is called the canvas. It's a blank recipe card. Every workflow you build will read from left to right, like a sentence. Step one, step two, step three.

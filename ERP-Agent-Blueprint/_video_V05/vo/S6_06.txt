@@ -1,0 +1,1 @@
+Rename it "Odoo, BrightLeaf", and click "Save". And there it is: "Connection tested successfully". n8n just knocked on Odoo's door, showed the key card, and Odoo said "come in".

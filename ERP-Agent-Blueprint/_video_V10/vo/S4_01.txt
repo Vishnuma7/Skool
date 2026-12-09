@@ -1,0 +1,1 @@
+Time to go live. Here are all our workflows. In n8n, a workflow with a schedule only runs by itself when it's published. In older versions this switch was called Active. I publish the Error Alerts first, so the alarm is on before anything else starts. Then the reorder check, the risk check, the Monday report and the chat.

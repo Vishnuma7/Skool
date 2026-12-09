@@ -1,0 +1,1 @@
+Part B is a complete example from BrightLeaf: Sarah's next agent, a late shipment chaser. Every morning at 8, it finds purchase orders whose receipt date has passed by two or more days, drafts a polite follow-up email to the supplier, and waits for Sarah to approve before sending. Use it as a model when you get stuck.

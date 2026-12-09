@@ -1,0 +1,1 @@
+Watch. It went into Odoo, read the live stock, compared it with the reorder points, and answered in plain English. Four products are low. Safety gloves from SafeHands Co. in Monterrey, pallet jack wheels from Global Lift Parts in Shenzhen, and so on. It even suggests how many to order.

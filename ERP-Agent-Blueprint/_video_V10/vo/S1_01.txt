@@ -1,0 +1,1 @@
+Here's a confession. Until now, Stocky has been logging into Odoo with Sarah's administrator account. That was fine for learning. For going live, it's like giving the new intern the master key to every room in the building, including the finance office and the CEO's safe. Remember our analogy: an API key is a hotel key card. It should open only the doors it needs.

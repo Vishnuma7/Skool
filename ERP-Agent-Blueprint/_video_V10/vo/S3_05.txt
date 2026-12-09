@@ -1,0 +1,1 @@
+Now I connect the alarm to every Stocky workflow. In each one, the three-dot menu, Settings, Error Workflow, pick "Stocky, Error Alerts", Save. One catch: n8n only lets you pick an alarm that's already published, so publish Error Alerts first. Four workflows, about one minute.

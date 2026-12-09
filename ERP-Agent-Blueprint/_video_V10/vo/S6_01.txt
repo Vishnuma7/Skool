@@ -1,0 +1,1 @@
+Here's the capstone brief. Part A is your template. It walks you through every decision: the problem in one sentence, the trigger, the tools, the rules, where the human signs off, what gets logged, and how you'll measure success. And a test table with ten rows for your ten questions.

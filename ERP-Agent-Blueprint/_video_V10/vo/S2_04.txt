@@ -1,0 +1,1 @@
+Rule three: if a key leaks, delete it immediately in Odoo and make a new one. A deleted key card opens nothing.

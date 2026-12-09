@@ -1,0 +1,1 @@
+I give the bot a long password from the gear menu, Change Password. Odoo asks for my own password first, to be sure it's really me. On a paid Odoo plan, an extra user may cost a licence seat, so check with whoever manages Odoo. On your trial, it's free.

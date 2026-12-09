@@ -1,0 +1,1 @@
+Let's pick "Trigger manually". See this box? That's a node. One node is one step, one Lego block on the recipe card. This one says "When clicking Execute workflow". Simple: when I press the button, start.

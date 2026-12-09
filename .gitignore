@@ -18,3 +18,8 @@ ERP-Agent-Blueprint/Video_*/Recording/
 ERP-Agent-Blueprint/_video/bin/
 .env
 audio_tests/
+
+# Downloaded archives (raw recordings, over GitHub 100 MB limit)
+*.zip
+# Over GitHub 100 MB limit
+ERP-Agent-Blueprint/_video_FL/public/fl/bed.wav

@@ -1,0 +1,1 @@
+Now money. The AI brain charges by usage, a tiny amount per question. Tiny, unless something loops. So in the Claude Console, under Spending and usage, Spend limits, I set a monthly spend limit of twenty dollars, with an email alert at ten. On OpenAI it's the same idea under Settings, Limits. Now the worst case is twenty dollars, not a nasty surprise.

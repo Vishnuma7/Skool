@@ -1,0 +1,1 @@
+See a red error instead? It's almost always one of three things: extra text at the end of the URL, a typo in the database name, or your password pasted instead of the API key. Fix it and save again.

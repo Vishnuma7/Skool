@@ -1,0 +1,1 @@
+Let's also rename it. Click the name at the top and call it "Anthropic, BrightLeaf". Now click "Save". n8n tests the key straight away, and we get a green message: "Connection tested successfully". That means the key works, and it's now stored encrypted inside n8n.

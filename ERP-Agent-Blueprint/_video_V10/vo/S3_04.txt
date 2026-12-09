@@ -1,0 +1,1 @@
+Then a Gmail node to Sarah. The subject says "ALERT: Stocky failed", plus the workflow name. The message tells her which step failed, the error message, the time, and a link straight to that run in n8n. Plain English, one click to investigate.

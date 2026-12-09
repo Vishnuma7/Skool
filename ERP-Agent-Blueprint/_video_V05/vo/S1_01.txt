@@ -1,0 +1,1 @@
+This is n8n. People pronounce it "n-eight-n". The name is short for "nodemation", which tells you what it does: it automates work using little building blocks called nodes. We'll come back to nodes in a minute. First, let's get you an account. Click "Get started for free".

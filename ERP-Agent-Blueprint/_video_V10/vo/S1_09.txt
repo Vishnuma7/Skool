@@ -1,0 +1,1 @@
+Let's test the lock. I ask Stocky for last month's sales orders. And it can't. Odoo says no, and Stocky tells me it doesn't have access to sales data. Not because it chose to behave, but because the door is locked. That's what safe looks like.

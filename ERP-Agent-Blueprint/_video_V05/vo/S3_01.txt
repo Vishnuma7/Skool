@@ -1,0 +1,1 @@
+Our intern's brain will be Claude, made by a company called Anthropic. Claude is what we call an LLM, a large language model. In plain English: the intern's brain. Go to platform dot claude dot com. This is the Claude Console. It is not the normal Claude chat website. It's the developer side, where you get keys and pay for usage. Sign in with Google or with your email.

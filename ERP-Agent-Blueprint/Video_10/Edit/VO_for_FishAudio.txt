@@ -1,0 +1,100 @@
+Generate ONE audio file per block, named exactly as the [label] (e.g. S1_01.wav). Put them in _video_V10/vo/fish/.
+
+[S1_01]
+Here's a confession. Until now, Stocky has been logging into Odoo with Sarah's administrator account. That was fine for learning. For going live, it's like giving the new intern the master key to every room in the building, including the finance office and the CEO's safe. Remember our analogy: an API key is a hotel key card. It should open only the doors it needs.
+
+[S1_02]
+This idea has a name: least privilege. Stocky needs to read products and stock, and create RFQs. That's it. It doesn't need Sales, Accounting, Employees, or Settings. So let's create a dedicated user.
+
+[S1_03]
+I go to Settings, Users and Companies, Users, and click New. Name: Stocky Bot. Login: stocky dot bot at brightleaf. Naming it "Bot" matters. When anyone looks at an RFQ in six months and sees "Created by Stocky Bot", they instantly know a machine made it, not Sarah.
+
+[S1_04]
+Now the Access Rights tab, the most important screen in this video. First, the Role: User, not Administrator. Then, under Supply Chain: Purchase, User. Inventory, User. Everything else stays at No. No Sales, no Accounting, no Employees. If someone ever tricked Stocky into "show me everyone's salaries" or "delete all customers", Odoo itself would say no. The rule isn't just in the prompt. It's in the lock.
+
+[S1_05]
+I give the bot a long password from the gear menu, Change Password. Odoo asks for my own password first, to be sure it's really me. On a paid Odoo plan, an extra user may cost a licence seat, so check with whoever manages Odoo. On your trial, it's free.
+
+[S1_06]
+One more safety net while we're here. In Purchase, Configuration, Settings, I tick "Purchase Order Approval" and set the minimum to 5,000 dollars. Now any order above that needs a Purchase manager to approve it inside Odoo, on top of Sarah's email approval. Two locks on the same door. That answers Mr. Harrison's "10,000 boxes" question.
+
+[S1_07]
+Now the bot's own key card. In a private window, I log in as Stocky Bot, click the avatar, My Preferences, Security, Create API Key. Odoo asks for the bot's password, then I name the key "n8n Stocky 2026-12", so I know where it's used and when it was made. Scope: RPC. And notice the expiry: a normal user's key can last one month at most. Create Key, and copy it. Odoo shows it only once.
+
+[S1_08]
+In n8n, I open Credentials and create a new Odoo credential: the same site address, the bot's username, the new key and the same database. I call it "Odoo, Stocky Bot, LIVE". Save. Green tick, connection tested. Every Stocky workflow uses this one credential, so they're all on the safe key card.
+
+[S1_09]
+Let's test the lock. I ask Stocky for last month's sales orders. And it can't. Odoo says no, and Stocky tells me it doesn't have access to sales data. Not because it chose to behave, but because the door is locked. That's what safe looks like.
+
+[S2_01]
+Three rules for keys. Rule one: never share them. Not in email, not on WhatsApp, not in a screenshot, not pasted into a prompt. A key lives in exactly one place: n8n Credentials, which stores it encrypted. If you ever see a key in a chat message, treat it as stolen.
+
+[S2_02]
+Rule two: rotate them. Hotels change key cards when a guest leaves. Odoo even forces it here: the bot's key expires after a month, so you rotate it every month, or the same day someone with access leaves the team. It takes five minutes.
+
+[S2_03]
+Here's the five-minute rotation. As the bot, I make a new key, "n8n Stocky 2027-01". I paste it into the n8n credential, save, test. Green tick. Only then do I go back to Odoo and delete the old key with the Delete button. New one first, old one last, so Stocky never goes offline.
+
+[S2_04]
+Rule three: if a key leaks, delete it immediately in Odoo and make a new one. A deleted key card opens nothing.
+
+[S2_05]
+Now money. The AI brain charges by usage, a tiny amount per question. Tiny, unless something loops. So in the Claude Console, under Spending and usage, Spend limits, I set a monthly spend limit of twenty dollars, with an email alert at ten. On OpenAI it's the same idea under Settings, Limits. Now the worst case is twenty dollars, not a nasty surprise.
+
+[S2_06]
+Inside n8n, the AI Agent node has an option called Max Iterations. Add Option, Max Iterations. It caps how many times the agent can use a tool in one run. I set it to ten. A confused intern can't run in circles forever.
+
+[S2_07]
+So what does Stocky cost per month? Here's the estimator from your activity file. Daily reorder check, thirty runs. Risk check, thirty. Monday report, four. About a hundred and fifty chat questions from Sarah and Tom. That's around 220 runs a month. AI cost: about five dollars. Add n8n Cloud's starter plan, roughly twenty to twenty-five dollars a month at the time of recording, and Google Sheets and Gmail are free. Call it thirty-two dollars a month, all in. Prices change, so always check the pricing pages, but the order of magnitude is: less than a team lunch.
+
+[S3_01]
+Rule one of going live: never practise on the real thing. On a paid Odoo plan, you go to odoo dot com, My Databases, click the gear next to your database and choose Duplicate, then tick "For testing purposes". That switches off outgoing emails and scheduled jobs in the copy, so a test can't accidentally email a real supplier. On a free trial like ours, that option isn't there: the gear only shows Domain Names, Tags, Hide and Manage. So for now, the trial itself is our sandbox. Before your company goes live, ask your Odoo admin for a test copy.
+
+[S3_02]
+In n8n, the test system gets its own credential, with TEST in capital letters in its name. So now we have two: LIVE and TEST. Whenever I'm trying something new, the workflow points at TEST. Only when it passes do I switch it to LIVE.
+
+[S3_03]
+Now the smoke alarm. Things will fail sometimes. The Odoo trial expires, a password changes, Google is having a bad day. That's normal. What's not okay is finding out from Mr. Harrison on Monday that the report never came. So I create a new workflow called "Stocky, Error Alerts", click Add first step, and add an Error Trigger. This doorbell rings whenever any other workflow fails.
+
+[S3_04]
+Then a Gmail node to Sarah. The subject says "ALERT: Stocky failed", plus the workflow name. The message tells her which step failed, the error message, the time, and a link straight to that run in n8n. Plain English, one click to investigate.
+
+[S3_05]
+Now I connect the alarm to every Stocky workflow. In each one, the three-dot menu, Settings, Error Workflow, pick "Stocky, Error Alerts", Save. One catch: n8n only lets you pick an alarm that's already published, so publish Error Alerts first. Four workflows, about one minute.
+
+[S3_06]
+Let's prove it works. One detail: the Error Trigger only fires for automatic runs, not when you click Execute. So I make a TEST copy of the reorder check, break its key on purpose, set the schedule to every minute, and publish it. A minute later, the run fails at Get Products with "Access Denied", and the alarm goes off. Sarah's inbox: "ALERT: Stocky failed. Step that failed: Get Products. Error: Access Denied." Perfect. I unpublish the copy and fix the key. Now Sarah hears about problems before anyone else does.
+
+[S4_01]
+Time to go live. Here are all our workflows. In n8n, a workflow with a schedule only runs by itself when it's published. In older versions this switch was called Active. I publish the Error Alerts first, so the alarm is on before anything else starts. Then the reorder check, the risk check, the Monday report and the chat.
+
+[S4_02]
+Now, versioning. Before you edit a workflow that's working, always make a copy. Three dots, Duplicate, and I name it with the word BACKUP and today's date. I leave the backup unpublished. I also click Export JSON, which downloads the whole recipe card as one small file, and keep it in a Google Drive folder called "Stocky Backups". If an edit goes wrong, I can be back to the working version in thirty seconds.
+
+[S4_03]
+Last piece: maintenance. An agent isn't "set and forget". It's more like a car. A quick check every week keeps it running for years. Every Friday, Sarah spends ten minutes. First, the Executions tab, filter by Error. Zero this week. Good.
+
+[S4_04]
+Then the rest of the checklist. Did the Monday report arrive, and do the numbers match the dashboard? Skim the Decision Log. Ask Stocky three questions and check the answers in Odoo. Look at the AI spend and the n8n usage. And my favourite: look at what Sarah rejected this week. Every rejection is a lesson. If she keeps rejecting packing tape orders because a delivery is already coming, that's a rule to add to the prompt. That's how Stocky gets smarter every month.
+
+[S5_01]
+Here's your go-live checklist, everything from this video in one place. Twenty-five items, grouped into Access, Keys, Costs, Testing, Errors, Go-Live and Maintenance. For each one, pick a status from the dropdown: Not started, In progress, Done. The percentage at the top updates itself. My rule: don't switch anything to Active until you're above ninety percent, and every item marked "Must" is Done.
+
+[S5_02]
+Watch. I mark the error workflow as Done and the readiness goes up. It's oddly satisfying.
+
+[S5_03]
+And the ROI calculator. Yellow cells are yours to change. Sarah's numbers are in already: twelve hours before, two after, twenty dollars an hour, forty-eight weeks, thirty-two dollars a month. Out come the green numbers: 480 hours saved a year, nine thousand six hundred dollars of value, a net benefit of over nine thousand dollars, and a payback time of less than a week. Put in your own numbers, and you have the heart of your one-page pitch.
+
+[S6_01]
+Here's the capstone brief. Part A is your template. It walks you through every decision: the problem in one sentence, the trigger, the tools, the rules, where the human signs off, what gets logged, and how you'll measure success. And a test table with ten rows for your ten questions.
+
+[S6_02]
+Part B is a complete example from BrightLeaf: Sarah's next agent, a late shipment chaser. Every morning at 8, it finds purchase orders whose receipt date has passed by two or more days, drafts a polite follow-up email to the supplier, and waits for Sarah to approve before sending. Use it as a model when you get stuck.
+
+[S6_03]
+Recording the demo is easy. On Loom, New video, Screen and Camera, pick your n8n tab, and talk through it. Then copy the link. In our community, click "Write something", choose the Capstone category, give it a title like "Capstone: Late Shipment Chaser for BrightLeaf", paste your Loom link, and write three lines: the problem, what your agent does, and the hours you think it saves.
+
+[S6_04]
+Part C is the submission checklist. Tick every box before you post. And one last request: leave helpful feedback on two other people's capstones. You'll learn as much from theirs as from your own.

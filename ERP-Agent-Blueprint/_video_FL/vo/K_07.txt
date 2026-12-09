@@ -1,0 +1,1 @@
+So how do you go from watching this agent work to building one yourself? Let me show you the exact path, from your first setup to a complete supply chain agent.

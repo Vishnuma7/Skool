@@ -1,0 +1,1 @@
+Door one is your ERP: the company's central filing cabinet, plus the rulebook. Stock levels, purchase orders, suppliers: it all lives here. This is Odoo, a free ERP we use in the course, but SAP, Oracle and NetSuite work the same way.

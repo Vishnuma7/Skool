@@ -1,0 +1,1 @@
+Every step of the Blueprint is shown on screen, with activity files you can practise on as you build. You don't have to figure everything out yourself. Just follow the process and build your own agent, one step at a time.

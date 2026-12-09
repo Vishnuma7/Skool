@@ -1,0 +1,1 @@
+And check the logbook. Executions tab. There's our run, saved, with the exact output. Nothing gets lost.

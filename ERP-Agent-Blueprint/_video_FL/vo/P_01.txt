@@ -1,0 +1,1 @@
+Right now, you're the one moving information between your ERP, Excel, and email. By the end of The ERP Agent Blueprint, you'll have built an agent that reads your stock, identifies what needs attention, prepares purchase orders, and waits for your approval. Here's how we get you from one to the other, step by step.

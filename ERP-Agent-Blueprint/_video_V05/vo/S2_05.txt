@@ -1,0 +1,1 @@
+Every node has a little plus on its right side. Click it, and you can add the next step. Look at the search box. Type "odoo". There it is, a ready-made Odoo block. Type "gmail". There's Gmail. "Google Sheets". There's your database from Video 4. These are the doors Stocky will walk through. Hundreds of apps, already built, no code. I'll press Escape for now.

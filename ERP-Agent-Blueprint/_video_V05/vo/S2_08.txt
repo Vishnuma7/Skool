@@ -1,0 +1,1 @@
+Last stop on the tour. At the top, next to "Editor", there's a tab called "Executions". This is your logbook. Every time a workflow runs, n8n writes it down here: when it ran, how long it took, and whether it succeeded or failed. When something goes wrong at two in the morning, this is where you look first. It's like the CCTV footage of your recipe card.

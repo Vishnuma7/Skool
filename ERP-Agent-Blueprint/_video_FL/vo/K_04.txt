@@ -1,0 +1,1 @@
+Now the important bit. I ask it to draft the purchase order for the gloves. It doesn't go and buy things. It emails Sarah for approval, and nothing happens until she clicks Approve.

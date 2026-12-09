@@ -1,0 +1,1 @@
+This idea has a name: least privilege. Stocky needs to read products and stock, and create RFQs. That's it. It doesn't need Sales, Accounting, Employees, or Settings. So let's create a dedicated user.

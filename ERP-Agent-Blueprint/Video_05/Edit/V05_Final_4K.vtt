@@ -1,0 +1,1472 @@
+WEBVTT
+
+00:00:00.071 --> 00:00:03.327
+It's Monday morning at BrightLeaf
+Supplies in Columbus, Ohio.
+
+00:00:03.367 --> 00:00:07.390
+It's 8:10. Sarah has a coffee in
+one hand and a spreadsheet in the
+
+00:00:07.430 --> 00:00:10.209
+other. She's chasing three suppliers, Mr.
+
+00:00:10.403 --> 00:00:12.300
+Harrison needs a stock report by 11.
+
+00:00:12.340 --> 00:00:16.429
+And Tom from the warehouse has just
+told her that the pallet jack wheels
+
+00:00:16.469 --> 00:00:17.585
+are running low. Again.
+
+00:00:17.625 --> 00:00:20.466
+And if you have been following
+the course, this probably sounds
+
+00:00:20.506 --> 00:00:23.795
+familiar. Over the last four
+videos, we have been building up the
+
+00:00:23.835 --> 00:00:24.864
+knowledge Sarah needs.
+
+00:00:24.904 --> 00:00:28.936
+We have looked at what an ERP does,
+how APIs connect different systems,
+
+00:00:28.976 --> 00:00:31.299
+and why clean, organized data matters.
+
+00:00:31.339 --> 00:00:35.053
+But knowing all of that doesn't
+automatically save Sarah those 12 hours
+
+00:00:35.093 --> 00:00:38.319
+a week. To make a difference, we
+need to start building something.
+
+00:00:38.359 --> 00:00:40.146
+And that's what we are doing today.
+
+00:00:40.366 --> 00:00:43.551
+Remember the way we have described
+an AI agent throughout this course?
+
+00:00:43.591 --> 00:00:45.296
+Think of it as a new intern.
+
+00:00:45.336 --> 00:00:49.165
+It can read information, think
+through a task, use tools and take
+
+00:00:49.205 --> 00:00:52.475
+action, but it still needs clear
+instructions and the right level of
+
+00:00:52.515 --> 00:00:56.380
+supervision. Before that intern can
+do any work, we need to set up a few
+
+00:00:56.420 --> 00:00:59.234
+things. It needs a desk
+where it can do its work.
+
+00:00:59.274 --> 00:01:03.234
+It needs a brain. And it needs the
+right keys to access the systems it
+
+00:01:03.274 --> 00:01:06.651
+is allowed to use. That's exactly
+what we will set up today.
+
+00:01:06.691 --> 00:01:11.274
+The desk is n8n. That's where we will
+build Stocky, connecting each step
+
+00:01:11.314 --> 00:01:12.461
+together like a recipe.
+
+00:01:12.501 --> 00:01:16.361
+The brain will be Claude, although
+you can use ChatGPT if you prefer.
+
+00:01:16.509 --> 00:01:18.928
+And those keys? They are API keys.
+
+00:01:18.968 --> 00:01:22.669
+We will create them and store them
+safely, so our workflows can use them
+
+00:01:22.709 --> 00:01:23.779
+without exposing them.
+
+00:01:23.819 --> 00:01:27.263
+By the end of this video, we will
+have a simple working example.
+
+00:01:27.303 --> 00:01:31.143
+You will press one button, and an AI
+will write a polite follow-up email
+
+00:01:31.183 --> 00:01:35.050
+to a supplier in Shenzhen in about
+4 seconds, for less than 1 cent.
+
+00:01:35.090 --> 00:01:37.001
+That's our first "hello world" workflow.
+
+00:01:37.042 --> 00:01:40.759
+We will also prepare the Odoo
+connection, so in the next video Stocky
+
+00:01:40.799 --> 00:01:44.365
+can actually enter the ERP and
+read the stock information.
+
+00:01:44.405 --> 00:01:48.025
+If you have never used n8n or
+API keys before, don't worry.
+
+00:01:48.065 --> 00:01:50.143
+We will go through it one step at a time.
+
+00:01:50.183 --> 00:01:53.407
+And nothing we are doing today
+will change or break your ERP.
+
+00:01:53.447 --> 00:01:54.834
+Let's set up our desk.
+
+00:01:55.840 --> 00:02:00.000
+This is n8n. People
+pronounce it "n-eight-n".
+
+00:02:00.040 --> 00:02:04.100
+The name is short for "nodemation",
+which tells you what it does:
+
+00:02:04.140 --> 00:02:08.260
+it automates work using little
+building blocks called nodes.
+
+00:02:08.300 --> 00:02:10.520
+We'll come back to nodes in a minute.
+
+00:02:10.560 --> 00:02:12.520
+First, let's get you an account.
+
+00:02:12.560 --> 00:02:14.490
+Click "Get started for free".
+
+00:02:14.721 --> 00:02:17.321
+Type your work email and click Continue.
+
+00:02:17.361 --> 00:02:19.041
+I'm signing up as Sarah.
+
+00:02:19.081 --> 00:02:22.981
+Use an email you actually check,
+because n8n will send you a
+
+00:02:23.021 --> 00:02:26.681
+confirmation link. The cloud trial
+is free for fourteen days and you
+
+00:02:26.721 --> 00:02:28.491
+don't need a credit card to start.
+
+00:02:28.767 --> 00:02:31.387
+Now n8n asks for an account name.
+
+00:02:31.427 --> 00:02:33.707
+This becomes your personal web address.
+
+00:02:33.747 --> 00:02:39.790
+I'll type "brightleaf", so my n8n
+lives at brightleaf dot app dot n8n
+
+00:02:39.830 --> 00:02:43.427
+dot cloud. Pick your company
+name or your own name.
+
+00:02:43.467 --> 00:02:46.705
+Write that address down, because
+it's where you'll log in from now on.
+
+00:02:47.024 --> 00:02:49.944
+n8n asks a few questions about you.
+
+00:02:49.984 --> 00:02:51.824
+There are no wrong answers here.
+
+00:02:51.864 --> 00:02:53.404
+I'll pick Operations.
+
+00:02:53.444 --> 00:02:54.554
+Then click through.
+
+00:02:54.813 --> 00:02:58.213
+Check your inbox, click the
+confirmation link, and you land here,
+
+00:02:58.253 --> 00:02:59.973
+on the Overview page.
+
+00:03:00.013 --> 00:03:01.833
+Think of this as your kitchen.
+
+00:03:01.873 --> 00:03:03.473
+It's empty right now.
+
+00:03:03.513 --> 00:03:07.373
+Over the next few videos, this list
+will fill up with recipe cards:
+
+00:03:07.413 --> 00:03:11.453
+Stocky reading stock, Stocky drafting
+purchase orders, Stocky sending
+
+00:03:11.493 --> 00:03:15.513
+the Monday report. And just so you
+know, there are other tools that do a
+
+00:03:15.553 --> 00:03:21.413
+similar job, Make.com is a popular
+one, but we'll use n8n because its AI
+
+00:03:21.453 --> 00:03:24.063
+Agent building block is the
+friendliest for beginners.
+
+00:03:25.913 --> 00:03:27.873
+Click "Create Workflow".
+
+00:03:27.913 --> 00:03:30.093
+This dotted grid is called the canvas.
+
+00:03:30.133 --> 00:03:32.133
+It's a blank recipe card.
+
+00:03:32.173 --> 00:03:36.193
+Every workflow you build will read
+from left to right, like a sentence.
+
+00:03:36.233 --> 00:03:38.604
+Step one, step two, step three.
+
+00:03:39.084 --> 00:03:41.604
+First habit: name your workflow.
+
+00:03:41.644 --> 00:03:46.804
+Click "My workflow" at the top
+left and call it "V05 Hello World".
+
+00:03:46.844 --> 00:03:50.824
+In six months you'll have twenty
+of these, and "My workflow 7" won't
+
+00:03:50.864 --> 00:03:53.783
+help anyone. Now click "Add first step".
+
+00:03:53.823 --> 00:03:56.923
+Look at the list. Every
+one of these is a trigger.
+
+00:03:56.963 --> 00:04:00.143
+A trigger is the doorbell
+that starts the recipe.
+
+00:04:00.183 --> 00:04:03.863
+Nothing happens in n8n
+until a doorbell rings.
+
+00:04:03.903 --> 00:04:06.443
+"Trigger manually" means
+you press a button.
+
+00:04:06.483 --> 00:04:11.163
+"On a schedule" means a clock rings
+it, say, every morning at seven.
+
+00:04:11.203 --> 00:04:15.423
+"On chat message" means someone types
+a question, which is exactly how
+
+00:04:15.463 --> 00:04:17.903
+we'll talk to Stocky next video.
+
+00:04:17.943 --> 00:04:21.973
+And "On webhook call" is a doorbell
+that another app can press.
+
+00:04:22.220 --> 00:04:24.280
+Let's pick "Trigger manually".
+
+00:04:24.320 --> 00:04:26.840
+See this box? That's a node.
+
+00:04:26.880 --> 00:04:30.940
+One node is one step, one
+Lego block on the recipe card.
+
+00:04:30.980 --> 00:04:34.260
+This one says "When
+clicking Execute workflow".
+
+00:04:34.300 --> 00:04:36.990
+Simple: when I press the button, start.
+
+00:04:37.351 --> 00:04:40.071
+Every node has a little
+plus on its right side.
+
+00:04:40.111 --> 00:04:42.571
+Click it, and you can add the next step.
+
+00:04:42.611 --> 00:04:44.131
+Look at the search box.
+
+00:04:44.171 --> 00:04:48.711
+Type "odoo". There it is,
+a ready-made Odoo block.
+
+00:04:48.751 --> 00:04:51.611
+Type "gmail". There's Gmail.
+
+00:04:51.651 --> 00:04:55.071
+"Google Sheets". There's
+your database from Video 4.
+
+00:04:55.111 --> 00:04:57.951
+These are the doors
+Stocky will walk through.
+
+00:04:57.991 --> 00:05:01.031
+Hundreds of apps, already built, no code.
+
+00:05:01.071 --> 00:05:02.761
+I'll press Escape for now.
+
+00:05:02.957 --> 00:05:05.777
+When two nodes are joined,
+you get a line between them.
+
+00:05:05.817 --> 00:05:07.177
+That's a connection.
+
+00:05:07.217 --> 00:05:11.277
+It's the arrow on the recipe
+card that says "and then".
+
+00:05:11.317 --> 00:05:14.497
+Information flows along this
+line, from left to right.
+
+00:05:14.537 --> 00:05:17.937
+If two nodes are not connected,
+they don't talk to each other.
+
+00:05:17.977 --> 00:05:21.577
+A very common beginner mistake
+is building a beautiful node and
+
+00:05:21.617 --> 00:05:22.707
+forgetting to connect it.
+
+00:05:22.968 --> 00:05:26.288
+Now the Execute workflow button,
+right next to the trigger.
+
+00:05:26.328 --> 00:05:28.428
+Click it. Green ticks.
+
+00:05:28.468 --> 00:05:31.108
+That means each step ran successfully.
+
+00:05:31.148 --> 00:05:33.328
+And see "1 item" on the line?
+
+00:05:33.368 --> 00:05:37.768
+That's n8n telling you one piece
+of information travelled down the
+
+00:05:37.808 --> 00:05:42.048
+connection. Later, when Stocky reads
+ten products from Odoo, this will
+
+00:05:42.088 --> 00:05:45.315
+say "10 items". Last stop on the tour.
+
+00:05:45.355 --> 00:05:49.315
+At the top, next to "Editor",
+there's a tab called "Executions".
+
+00:05:49.355 --> 00:05:50.935
+This is your logbook.
+
+00:05:50.975 --> 00:05:55.435
+Every time a workflow runs, n8n
+writes it down here: when it ran,
+
+00:05:55.475 --> 00:05:58.575
+how long it took, and whether
+it succeeded or failed.
+
+00:05:58.615 --> 00:06:01.835
+When something goes wrong at two in
+the morning, this is where you look
+
+00:06:01.875 --> 00:06:05.425
+first. It's like the CCTV
+footage of your recipe card.
+
+00:06:05.600 --> 00:06:09.400
+I'll delete that test node, keep
+the manual trigger, and save with
+
+00:06:09.440 --> 00:06:12.760
+Control S, or Command S on a Mac.
+
+00:06:12.800 --> 00:06:14.740
+Now let's give our intern a brain.
+
+00:06:14.780 --> 00:06:17.070
+But first, a quick story about keys.
+
+00:06:17.833 --> 00:06:21.393
+Before we go and create our AI
+key, I want to explain something
+
+00:06:21.433 --> 00:06:24.069
+important: why do we need to
+be careful with these keys?
+
+00:06:24.231 --> 00:06:27.214
+Imagine a distribution company
+with a locked warehouse cage.
+
+00:06:27.254 --> 00:06:30.769
+That's where they keep expensive
+stock like power tools and batteries.
+
+00:06:30.809 --> 00:06:34.159
+Now, someone decided to make
+life easier for the team.
+
+00:06:34.199 --> 00:06:38.256
+They take a copy of the master key
+and hang it on a hook next to the
+
+00:06:38.296 --> 00:06:40.807
+shift noticeboard. Convenient, right?
+
+00:06:41.457 --> 00:06:44.931
+Anyone working that shift can get in
+without having to ask for the key.
+
+00:06:44.971 --> 00:06:47.977
+But a few months later,
+the stock count comes back.
+
+00:06:48.017 --> 00:06:49.694
+11 batteries are missing.
+
+00:06:49.734 --> 00:06:53.766
+And nobody can work out who took
+them, because everyone had access to
+
+00:06:53.806 --> 00:06:58.387
+the same key. That's the problem
+with API keys Remember our hotel key
+
+00:06:58.427 --> 00:07:00.066
+card example from Video 3?
+
+00:07:00.106 --> 00:07:01.985
+An API key works in a similar way.
+
+00:07:02.025 --> 00:07:06.347
+It gives access to specific systems
+and can be cancelled, but while it's
+
+00:07:06.387 --> 00:07:09.095
+active, anyone who gets
+hold of it can use it.
+
+00:07:09.135 --> 00:07:13.112
+If someone gets your Claude key,
+they can make AI requests and those
+
+00:07:13.152 --> 00:07:14.781
+requests can end up on your bill.
+
+00:07:14.821 --> 00:07:19.341
+If they get your Odoo key, they
+may be able to access your stock,
+
+00:07:19.421 --> 00:07:22.768
+suppliers and pricing information,
+depending on the permissions attached
+
+00:07:22.808 --> 00:07:27.353
+to it. So there are three places
+where you should never put an API key.
+
+00:07:27.393 --> 00:07:29.802
+First, don't paste it into a chat.
+
+00:07:29.842 --> 00:07:34.377
+Not ChatGPT, not Claude, not WhatsApp
+or Slack, and not even a message
+
+00:07:34.417 --> 00:07:36.377
+to someone claiming to be from IT.
+
+00:07:36.417 --> 00:07:39.968
+Second, don't put it in a
+spreadsheet or shared document.
+
+00:07:40.008 --> 00:07:42.751
+That includes the Google
+Sheet we created in Video 4.
+
+00:07:42.791 --> 00:07:46.231
+And third, don't send it in an
+email or leave it visible in a
+
+00:07:46.271 --> 00:07:48.178
+screenshot. So where should it go?
+
+00:07:48.328 --> 00:07:51.297
+In our setup, it goes
+into the n8n Credentials.
+
+00:07:51.337 --> 00:07:53.501
+Think of that as a locked-key cabinet.
+
+00:07:53.541 --> 00:07:57.540
+N8n stores the credential securely,
+and your workflows can use it
+
+00:07:57.580 --> 00:07:59.714
+without displaying the
+actual key every time.
+
+00:07:59.754 --> 00:08:02.437
+And if a key does get
+exposed, don't panic.
+
+00:08:02.477 --> 00:08:04.457
+Revoke it and create a new one.
+
+00:08:04.497 --> 00:08:08.476
+That's much better than leaving a
+key out in the open and hoping nobody
+
+00:08:08.516 --> 00:08:11.798
+finds it. Alright, let's go
+and create our first one.
+
+00:08:12.920 --> 00:08:17.260
+Our intern's brain will be Claude,
+made by a company called Anthropic.
+
+00:08:17.300 --> 00:08:21.120
+Claude is what we call an
+LLM, a large language model.
+
+00:08:21.160 --> 00:08:23.820
+In plain English: the intern's brain.
+
+00:08:23.860 --> 00:08:26.760
+Go to platform dot claude dot com.
+
+00:08:26.800 --> 00:08:28.340
+This is the Claude Console.
+
+00:08:28.380 --> 00:08:31.460
+It is not the normal Claude chat website.
+
+00:08:31.500 --> 00:08:35.420
+It's the developer side, where
+you get keys and pay for usage.
+
+00:08:35.460 --> 00:08:37.650
+Sign in with Google or with your email.
+
+00:08:37.864 --> 00:08:41.924
+The first time, it asks how
+you'll use the Claude API.
+
+00:08:41.964 --> 00:08:46.004
+Pick Individual if it's just you,
+or Organization if your team will
+
+00:08:46.044 --> 00:08:47.664
+share keys and billing.
+
+00:08:47.704 --> 00:08:50.194
+Then add your name, or
+your company's name.
+
+00:08:50.554 --> 00:08:53.574
+Before we make a key,
+let's add a little money.
+
+00:08:53.614 --> 00:08:57.834
+On the Buy credits page, I pick
+five dollars, the smallest amount.
+
+00:08:57.874 --> 00:09:00.774
+You'll also see an option
+called auto reload.
+
+00:09:00.814 --> 00:09:05.594
+Leave it off. Later, under Spending
+and usage, then Billing, you can
+
+00:09:05.634 --> 00:09:09.934
+check it: auto reload is off, so
+when the five dollars is used up,
+
+00:09:09.974 --> 00:09:11.614
+Claude simply stops.
+
+00:09:11.654 --> 00:09:15.554
+No surprises. Five dollars will
+comfortably carry you through the
+
+00:09:15.594 --> 00:09:16.824
+exercises in this course.
+
+00:09:17.207 --> 00:09:20.947
+Next, still in Spending and
+usage, open Spend limits.
+
+00:09:20.987 --> 00:09:24.567
+Here you can set a monthly spending
+limit, and an email alert before you
+
+00:09:24.607 --> 00:09:28.907
+reach it. I'll set the limit to
+ten dollars a month and an alert at
+
+00:09:28.947 --> 00:09:31.767
+five. This is your safety rail.
+
+00:09:31.807 --> 00:09:35.167
+Even if you build a workflow with
+a mistake that runs in a loop all
+
+00:09:35.207 --> 00:09:37.829
+night, it can't cost
+more than this number.
+
+00:09:38.189 --> 00:09:39.629
+Now the key itself.
+
+00:09:39.669 --> 00:09:42.229
+Click Keys, then Create key.
+
+00:09:42.269 --> 00:09:45.129
+Claude first asks where your code runs.
+
+00:09:45.169 --> 00:09:49.809
+n8n is a tool that needs a
+key, so pick "Somewhere else".
+
+00:09:49.849 --> 00:09:53.509
+Give the key a name that tells
+future-you where it's used.
+
+00:09:53.549 --> 00:09:57.489
+I'll call it "n8n stocky brightleaf".
+
+00:09:57.529 --> 00:10:01.789
+New keys expire after thirty days
+unless you change it, so note the
+
+00:10:01.829 --> 00:10:04.649
+date. Click Create key.
+
+00:10:04.689 --> 00:10:05.949
+And here's your key.
+
+00:10:05.989 --> 00:10:08.729
+It starts with "sk-ant".
+
+00:10:08.769 --> 00:10:12.189
+Read this message: you won't
+be able to view it again.
+
+00:10:12.229 --> 00:10:16.409
+If you close this window without
+copying it, it's gone, and you simply
+
+00:10:16.449 --> 00:10:19.121
+make a new one. Click Copy key.
+
+00:10:19.161 --> 00:10:23.201
+Now, don't paste it into a notepad,
+don't email it to yourself.
+
+00:10:23.241 --> 00:10:27.111
+We go straight to n8n and
+put it in the locked cabinet.
+
+00:10:28.953 --> 00:10:33.933
+Back in n8n, on the Overview
+page, click the "Credentials" tab.
+
+00:10:33.973 --> 00:10:36.133
+This is the locked key cabinet.
+
+00:10:36.173 --> 00:10:38.043
+Now click "Create credential".
+
+00:10:38.515 --> 00:10:42.015
+Search for "Anthropic", select
+it, and click "Continue".
+
+00:10:42.055 --> 00:10:44.195
+The field that matters is API Key.
+
+00:10:44.235 --> 00:10:45.684
+Paste your key here.
+
+00:10:46.064 --> 00:10:47.524
+Let's also rename it.
+
+00:10:47.564 --> 00:10:51.464
+Click the name at the top and
+call it "Anthropic, BrightLeaf".
+
+00:10:51.504 --> 00:10:56.944
+Now click "Save". n8n tests the key
+straight away, and we get a green
+
+00:10:56.984 --> 00:10:59.564
+message: "Connection tested successfully".
+
+00:10:59.604 --> 00:11:03.674
+That means the key works, and it's
+now stored encrypted inside n8n.
+
+00:11:04.415 --> 00:11:07.715
+Watch this. If I open it
+again, I can't see the key.
+
+00:11:07.755 --> 00:11:10.375
+Only dots. That's the whole point.
+
+00:11:10.415 --> 00:11:14.775
+From now on, any workflow can use
+"Anthropic, BrightLeaf", but nobody
+
+00:11:14.815 --> 00:11:17.195
+can read the key, not even me.
+
+00:11:17.235 --> 00:11:20.355
+If you ever need it again,
+you don't copy it from here.
+
+00:11:20.395 --> 00:11:22.631
+You create a new one
+in the Claude Console.
+
+00:11:23.452 --> 00:11:26.982
+Before we build our first AI
+workflow, let's talk about something
+
+00:11:27.092 --> 00:11:30.047
+practical: how much is all of
+this actually going to cost?
+
+00:11:30.087 --> 00:11:32.761
+I know that's probably one of
+the first questions on your mind.
+
+00:11:32.801 --> 00:11:36.394
+You don't want to build something
+useful and then discover that every
+
+00:11:36.434 --> 00:11:39.114
+time you run it, you are
+currently spending a fortune.
+
+00:11:39.165 --> 00:11:43.193
+The good news is that AI usage is
+measured in tokens, and for the kind
+
+00:11:43.233 --> 00:11:46.964
+of tasks we are doing here, the
+cost can be surprisingly small.
+
+00:11:47.004 --> 00:11:49.949
+A token is basically a
+small piece of a word.
+
+00:11:49.989 --> 00:11:54.649
+As a rough rule of thumb, 1000
+tokens is around 750 words.
+
+00:11:54.689 --> 00:11:58.882
+You pay for the information you send
+to the AI, and for the response it
+
+00:11:58.922 --> 00:12:02.565
+generates. At the time this script
+was prepared, Claude Sonnet costs
+
+00:12:02.605 --> 00:12:07.401
+around $2 per million input tokens
+and $10 per million output tokens.
+
+00:12:07.441 --> 00:12:10.725
+A million tokens is roughly
+the length of 8 thick novels.
+
+00:12:10.765 --> 00:12:14.863
+Of course, the prices can change,
+so check the current pricing page
+
+00:12:14.903 --> 00:12:16.013
+before you use a model.
+
+00:12:16.053 --> 00:12:18.909
+But let's look at what
+that means for our example.
+
+00:12:18.949 --> 00:12:22.929
+The supplier follow-up email we
+are about to build uses roughly 350
+
+00:12:22.969 --> 00:12:25.526
+input tokens and 200 output tokens.
+
+00:12:25.566 --> 00:12:28.815
+That comes to around 3/10
+of a cent for one email.
+
+00:12:28.855 --> 00:12:33.316
+So, at that rate, you could generate
+about 300 supplier emails for $1.
+
+00:12:33.648 --> 00:12:37.748
+Now, when Stocky starts reading
+information from Odoo in the next video,
+
+00:12:37.788 --> 00:12:41.588
+the cost per question will be higher
+because we are also sending stock
+
+00:12:41.628 --> 00:12:46.124
+data to the model. For our estimate,
+think around 2 to 4 cents per
+
+00:12:46.164 --> 00:12:47.833
+question. Let's use 3 cents.
+
+00:12:47.873 --> 00:12:52.362
+If Sarah asks Stocky 20 questions
+a day, over 22 working days,
+
+00:12:52.402 --> 00:12:54.458
+that's 440 questions in a month.
+
+00:12:54.667 --> 00:12:58.919
+At 3 cents each, we are
+looking at about $13 a month.
+
+00:12:58.959 --> 00:13:03.216
+Now compare that with the time Sarah
+currently spends copying numbers
+
+00:13:03.256 --> 00:13:06.690
+into spreadsheets. She's spending
+around 12 hours a week on that kind of
+
+00:13:06.730 --> 00:13:11.400
+work. Even if Stocky saves her just
+4 hours a week, the $13 starts to
+
+00:13:11.440 --> 00:13:12.585
+look very reasonable.
+
+00:13:12.625 --> 00:13:15.269
+And you don't always need the
+most powerful model, either.
+
+00:13:15.309 --> 00:13:19.107
+Claude Haiku is smaller and faster,
+and costs a fraction of Sonnet.
+
+00:13:19.147 --> 00:13:22.592
+It's a good option for simpler
+tasks, like formatting emails.
+
+00:13:22.632 --> 00:13:25.343
+You will find a Cost Estimator
+in the activity workbook.
+
+00:13:25.383 --> 00:13:29.163
+You can enter your own usage numbers
+and compare the estimated costs of
+
+00:13:29.203 --> 00:13:30.343
+the different models.
+
+00:13:30.497 --> 00:13:34.595
+And remember the spending controls
+we just set up: prepaid credits,
+
+00:13:34.635 --> 00:13:37.990
+auto reload turned off, a
+monthly limit and an email alert.
+
+00:13:38.030 --> 00:13:42.035
+So you can experiment, see what
+works, and keep the spending under
+
+00:13:42.075 --> 00:13:42.595
+control.
+
+00:13:43.553 --> 00:13:45.053
+Time for the fun part.
+
+00:13:45.093 --> 00:13:47.313
+Open "V05 Hello World".
+
+00:13:47.353 --> 00:13:51.013
+Click the plus next to the manual
+trigger, search for "AI Agent",
+
+00:13:51.053 --> 00:13:54.893
+and select it. This is the most
+important building block in the whole
+
+00:13:54.933 --> 00:13:57.453
+course. This node is the intern.
+
+00:13:57.493 --> 00:14:00.263
+It can think, and later it can use tools.
+
+00:14:00.479 --> 00:14:02.279
+The settings panel opens.
+
+00:14:02.319 --> 00:14:04.959
+The first setting is "Source for Prompt".
+
+00:14:04.999 --> 00:14:08.999
+That's a fancy way of asking, "Where
+does the instruction come from?"
+
+00:14:09.039 --> 00:14:12.539
+Next video, the instruction
+will come from a chat window.
+
+00:14:12.579 --> 00:14:16.409
+Today, we'll type it right here,
+so change it to "Define below".
+
+00:14:16.675 --> 00:14:18.375
+Here's the instruction.
+
+00:14:18.415 --> 00:14:19.835
+Notice how I wrote it.
+
+00:14:19.875 --> 00:14:22.835
+I didn't just say "write
+an email to a supplier".
+
+00:14:22.875 --> 00:14:27.455
+I gave the facts like a good manager
+briefing an intern: the PO number,
+
+00:14:27.495 --> 00:14:29.715
+P zero zero zero two seven.
+
+00:14:29.755 --> 00:14:35.075
+The item, BL-1005, pallet
+jack wheels, forty sets.
+
+00:14:35.115 --> 00:14:37.515
+The fact that it's three days late.
+
+00:14:37.555 --> 00:14:41.575
+Our stock: eighteen sets against
+a reorder point of twenty-five.
+
+00:14:41.615 --> 00:14:45.775
+And exactly what I want back: a
+tracking number and a new date by
+
+00:14:45.815 --> 00:14:49.805
+Friday. The more specific your
+brief, the better the intern's work.
+
+00:14:50.111 --> 00:14:54.111
+Now scroll down to "Options", click
+"Add Option" and choose "System
+
+00:14:54.151 --> 00:14:57.931
+Message". The system message is
+the intern's job description.
+
+00:14:57.971 --> 00:15:01.751
+It stays the same every time,
+while the user message changes.
+
+00:15:01.791 --> 00:15:06.291
+I'm telling it who it is, Stocky,
+BrightLeaf's procurement assistant.
+
+00:15:06.331 --> 00:15:09.151
+How to write: polite and professional.
+
+00:15:09.191 --> 00:15:12.251
+And one golden rule: never invent facts.
+
+00:15:12.291 --> 00:15:13.451
+Keep that rule in mind.
+
+00:15:13.491 --> 00:15:15.701
+It becomes very important next video.
+
+00:15:15.985 --> 00:15:19.385
+Close the panel and look
+underneath the AI Agent node.
+
+00:15:19.425 --> 00:15:23.445
+Three little plugs: Chat
+Model, Memory and Tool.
+
+00:15:23.485 --> 00:15:25.525
+The chat model is the brain.
+
+00:15:25.565 --> 00:15:28.005
+Memory lets it remember a conversation.
+
+00:15:28.045 --> 00:15:30.965
+Tools are its hands, like the Odoo door.
+
+00:15:31.005 --> 00:15:33.205
+Today, we only need the brain.
+
+00:15:33.245 --> 00:15:35.235
+Click the plus under "Chat Model".
+
+00:15:35.349 --> 00:15:37.649
+Pick "Anthropic Chat Model".
+
+00:15:37.689 --> 00:15:41.389
+In "Credential to connect with",
+choose the credential we just saved,
+
+00:15:41.429 --> 00:15:43.349
+"Anthropic, BrightLeaf".
+
+00:15:43.389 --> 00:15:45.849
+See? We never touch the key again.
+
+00:15:45.889 --> 00:15:50.129
+Then, in "Model", choose the newest
+Claude Sonnet you see in the list.
+
+00:15:50.169 --> 00:15:53.509
+Model names get updated every few
+months, so your list might look a
+
+00:15:53.549 --> 00:15:55.209
+little different from mine.
+
+00:15:55.249 --> 00:15:58.299
+Sonnet is the all-rounder:
+smart and affordable.
+
+00:15:58.604 --> 00:16:00.064
+Here's our recipe card.
+
+00:16:00.104 --> 00:16:03.064
+The doorbell, the intern,
+and the intern's brain.
+
+00:16:03.104 --> 00:16:05.894
+Moment of truth. Click "Execute workflow".
+
+00:16:06.217 --> 00:16:09.817
+Let's open the AI Agent
+node and look at the output.
+
+00:16:09.857 --> 00:16:13.157
+Read that. A subject
+line with the PO number.
+
+00:16:13.197 --> 00:16:17.857
+Polite. It explains why it's urgent,
+using our real numbers, eighteen
+
+00:16:17.897 --> 00:16:19.277
+against twenty-five.
+
+00:16:19.317 --> 00:16:21.457
+It asks for exactly two things.
+
+00:16:21.497 --> 00:16:23.217
+And it's signed properly.
+
+00:16:23.257 --> 00:16:27.377
+That took about four seconds and
+cost about a third of a cent.
+
+00:16:27.417 --> 00:16:30.857
+Sarah used to spend ten minutes on
+emails like this, several times a
+
+00:16:30.897 --> 00:16:33.262
+day. And check the logbook.
+
+00:16:33.302 --> 00:16:37.162
+Executions tab. There's our run,
+saved, with the exact output.
+
+00:16:37.202 --> 00:16:40.854
+Nothing gets lost. Try
+that challenge yourself.
+
+00:16:40.894 --> 00:16:44.994
+When I changed the delay to ten days,
+the email got noticeably firmer.
+
+00:16:45.034 --> 00:16:49.374
+The subject line now says "Delivery
+Update Needed", the order became
+
+00:16:49.414 --> 00:16:52.794
+"urgent", and it thanked them
+for their prompt attention.
+
+00:16:52.834 --> 00:16:56.594
+Same recipe card, different
+facts, different email.
+
+00:16:56.634 --> 00:16:58.954
+That's the power of a good instruction.
+
+00:16:58.994 --> 00:17:02.683
+Now, one more key before
+we finish: the key to Odoo.
+
+00:17:04.413 --> 00:17:07.393
+Over to Odoo, our central filing cabinet.
+
+00:17:07.433 --> 00:17:09.573
+Odoo needs its own key card too.
+
+00:17:09.613 --> 00:17:13.373
+In some versions, the key menu is
+hidden until you switch on developer
+
+00:17:13.413 --> 00:17:15.753
+mode. Don't let the name scare you.
+
+00:17:15.793 --> 00:17:19.913
+It changes no data, it just
+shows a few extra menus.
+
+00:17:19.953 --> 00:17:23.953
+Go to Settings, scroll all the way
+to the bottom, and click "Activate
+
+00:17:23.993 --> 00:17:25.353
+the developer mode".
+
+00:17:25.393 --> 00:17:29.173
+The page reloads, and you'll see
+a little bug icon at the top.
+
+00:17:29.213 --> 00:17:30.477
+That's how you know it's on.
+
+00:17:30.777 --> 00:17:34.637
+Now click your profile picture in
+the top right, then "My Preferences".
+
+00:17:34.677 --> 00:17:37.577
+You've seen this screen
+before, in Video 3.
+
+00:17:37.617 --> 00:17:39.337
+Open the tab called "Security".
+
+00:17:39.377 --> 00:17:42.197
+And there's the button: "Create API Key".
+
+00:17:42.237 --> 00:17:47.284
+Click it. Odoo asks for your password
+first, to be sure it's really you.
+
+00:17:47.324 --> 00:17:48.984
+Then give the key a name.
+
+00:17:49.024 --> 00:17:51.984
+I'll write "n8n Stocky".
+
+00:17:52.024 --> 00:17:56.504
+Leave Scope on RPC, that's
+how n8n talks to Odoo.
+
+00:17:56.544 --> 00:17:59.584
+For Expires, pick a sensible length.
+
+00:17:59.624 --> 00:18:03.284
+I'll choose one year, so it lasts
+the whole course, and I'll write the
+
+00:18:03.324 --> 00:18:06.224
+expiry date in my Credentials Safety Log.
+
+00:18:06.264 --> 00:18:08.084
+Click "Create Key".
+
+00:18:08.124 --> 00:18:11.784
+Same rule as before:
+Odoo shows this key once.
+
+00:18:11.824 --> 00:18:13.814
+Copy it, and go straight to n8n.
+
+00:18:14.499 --> 00:18:20.399
+Back in n8n: "Create credential",
+search "Odoo", and select "Odoo API".
+
+00:18:20.439 --> 00:18:22.279
+This one has four fields.
+
+00:18:22.319 --> 00:18:25.299
+Think of it as a delivery
+address with four lines.
+
+00:18:25.339 --> 00:18:28.759
+Get any line wrong, and the
+waiter can't find the kitchen.
+
+00:18:28.799 --> 00:18:32.259
+You may also see a yellow note saying
+Odoo will retire this connection
+
+00:18:32.299 --> 00:18:36.609
+method in 2027. It works fine
+for this course, so carry on.
+
+00:18:36.878 --> 00:18:38.938
+Line one, Site URL.
+
+00:18:38.978 --> 00:18:42.998
+That's the address in your browser
+bar, starting with https and ending
+
+00:18:43.038 --> 00:18:46.698
+with dot odoo dot com,
+with nothing after it.
+
+00:18:46.738 --> 00:18:48.438
+Line two, Username.
+
+00:18:48.478 --> 00:18:50.998
+That's the email you log in to Odoo with.
+
+00:18:51.038 --> 00:18:54.098
+Line three, Password or API Key.
+
+00:18:54.138 --> 00:18:57.338
+Paste the key we just
+generated, not your password.
+
+00:18:57.378 --> 00:18:59.758
+Line four, Database Name.
+
+00:18:59.798 --> 00:19:03.878
+On Odoo Online, this is usually
+the first part of your web address.
+
+00:19:03.918 --> 00:19:09.398
+My address is brightleaf-supplies
+dot odoo dot com, so my database is
+
+00:19:09.438 --> 00:19:10.328
+called "brightleaf-supplies".
+
+00:19:11.836 --> 00:19:15.256
+Rename it "Odoo, BrightLeaf",
+and click "Save".
+
+00:19:15.296 --> 00:19:18.716
+And there it is: "Connection
+tested successfully".
+
+00:19:18.756 --> 00:19:23.256
+n8n just knocked on Odoo's door,
+showed the key card, and Odoo said
+
+00:19:23.296 --> 00:19:25.948
+"come in". See a red error instead?
+
+00:19:25.988 --> 00:19:30.568
+It's almost always one of three
+things: extra text at the end of the
+
+00:19:30.608 --> 00:19:35.328
+URL, a typo in the database name, or
+your password pasted instead of the
+
+00:19:35.368 --> 00:19:38.218
+API key. Fix it and save again.
+
+00:19:38.431 --> 00:19:40.031
+Look at our key cabinet.
+
+00:19:40.071 --> 00:19:42.631
+Two keys, both locked away safely.
+
+00:19:42.671 --> 00:19:45.071
+A brain, and a door to the ERP.
+
+00:19:45.111 --> 00:19:46.821
+That's everything Stocky needs.
+
+00:19:47.438 --> 00:19:51.158
+And that's it. We have set up the
+basic toolkit Stocky needs to get to
+
+00:19:51.198 --> 00:19:54.907
+work. If you have followed along,
+you have now got n8n ready,
+
+00:19:54.947 --> 00:19:58.958
+your AI credential stored safely,
+and your Odoo connection prepared.
+
+00:19:59.000 --> 00:20:02.700
+Before we finish, let's quickly go
+over the three things I want you to
+
+00:20:02.740 --> 00:20:03.740
+remember from this video.
+
+00:20:03.780 --> 00:20:06.954
+First, n8n is where we
+will build our workflows.
+
+00:20:06.994 --> 00:20:10.452
+A trigger starts the workflow,
+nodes perform the individual steps,
+
+00:20:10.492 --> 00:20:13.735
+and connections pass information
+from one step to the next.
+
+00:20:13.775 --> 00:20:17.564
+Every time the workflow runs,
+n8n saves a record in Executions.
+
+00:20:17.767 --> 00:20:21.623
+Second, treat API keys like actual
+keys to your business systems.
+
+00:20:21.663 --> 00:20:24.085
+Keep them inside n8n Credentials.
+
+00:20:24.125 --> 00:20:27.091
+Never paste them into chats,
+spreadsheets or emails.
+
+00:20:27.131 --> 00:20:31.532
+And when you are using an AI API,
+always set a spending limit so you
+
+00:20:31.572 --> 00:20:33.532
+know what you are allowing it to cost.
+
+00:20:33.700 --> 00:20:36.537
+Third, AI usage doesn't
+have to be expensive.
+
+00:20:36.577 --> 00:20:39.401
+Our supplier follow-up email
+costs a fraction of a cent.
+
+00:20:39.441 --> 00:20:43.612
+What matters is giving the AI clear
+instructions and choosing the right
+
+00:20:43.652 --> 00:20:44.526
+model for the task.
+
+00:20:44.566 --> 00:20:47.982
+Now, there's a little activity
+to complete before moving on.
+
+00:20:48.186 --> 00:20:51.363
+Open the V05 Activity
+Toolkit Setup workbook.
+
+00:20:51.403 --> 00:20:55.713
+Start with the Setup Checklist and
+tick off each step you have completed
+
+00:20:55.957 --> 00:20:58.075
+today. Then go to the
+Credentials Safety Log.
+
+00:20:58.115 --> 00:21:01.628
+Record where each credential is stored
+and when it needs to be renewed.
+
+00:21:01.668 --> 00:21:05.484
+Remember, record where the key
+lives, never the actual key.
+
+00:21:05.633 --> 00:21:09.873
+Finally, open the Cost Estimator
+and enter some numbers based on your
+
+00:21:09.913 --> 00:21:13.155
+own company or the tasks
+you expect Stocky to handle.
+
+00:21:13.195 --> 00:21:16.921
+Once you have done that, take
+the Video 5 quiz to check your
+
+00:21:16.991 --> 00:21:20.106
+understanding. And in the next
+video, we will bring all of this
+
+00:21:20.146 --> 00:21:23.752
+together. We will give Stocky a chat
+window, connect the Odoo credential
+
+00:21:23.792 --> 00:21:27.071
+we prepared today, and you will
+be able to ask a question like,
+
+00:21:27.111 --> 00:21:28.089
+"What's running low?"
+
+00:21:28.129 --> 00:21:31.756
+For the first time, Stocky will
+actually connect to your ERP,
+
+00:21:31.796 --> 00:21:34.901
+read the live stock information,
+and give you an answer.
+
+00:21:35.027 --> 00:21:38.796
+That's Video 6: Your First
+Agent Stocky Reads the ERP.
+
+00:21:38.854 --> 00:21:39.991
+I'll see you there!

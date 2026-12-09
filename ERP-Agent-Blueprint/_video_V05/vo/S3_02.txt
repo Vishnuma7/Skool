@@ -1,0 +1,1 @@
+The first time, it asks how you'll use the Claude API. Pick Individual if it's just you, or Organization if your team will share keys and billing. Then add your name, or your company's name.

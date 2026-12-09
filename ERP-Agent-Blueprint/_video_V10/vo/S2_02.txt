@@ -1,0 +1,1 @@
+Rule two: rotate them. Hotels change key cards when a guest leaves. Odoo even forces it here: the bot's key expires after a month, so you rotate it every month, or the same day someone with access leaves the team. It takes five minutes.

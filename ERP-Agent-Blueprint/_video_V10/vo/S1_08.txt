@@ -1,0 +1,1 @@
+In n8n, I open Credentials and create a new Odoo credential: the same site address, the bot's username, the new key and the same database. I call it "Odoo, Stocky Bot, LIVE". Save. Green tick, connection tested. Every Stocky workflow uses this one credential, so they're all on the safe key card.

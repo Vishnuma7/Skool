@@ -1,0 +1,1 @@
+Inside n8n, the AI Agent node has an option called Max Iterations. Add Option, Max Iterations. It caps how many times the agent can use a tool in one run. I set it to ten. A confused intern can't run in circles forever.

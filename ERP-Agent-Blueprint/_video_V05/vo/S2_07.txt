@@ -1,0 +1,1 @@
+Now the Execute workflow button, right next to the trigger. Click it. Green ticks. That means each step ran successfully. And see "1 item" on the line? That's n8n telling you one piece of information travelled down the connection. Later, when Stocky reads ten products from Odoo, this will say "10 items".

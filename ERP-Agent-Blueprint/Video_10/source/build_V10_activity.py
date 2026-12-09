@@ -96,13 +96,13 @@ items = [
     ("Access", "Readers have Viewer access; only n8n edits the Decision Log", "Should", "Done", "Sarah", "Google Sheet → Share"),
     ("Keys", "Bot's own API key, named with purpose + date", "Must", "Done", "Sarah", "My Profile → Account Security → New API Key"),
     ("Keys", "Keys stored ONLY in n8n Credentials", "Must", "Done", "Sarah", "n8n → Credentials"),
-    ("Keys", "90-day key rotation reminder in calendar", "Should", "Done", "Sarah", "New key → update n8n → test → delete old"),
+    ("Keys", "Monthly key rotation reminder (Odoo keys last 1 month)", "Should", "Done", "Sarah", "New key → update n8n → test → delete old"),
     ("Keys", "No keys in emails, chats, screenshots, sheets, prompts or Looms", "Must", "Done", "Everyone", "Treat any shared key as stolen: delete it"),
     ("Costs", "Monthly AI spend limit set ($20)", "Must", "Done", "Sarah", "AI console → Settings → Limits"),
     ("Costs", "Spend alert email set ($10)", "Should", "Done", "Sarah", "AI console → Settings → Limits"),
     ("Costs", "Max Iterations = 10 on every AI Agent node", "Should", "In progress", "Sarah", "AI Agent node → Add Option"),
     ("Costs", "Monthly cost estimate done and shared", "Should", "Done", "Sarah", "Sheet 'Monthly_Cost_Estimator'"),
-    ("Testing", "Test database duplicated 'For testing purposes'", "Must", "Done", "Sarah", "odoo.com → My Databases → Duplicate"),
+    ("Testing", "Test database ready (trial, or a 'For testing purposes' duplicate)", "Must", "Done", "Sarah", "Paid plan: odoo.com → My Databases → gear → Duplicate. Trial: no Duplicate, so build and test on the trial itself"),
     ("Testing", "Credentials clearly named LIVE and TEST", "Must", "Done", "Sarah", "n8n → Credentials"),
     ("Testing", "10 test questions passed (8/10 or better)", "Must", "Done", "Sarah", "Capstone brief, section A7"),
     ("Testing", "Approval flow tested for BOTH approve and reject", "Must", "Done", "Sarah", "Gmail 'Send and Wait for Response'"),
@@ -263,7 +263,7 @@ checks = [
     ("AI spend vs limit", "AI console → Usage"),
     ("n8n runs used vs plan limit", "n8n → Usage"),
     ("Rejected suggestions: should a rule change in the prompt?", "Decision Log, Action = Rejected"),
-    ("Key rotation due? (every 90 days)", "Calendar reminder"),
+    ("Key rotation due? (monthly: Odoo keys last 1 month)", "Calendar reminder"),
 ]
 for i, (chk, where) in enumerate(checks, start=1):
     r = 4 + i
