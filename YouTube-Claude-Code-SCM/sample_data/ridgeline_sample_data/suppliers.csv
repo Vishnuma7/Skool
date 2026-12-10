@@ -1,0 +1,26 @@
+supplier_id,name,country,contact_name,contact_email,payment_terms,lead_time_days
+S01,Northfield Steel Supply,India,Ravi Menon,r.menon@northfieldsteel.example,Net 60,16
+S02,Harbor Industrial Supply,India,Neha Joshi,n.joshi@harborindustrial.example,Net 45,7
+S03,Ironvale Steel Ltd,India,Sachin Patwardhan,s.patwardhan@ironvalesteel.example,Net 45,12
+S04,Brightline Bearings,India,Priya Nair,p.nair@brightlinebearings.example,Net 30,14
+S05,Orion Hydraulics,India,Karthik Raman,k.raman@orionhydraulics.example,Net 45,21
+S06,Pinecrest Tools,India,Meera Kulkarni,m.kulkarni@pinecresttools.example,Net 30,10
+S07,Kestrel Fasteners Ltd,India,Mark Ellison,m.ellison@kestrelfasteners.example,Net 30,14
+S08,Meridian Electrical,India,Farhan Qureshi,f.qureshi@meridianelectrical.example,Net 30,18
+S09,Summit MRO Supply,India,Rohit Deshmukh,r.deshmukh@summitmro.example,Net 30,7
+S10,Northern Castings Pvt Ltd,India,Lakshmi Iyer,l.iyer@northerncastings.example,Net 60,30
+S11,Northern Casting Works,India,Senthil Kumar,s.kumar@northerncasting.example,Net 45,35
+S12,Delta Seals & Gaskets,India,Hetal Shah,h.shah@deltaseals.example,Net 30,12
+S13,Shree Ganesh Engineering Works,India,Jignesh Patel,j.patel@shreeganesh.example,Net 30,20
+S14,Polaris Bearings GmbH,Germany,Klaus Hartmann,k.hartmann@polarisbearings.example,Net 60,45
+S15,Polaris Bearing India Pvt Ltd,India,Ananya Bose,a.bose@polarisbearing.example,Net 45,21
+S16,Vulcan Drives & Gears,India,Harpreet Gill,h.gill@vulcandrives.example,Net 45,28
+S17,Marina Lubricants,India,Thomas Varghese,t.varghese@marinalubricants.example,Net 30,10
+S18,Indus Pump Works,India,Deepak Rao,d.rao@induspump.example,Net 45,30
+S19,Tarang Hose & Fittings,India,Swati Pawar,s.pawar@taranghose.example,Net 30,14
+S20,Saffron Cables & Switchgear,India,Nikhil Trivedi,n.trivedi@saffroncables.example,Net 45,21
+S21,Banyan Belts & Drives,India,Arijit Sen,a.sen@banyanbelts.example,Net 30,14
+S22,Lakeview Filtration,India,Kavya Reddy,k.reddy@lakeviewfiltration.example,Net 30,14
+S23,Eastwind Electric Motors,India,Vikram Sethi,v.sethi@eastwindelectric.example,Net 60,35
+S24,Granite Fastening Systems,India,Gurpreet Sandhu,g.sandhu@granitefastening.example,Net 30,21
+S25,Kaveri Seals,India,Suresh Babu,s.babu@kaveriseals.example,Net 30,14

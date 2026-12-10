@@ -1,0 +1,257 @@
+{
+ "invoices": [
+  {
+   "supplier_id": "S04",
+   "invoice_number": "BLB/26-27/4640",
+   "po_number": "PO-10604",
+   "invoice_date": "2026-11-01",
+   "lines": [
+    {
+     "sku": "BRG-22208",
+     "description": "Spherical roller bearing 22208 E",
+     "qty": 43,
+     "unit_price": 154.91
+    },
+    {
+     "sku": "BRG-22211",
+     "description": "Spherical roller bearing 22211 E",
+     "qty": 36,
+     "unit_price": 178.58
+    },
+    {
+     "sku": "BRG-6011-ZZ",
+     "description": "Deep groove ball bearing 6011 ZZ",
+     "qty": 855,
+     "unit_price": 5.45
+    },
+    {
+     "sku": "LUB-EP2-18",
+     "description": "EP2 lithium grease, 18 kg pail",
+     "qty": 66,
+     "unit_price": 49.06
+    }
+   ],
+   "file": "Brightline_Bearings_BLB-26-27-4640.pdf",
+   "total": 20987.72
+  },
+  {
+   "supplier_id": "S08",
+   "invoice_number": "ME-INV-7368",
+   "po_number": "PO-10647",
+   "invoice_date": "2026-11-12",
+   "lines": [
+    {
+     "sku": "MTR-220KW",
+     "description": "Motor 2.2 kW IE3 4-pole B3",
+     "qty": 5,
+     "unit_price": 302.28
+    },
+    {
+     "sku": "VFD-2.2KW",
+     "description": "Variable frequency drive 2.2 kW",
+     "qty": 4,
+     "unit_price": 590.37
+    }
+   ],
+   "file": "Meridian_Electrical_ME-INV-7368.pdf",
+   "total": 3872.88
+  },
+  {
+   "supplier_id": "S01",
+   "invoice_number": "NSS-6181",
+   "po_number": "PO-09896",
+   "invoice_date": "2026-01-13",
+   "lines": [
+    {
+     "sku": "HX-M6-016",
+     "description": "Hex bolt M6x16 8.8 zinc",
+     "qty": 74500,
+     "unit_price": 0.2055
+    }
+   ],
+   "file": "Northfield_Steel_Supply_NSS-6181.pdf",
+   "total": 15309.75
+  },
+  {
+   "supplier_id": "S12",
+   "invoice_number": "DSG/2026/8928",
+   "po_number": "PO-10536",
+   "invoice_date": "2026-10-05",
+   "lines": [
+    {
+     "sku": "GSK-DN150",
+     "description": "Gasket DN150 PN16 EPDM",
+     "qty": 478,
+     "unit_price": 6.25
+    }
+   ],
+   "file": "Delta_Seals_Gaskets_DSG-2026-8928.pdf",
+   "total": 2987.5
+  },
+  {
+   "supplier_id": "S05",
+   "invoice_number": "OH-5237",
+   "po_number": "PO-10506",
+   "invoice_date": "2026-10-15",
+   "lines": [
+    {
+     "sku": "HYD-CYL-63",
+     "description": "Hydraulic cylinder 63/36 x 300 stroke",
+     "qty": 20,
+     "unit_price": 858.96
+    },
+    {
+     "sku": "HYD-FIT-0406",
+     "description": "Hydraulic adapter JIC 04 x BSP 06",
+     "qty": 5420,
+     "unit_price": 3.75
+    },
+    {
+     "sku": "HYD-GAU-G12",
+     "description": "Pressure gauge 0-250 bar G1/2",
+     "qty": 2041,
+     "unit_price": 14.19
+    }
+   ],
+   "file": "Orion_Hydraulics_OH-5237.pdf",
+   "total": 66465.99
+  },
+  {
+   "supplier_id": "S13",
+   "invoice_number": "SGEW/6542",
+   "po_number": "PO-10526",
+   "invoice_date": "2026-10-07",
+   "lines": [
+    {
+     "sku": "SPR-08B-21",
+     "description": "Sprocket 08B-1, 21 teeth, pilot bore",
+     "qty": 56,
+     "unit_price": 57.04
+    }
+   ],
+   "file": "Shree_Ganesh_Engineering_Works_SGEW-6542.pdf",
+   "total": 3194.24
+  }
+ ],
+ "quotes": {
+  "totals": {
+   "Kestrel": 44180.0,
+   "Northfield": 48920.0,
+   "Harbor": 52310.0
+  },
+  "split": 44040.0,
+  "cheapest": {
+   "HX-M10-050": "Kestrel",
+   "HX-M12-060": "Kestrel",
+   "WSH-M10": "Kestrel",
+   "NUT-M10": "Kestrel",
+   "SCR-M6-20": "Kestrel",
+   "BRG-6204": "Kestrel",
+   "BRG-6205": "Kestrel",
+   "GSK-DN50": "Kestrel",
+   "ORG-NBR-40": "Harbor",
+   "CBL-TIE-300": "Northfield",
+   "CHN-08B": "Northfield",
+   "PUL-SPA-160": "Northfield"
+  }
+ },
+ "kestrel_skus": [
+  "HX-M10-050",
+  "HX-M12-060",
+  "BLT-M12x40",
+  "WSH-M10",
+  "NUT-M10",
+  "SCR-M6-20",
+  "FST-M12-80",
+  "HX-M8-050",
+  "HX-M6-025",
+  "SCR-M6-30",
+  "HX-M16-080",
+  "HX-M6-040",
+  "HX-M10-070",
+  "NUT-M12"
+ ],
+ "multi_supplier": [
+  "ANC-M8",
+  "BRG-22211",
+  "BRG-22212",
+  "BRG-22213",
+  "BRG-22214",
+  "BRG-22216",
+  "BRG-22217",
+  "BRG-22218",
+  "BRG-30207",
+  "BRG-30208",
+  "BRG-6006-2RS",
+  "BRG-6011-ZZ",
+  "BRG-6204",
+  "BRG-6306-2RS",
+  "BRG-6308-2RS",
+  "BRG-6310-2RS",
+  "BRG-6310-ZZ",
+  "BRG-UCP209",
+  "CBL-TIE-300",
+  "CON-65A",
+  "CON-95A",
+  "CPL-FLEX-28",
+  "CPL-FLEX-45",
+  "CPL-L110",
+  "CPL-L150",
+  "CPL-L190",
+  "FLT-HY10",
+  "FUS-2A",
+  "GBX-040",
+  "GBX-090",
+  "GBX-130",
+  "GSK-DN50",
+  "GSK-NBR-32",
+  "HYD-FIT-0608",
+  "HYD-GAU-G12",
+  "MTR-075KW",
+  "MTR-150KW",
+  "MTR-220KW",
+  "MTR-300KW",
+  "PMP-IMP-80",
+  "PMP-WR-65",
+  "PUL-SPA-125",
+  "PUL-SPA-140",
+  "PUL-SPB-250",
+  "SEAL-5072",
+  "SEAL-6085",
+  "SEAL-7595",
+  "SEAL-KIT-H40",
+  "SEAL-KIT-H80",
+  "SPR-08B-21",
+  "SPR-08B-23",
+  "SPR-10B-17",
+  "SPR-10B-30",
+  "SPR-10B-38",
+  "STD-M12",
+  "STD-M20",
+  "VBT-A64",
+  "VBT-A68",
+  "VBT-B50",
+  "VBT-B56",
+  "VBT-B90",
+  "VFD-2.2KW",
+  "VFD-5.5KW",
+  "WSH-M10"
+ ],
+ "spike_skus": [
+  "ANC-M8",
+  "BLT-M12x40",
+  "BRG-6204",
+  "FST-M12-80",
+  "HX-M10-060",
+  "HX-M10-070",
+  "HX-M12-060",
+  "HX-M8-030",
+  "HX-M8-050",
+  "HYD-FIT-0812",
+  "NUT-M10",
+  "NUT-M12",
+  "SCR-M10-30",
+  "WSH-M10",
+  "WSH-M8"
+ ]
+}

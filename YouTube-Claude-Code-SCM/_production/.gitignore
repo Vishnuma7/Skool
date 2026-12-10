@@ -1,0 +1,7 @@
+takes/
+vo_samples/
+__pycache__/
+chrome_profile/
+video/node_modules
+video/bin
+video/out/

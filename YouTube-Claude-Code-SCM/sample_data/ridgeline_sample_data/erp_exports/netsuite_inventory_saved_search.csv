@@ -1,0 +1,401 @@
+Internal ID,Name,Display Name,Type,Location,Location On Hand,Location Average Cost,Location Reorder Point,Location Preferred Stock Level,Location Lead Time,Preferred Vendor
+1006,BRG-22209,Spherical roller bearing 22209 E,Inventory Item,Ridgeline : Warehouse A,11,172.93,2,4,34,
+1008,BRG-22211,Spherical roller bearing 22211 E,Inventory Item,Ridgeline : Warehouse A,429,194.72,30,450,15,Brightline Bearings
+1010,BRG-22213,Spherical roller bearing 22213 E,Inventory Item,Ridgeline : Warehouse A,259,227.07,35,350,33,Polaris Bearings GmbH
+1011,BRG-22214,Spherical roller bearing 22214 E,Inventory Item,Ridgeline : Warehouse A,132,235.89,30,150,14,Brightline Bearings
+1012,BRG-22215,Spherical roller bearing 22215 E,Inventory Item,Ridgeline : Warehouse A,27,284.94,3,35,17,Brightline Bearings
+1013,BRG-22216,Spherical roller bearing 22216 E,Inventory Item,Ridgeline : Warehouse A,25,286.01,15,40,27,Brightline Bearings
+1014,BRG-22217,Spherical roller bearing 22217 E,Inventory Item,Ridgeline : Warehouse A,148,290.02,70,250,35,Polaris Bearings GmbH
+1015,BRG-22218,Spherical roller bearing 22218 E,Inventory Item,Ridgeline : Warehouse A,22,309.03,3,35,31,Brightline Bearings
+1017,BRG-22220,Spherical roller bearing 22220 E,Inventory Item,Ridgeline : Warehouse A,131,379.9,70,200,33,Brightline Bearings
+1020,BRG-30207,Taper roller bearing 30207,Inventory Item,Ridgeline : Warehouse A,871,23.33,90,900,19,Polaris Bearing India Pvt Ltd
+1021,BRG-30208,Taper roller bearing 30208,Inventory Item,Ridgeline : Warehouse A,1676,28.51,150,2500,19,Polaris Bearing India Pvt Ltd
+1022,BRG-30209,Taper roller bearing 30209,Inventory Item,Ridgeline : Warehouse A,142,27.97,20,90,17,
+1027,BRG-6001-ZZ,Deep groove ball bearing 6001 ZZ,Inventory Item,Ridgeline : Warehouse A,1378,1.95,100,2000,18,Brightline Bearings
+1028,BRG-6002-2RS,Deep groove ball bearing 6002 2RS,Inventory Item,Ridgeline : Warehouse A,131,2.41,30,150,26,Brightline Bearings
+1030,BRG-6004-2RS,Deep groove ball bearing 6004 2RS,Inventory Item,Ridgeline : Warehouse A,137,3.24,35,150,32,Brightline Bearings
+1034,BRG-6009-ZZ,Deep groove ball bearing 6009 ZZ,Inventory Item,Ridgeline : Warehouse A,191,5.12,70,200,20,Brightline Bearings
+1035,BRG-6010-2RS,Deep groove ball bearing 6010 2RS,Inventory Item,Ridgeline : Warehouse A,762,4.82,100,800,28,Brightline Bearings
+1037,BRG-6202-2RS,Deep groove ball bearing 6202 2RS,Inventory Item,Ridgeline : Warehouse A,487,3.8,150,700,15,Brightline Bearings
+1038,BRG-6203-ZZ,Deep groove ball bearing 6203 ZZ,Inventory Item,Ridgeline : Warehouse A,135,3.74,50,150,31,Brightline Bearings
+1042,BRG-6207-ZZ,Deep groove ball bearing 6207 ZZ,Inventory Item,Ridgeline : Warehouse A,705,6.47,45,150,23,
+1045,BRG-6210-2RS,Deep groove ball bearing 6210 2RS,Inventory Item,Ridgeline : Warehouse A,245,7.96,70,250,34,Brightline Bearings
+1046,BRG-6211-ZZ,Deep groove ball bearing 6211 ZZ,Inventory Item,Ridgeline : Warehouse A,74,8.26,15,100,28,Brightline Bearings
+1047,BRG-6212-2RS,Deep groove ball bearing 6212 2RS,Inventory Item,Ridgeline : Warehouse A,842,9.08,55,550,32,
+1049,BRG-6301-ZZ,Deep groove ball bearing 6301 ZZ,Inventory Item,Ridgeline : Warehouse A,77,5.17,9,80,34,Brightline Bearings
+1050,BRG-6302-2RS,Deep groove ball bearing 6302 2RS,Inventory Item,Ridgeline : Warehouse A,75,6.16,60,150,35,Brightline Bearings
+1051,BRG-6303-ZZ,Deep groove ball bearing 6303 ZZ,Inventory Item,Ridgeline : Warehouse A,110,7.38,55,100,33,Brightline Bearings
+1053,BRG-6306-2RS,Deep groove ball bearing 6306 2RS,Inventory Item,Ridgeline : Warehouse A,385,9.07,150,450,29,Summit MRO Supply
+1056,BRG-6309-ZZ,Deep groove ball bearing 6309 ZZ,Inventory Item,Ridgeline : Warehouse A,75,11.98,15,100,18,Brightline Bearings
+1057,BRG-6310-2RS,Deep groove ball bearing 6310 2RS,Inventory Item,Ridgeline : Warehouse A,1419,12.9,450,2000,26,Harbor Industrial Supply
+1058,BRG-6310-ZZ,Deep groove ball bearing 6310 ZZ,Inventory Item,Ridgeline : Warehouse A,1183,14.2,350,1500,22,Brightline Bearings
+1060,BRG-UCP204,Pillow block bearing unit UCP204,Inventory Item,Ridgeline : Warehouse A,358,20.05,35,150,25,
+1062,BRG-UCP207,Pillow block bearing unit UCP207,Inventory Item,Ridgeline : Warehouse A,246,26.3,15,50,33,
+1063,BRG-UCP208,Pillow block bearing unit UCP208,Inventory Item,Ridgeline : Warehouse A,51,32.94,6,55,29,Brightline Bearings
+1064,BRG-UCP209,Pillow block bearing unit UCP209,Inventory Item,Ridgeline : Warehouse A,1995,32.94,300,2500,34,Polaris Bearing India Pvt Ltd
+1065,BRG-UCP210,Pillow block bearing unit UCP210,Inventory Item,Ridgeline : Warehouse A,11,38.34,2,15,24,Brightline Bearings
+1066,BRG-UCP211,Pillow block bearing unit UCP211,Inventory Item,Ridgeline : Warehouse A,79,38.74,8,80,16,Brightline Bearings
+1206,LUB-EP2-18,"EP2 lithium grease, 18 kg pail",Inventory Item,Ridgeline : Warehouse A,55,53.0,40,81,28,Brightline Bearings
+1207,LUB-EP2-C400,EP2 grease cartridge 400 g,Inventory Item,Ridgeline : Warehouse A,443,3.66,70,500,25,Brightline Bearings
+1287,PVB-12PJ-1200,Poly-V belt 12PJ 1200,Inventory Item,Ridgeline : Warehouse A,146,13.43,90,200,16,Banyan Belts & Drives
+1288,PVB-6PJ-1200,Poly-V belt 6PJ 1200,Inventory Item,Ridgeline : Warehouse A,434,9.73,55,150,21,
+1289,PVB-8PJ-1200,Poly-V belt 8PJ 1200,Inventory Item,Ridgeline : Warehouse A,228,10.54,10,80,17,
+1350,TBT-HTD-1000-8M,Timing belt HTD 1000-8M-30,Inventory Item,Ridgeline : Warehouse A,468,27.88,300,700,15,Banyan Belts & Drives
+1352,TBT-HTD-1400-8M,Timing belt HTD 1400-8M-30,Inventory Item,Ridgeline : Warehouse A,4,28.2,2,7,10,
+1354,TBT-HTD-800-8M,Timing belt HTD 800-8M-30,Inventory Item,Ridgeline : Warehouse A,381,21.4,150,450,15,Banyan Belts & Drives
+1355,VBT-A30,V-belt A30,Inventory Item,Ridgeline : Warehouse A,477,5.65,90,150,15,
+1357,VBT-A38,V-belt A38,Inventory Item,Ridgeline : Warehouse A,32,6.26,15,45,17,
+1358,VBT-A40,V-belt A40,Inventory Item,Ridgeline : Warehouse A,193,5.58,150,400,20,
+1359,VBT-A42,V-belt A42,Inventory Item,Ridgeline : Warehouse A,25,6.5,80,240,14,
+1361,VBT-A48,V-belt A48,Inventory Item,Ridgeline : Warehouse A,85,6.86,15,90,7,Summit MRO Supply
+1364,VBT-A55,V-belt A55,Inventory Item,Ridgeline : Warehouse A,51,6.92,25,90,12,
+1366,VBT-A60,V-belt A60,Inventory Item,Ridgeline : Warehouse A,492,7.2,80,300,8,
+1367,VBT-A64,V-belt A64,Inventory Item,Ridgeline : Warehouse A,1032,7.45,250,1000,10,Banyan Belts & Drives
+1368,VBT-A68,V-belt A68,Inventory Item,Ridgeline : Warehouse A,241,7.38,100,350,18,Banyan Belts & Drives
+1370,VBT-B40,V-belt B40,Inventory Item,Ridgeline : Warehouse A,144,8.23,40,200,7,Banyan Belts & Drives
+1373,VBT-B56,V-belt B56,Inventory Item,Ridgeline : Warehouse A,972,10.61,450,1500,11,Summit MRO Supply
+1375,VBT-B68,V-belt B68,Inventory Item,Ridgeline : Warehouse A,553,11.47,60,150,8,
+1377,VBT-SPA-1000,Wedge belt SPA 1000,Inventory Item,Ridgeline : Warehouse A,265,11.32,20,70,8,
+1379,VBT-SPA-1500,Wedge belt SPA 1500,Inventory Item,Ridgeline : Warehouse A,227,12.64,25,100,15,
+1380,VBT-SPA-1800,Wedge belt SPA 1800,Inventory Item,Ridgeline : Warehouse A,258,15.15,200,700,21,Banyan Belts & Drives
+1070,CBL-TIE-200,"Cable tie 200 mm, black",Inventory Item,Ridgeline : Warehouse A,2340,0.124,1500,4000,36,Harbor Industrial Supply
+1084,CON-40A,"Contactor 40 A, 230 V coil",Inventory Item,Ridgeline : Warehouse A,7,59.63,4,10,14,Meridian Electrical
+1111,FUS-16A,"HRC fuse 16 A, pack of 10",Inventory Item,Ridgeline : Warehouse A,36,6.86,25,70,37,Meridian Electrical
+1113,FUS-6A,"HRC fuse 6 A, pack of 10",Inventory Item,Ridgeline : Warehouse A,110,5.4,80,200,42,Meridian Electrical
+1202,LMP-22-G,Pilot lamp 22 mm green,Inventory Item,Ridgeline : Warehouse A,239,2.08,150,450,40,Pinecrest Tools
+1203,LMP-22-R,Pilot lamp 22 mm red,Inventory Item,Ridgeline : Warehouse A,37,2.37,30,80,31,Saffron Cables & Switchgear
+1212,MCB-C63,Miniature circuit breaker C63 3-pole,Inventory Item,Ridgeline : Warehouse A,153,29.52,10,40,39,
+1214,MTR-055KW,Motor 0.55 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse A,2,187.91,2,5,35,Meridian Electrical
+1218,MTR-220KW,Motor 2.2 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse A,24,315.88,15,35,27,Meridian Electrical
+1219,MTR-300KW,Motor 3.0 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse A,24,419.28,20,45,42,Eastwind Electric Motors
+1240,PB-22-G,Push button 22 mm green 1NO,Inventory Item,Ridgeline : Warehouse A,1147,2.85,100,450,15,
+1275,PRX-M12,Inductive proximity sensor M12 PNP,Inventory Item,Ridgeline : Warehouse A,48,30.33,30,80,36,Meridian Electrical
+1342,TB-2.5,DIN rail terminal block 2.5 sq mm,Inventory Item,Ridgeline : Warehouse A,286,0.483,250,600,25,Saffron Cables & Switchgear
+1344,TB-6,DIN rail terminal block 6 sq mm,Inventory Item,Ridgeline : Warehouse A,817,0.464,700,1500,41,Pinecrest Tools
+1383,VFD-1.5KW,Variable frequency drive 1.5 kW,Inventory Item,Ridgeline : Warehouse A,2,354.48,1,3,15,Meridian Electrical
+1000,ANC-M10,Wedge anchor M10 x 100 zinc,Inventory Item,Ridgeline : Warehouse A,501,1.51,400,1000,28,Ironvale Steel Ltd
+1001,ANC-M12,Wedge anchor M12 x 100 zinc,Inventory Item,Ridgeline : Warehouse A,317,1.9,150,400,28,Northfield Steel Supply
+1004,BLT-M12x40,Hex bolt M12x40 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,1580,0.21,1000,2600,30,Kestrel Fasteners Ltd
+1141,HX-M10-050,Hex bolt M10x50 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,3150,0.085,1500,4000,14,Kestrel Fasteners Ltd
+1143,HX-M10-070,Hex bolt M10x70 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,5031,0.282,2500,9000,24,Kestrel Fasteners Ltd
+1144,HX-M12-060,Hex bolt M12x60 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,1987,0.13,900,2500,13,Kestrel Fasteners Ltd
+1151,HX-M20-100,Hex bolt M20x100 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,1431,0.581,300,1500,14,Ironvale Steel Ltd
+1153,HX-M6-025,Hex bolt M6x25 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,4406,1.28,1000,6000,15,Kestrel Fasteners Ltd
+1156,HX-M8-030,Hex bolt M8x30 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,3509,0.158,600,4000,8,Northfield Steel Supply
+1157,HX-M8-040,Hex bolt M8x40 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,4839,0.133,300,5500,9,Northfield Steel Supply
+1158,HX-M8-050,Hex bolt M8x50 8.8 zinc,Inventory Item,Ridgeline : Warehouse A,8643,3.09,600,10000,7,Kestrel Fasteners Ltd
+1225,NUT-M10,Hex nut M10 class 8 zinc,Inventory Item,Ridgeline : Warehouse A,4028,0.116,400,5500,8,Kestrel Fasteners Ltd
+1226,NUT-M12,Hex nut M12 class 8 zinc,Inventory Item,Ridgeline : Warehouse A,8844,0.205,2000,10000,22,Kestrel Fasteners Ltd
+1227,NUT-M16,Hex nut M16 class 8 zinc,Inventory Item,Ridgeline : Warehouse A,79800,0.062,3500,15000,14,
+1228,NUT-M20,Hex nut M20 class 8 zinc,Inventory Item,Ridgeline : Warehouse A,5054,0.086,900,7000,22,Northfield Steel Supply
+1229,NUT-M6,Hex nut M6 class 8 zinc,Inventory Item,Ridgeline : Warehouse A,5715,0.18,1500,7000,28,Summit MRO Supply
+1294,SCR-M5-16,Socket cap screw M5x16 12.9,Inventory Item,Ridgeline : Warehouse A,4601,0.067,600,5500,10,Summit MRO Supply
+1295,SCR-M6-20,Socket cap screw M6x20 12.9,Inventory Item,Ridgeline : Warehouse A,4207,0.164,1500,5000,30,Kestrel Fasteners Ltd
+1296,SCR-M6-30,Socket cap screw M6x30 12.9,Inventory Item,Ridgeline : Warehouse A,5026,0.973,1500,5500,17,Kestrel Fasteners Ltd
+1297,SCR-M8-40,Socket cap screw M8x40 12.9,Inventory Item,Ridgeline : Warehouse A,2763,0.159,1500,4000,20,Northfield Steel Supply
+1339,STD-M20,Threaded stud bolt M20 x 1 m,Inventory Item,Ridgeline : Warehouse A,1145,7.42,600,1500,16,Ironvale Steel Ltd
+1389,WSH-M10,Flat washer M10 zinc,Inventory Item,Ridgeline : Warehouse A,2757,0.173,350,3500,10,Kestrel Fasteners Ltd
+1393,WSH-M8,Flat washer M8 zinc,Inventory Item,Ridgeline : Warehouse A,167833,0.041,15000,60000,10,
+1101,FLT-AIR-A10,Breather air filter A10,Inventory Item,Ridgeline : Warehouse A,142,7.91,70,200,35,Lakeview Filtration
+1106,FLT-HY40,Hydraulic filter element 40 micron,Inventory Item,Ridgeline : Warehouse A,165,9.53,30,200,14,Orion Hydraulics
+1107,FLT-OIL-100,Oil filter element 100 l/min,Inventory Item,Ridgeline : Warehouse A,427,13.0,50,150,22,
+1109,FLT-OIL-300,Oil filter element 300 l/min,Inventory Item,Ridgeline : Warehouse A,39,23.26,15,45,27,Lakeview Filtration
+1159,HYD-ACC-4L,Bladder accumulator 4 litre,Inventory Item,Ridgeline : Warehouse A,17,391.39,4,20,35,Orion Hydraulics
+1160,HYD-CYL-100,Hydraulic cylinder 100 bore x 300 stroke,Inventory Item,Ridgeline : Warehouse A,1,1144.94,1,3,25,Orion Hydraulics
+1161,HYD-CYL-40,Hydraulic cylinder 40 bore x 300 stroke,Inventory Item,Ridgeline : Warehouse A,63,612.08,20,90,19,Orion Hydraulics
+1167,HYD-FIT-0404,Hydraulic adapter JIC 04 x BSP 04,Inventory Item,Ridgeline : Warehouse A,327,3.6,60,400,16,Tarang Hose & Fittings
+1169,HYD-FIT-0608,Hydraulic adapter JIC 06 x BSP 08,Inventory Item,Ridgeline : Warehouse A,4457,3.76,350,5000,25,Harbor Industrial Supply
+1170,HYD-FIT-0810,Hydraulic adapter JIC 08 x BSP 10,Inventory Item,Ridgeline : Warehouse A,55,4.34,25,70,29,Orion Hydraulics
+1174,HYD-FIT-1216,Hydraulic adapter JIC 12 x BSP 16,Inventory Item,Ridgeline : Warehouse A,55,5.8,35,100,35,Orion Hydraulics
+1177,HYD-GAU-G34,Pressure gauge 0-250 bar G3/4,Inventory Item,Ridgeline : Warehouse A,310,14.58,10,80,26,
+1180,HYD-HOSE-16,"Hydraulic hose 16 mm 2SN, per m",Inventory Item,Ridgeline : Warehouse A,604,9.23,70,150,16,
+1181,HYD-HOSE-19,"Hydraulic hose 19 mm 2SN, per m",Inventory Item,Ridgeline : Warehouse A,26,9.33,20,55,32,Orion Hydraulics
+1183,HYD-OIL-46-20L,"Hydraulic oil ISO VG 46, 20 litre",Inventory Item,Ridgeline : Warehouse A,11,46.97,3,15,27,Marina Lubricants
+1186,HYD-PMP-G08,Hydraulic gear pump 8 cc/rev,Inventory Item,Ridgeline : Warehouse A,1,317.99,1,3,34,Orion Hydraulics
+1187,HYD-PMP-G16,Hydraulic gear pump 16 cc/rev,Inventory Item,Ridgeline : Warehouse A,95,426.61,20,150,25,Orion Hydraulics
+1188,HYD-PMP-G20,Hydraulic gear pump 20 cc/rev,Inventory Item,Ridgeline : Warehouse A,396,479.94,55,550,22,Orion Hydraulics
+1190,HYD-PMP-G32,Hydraulic gear pump 32 cc/rev,Inventory Item,Ridgeline : Warehouse A,22,721.54,5,25,24,Orion Hydraulics
+1192,HYD-QC-10,Hydraulic quick coupling 10 mm pair,Inventory Item,Ridgeline : Warehouse A,162,27.17,9,60,19,
+1193,HYD-QC-12,Hydraulic quick coupling 12 mm pair,Inventory Item,Ridgeline : Warehouse A,50,28.36,10,70,21,Orion Hydraulics
+1195,HYD-VLV-BV-25,Hydraulic valve BV-25,Inventory Item,Ridgeline : Warehouse A,43,99.17,25,70,29,Orion Hydraulics
+1196,HYD-VLV-CHK-10,Hydraulic valve CHK-10,Inventory Item,Ridgeline : Warehouse A,19,124.07,6,20,25,Orion Hydraulics
+1197,HYD-VLV-DCV-06,Hydraulic valve DCV-06,Inventory Item,Ridgeline : Warehouse A,2,113.82,1,2,18,Orion Hydraulics
+1200,HYD-VLV-RV-06,Hydraulic valve RV-06,Inventory Item,Ridgeline : Warehouse A,4,98.7,2,6,21,Orion Hydraulics
+1201,HYD-VLV-RV-10,Hydraulic valve RV-10,Inventory Item,Ridgeline : Warehouse A,91,112.03,35,100,32,Orion Hydraulics
+1074,CHN-08B,"Roller chain 08B-1, 5 m box",Inventory Item,Ridgeline : Warehouse A,40,16.15,30,80,30,Northfield Steel Supply
+1076,CHN-10B,"Roller chain 10B-1, 5 m box",Inventory Item,Ridgeline : Warehouse A,659,16.99,150,900,43,Vulcan Drives & Gears
+1077,CHN-10B-2,"Roller chain 10B-2, 5 m box",Inventory Item,Ridgeline : Warehouse A,10,47.09,4,10,33,Northfield Steel Supply
+1090,CPL-FLEX-45,Flexible jaw coupling 45 mm,Inventory Item,Ridgeline : Warehouse A,297,22.5,50,300,17,Shree Ganesh Engineering Works
+1095,CPL-L090,Jaw coupling L090 complete,Inventory Item,Ridgeline : Warehouse A,45,28.56,7,60,15,Vulcan Drives & Gears
+1099,CPL-L150,Jaw coupling L150 complete,Inventory Item,Ridgeline : Warehouse A,34,46.0,30,100,20,Shree Ganesh Engineering Works
+1115,GBX-050,"Worm gearbox size 50, ratio 20:1",Inventory Item,Ridgeline : Warehouse A,6,465.22,1,6,17,Northern Casting Works
+1119,GBX-110,"Worm gearbox size 110, ratio 50:1",Inventory Item,Ridgeline : Warehouse A,1,767.38,1,3,44,Northern Castings Pvt Ltd
+1120,GBX-130,"Worm gearbox size 130, ratio 30:1",Inventory Item,Ridgeline : Warehouse A,7,1011.09,1,10,14,Northern Casting Works
+1281,PUL-SPA-160,V-belt pulley SPA 160-2,Inventory Item,Ridgeline : Warehouse A,48,24.0,40,60,35,Northfield Steel Supply
+1321,SHC-40,"Shaft collar 40 mm, set screw",Inventory Item,Ridgeline : Warehouse A,898,7.82,30,300,42,
+1325,SPR-08B-19,"Sprocket 08B-1, 19 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse A,30,38.5,10,30,17,Northfield Steel Supply
+1335,SPR-10B-30,"Sprocket 10B-1, 30 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse A,214,63.09,40,250,36,Shree Ganesh Engineering Works
+1336,SPR-10B-38,"Sprocket 10B-1, 38 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse A,584,69.59,50,700,16,Ironvale Steel Ltd
+1345,TBK-1108,Taper bush 1108,Inventory Item,Ridgeline : Warehouse A,235,11.58,20,350,26,Northfield Steel Supply
+1348,TBK-2012,Taper bush 2012,Inventory Item,Ridgeline : Warehouse A,43,15.73,6,60,15,Shree Ganesh Engineering Works
+1242,PMP-BRG-50,Pump bearing housing kit 50 mm,Inventory Item,Ridgeline : Warehouse A,8,163.39,2,10,38,Indus Pump Works
+1249,PMP-CPLG-50,Pump coupling spider 50,Inventory Item,Ridgeline : Warehouse A,110,17.47,45,150,44,Indus Pump Works
+1252,PMP-DIA-50,Air-operated diaphragm pump 50 mm,Inventory Item,Ridgeline : Warehouse A,1,1123.23,1,3,42,Indus Pump Works
+1253,PMP-FTV-V40,Foot valve with strainer 40 mm,Inventory Item,Ridgeline : Warehouse A,10,59.17,4,10,58,Indus Pump Works
+1261,PMP-MSK-20,Mechanical seal kit 20 mm,Inventory Item,Ridgeline : Warehouse A,4,80.43,2,4,59,Indus Pump Works
+1265,PMP-MSK-45,Mechanical seal kit 45 mm,Inventory Item,Ridgeline : Warehouse A,24,128.45,9,30,44,Indus Pump Works
+1268,PMP-SHAFT-45,"Pump shaft 45 mm, stainless",Inventory Item,Ridgeline : Warehouse A,57,144.82,10,80,54,Indus Pump Works
+1271,PMP-SUB-5HP,Submersible dewatering pump 5 HP,Inventory Item,Ridgeline : Warehouse A,7,1320.06,1,8,38,Indus Pump Works
+1273,PMP-WR-65,Wear ring set 65 mm,Inventory Item,Ridgeline : Warehouse A,345,30.12,60,350,22,Indus Pump Works
+1274,PMP-WR-80,Wear ring set 80 mm,Inventory Item,Ridgeline : Warehouse A,40,27.83,4,40,21,Indus Pump Works
+1132,GSK-DN65,Gasket DN65 PN16 EPDM,Inventory Item,Ridgeline : Warehouse A,647,3.36,100,400,11,
+1133,GSK-DN80,Gasket DN80 PN16 EPDM,Inventory Item,Ridgeline : Warehouse A,3110,3.75,600,4500,16,Delta Seals & Gaskets
+1135,GSK-NBR-25,Gasket NBR 25 mm,Inventory Item,Ridgeline : Warehouse A,534,0.821,60,550,8,Delta Seals & Gaskets
+1136,GSK-NBR-32,Gasket NBR 32 mm,Inventory Item,Ridgeline : Warehouse A,2110,1.09,900,3000,12,Delta Seals & Gaskets
+1139,GSK-NBR-80,Gasket NBR 80 mm,Inventory Item,Ridgeline : Warehouse A,582,1.55,200,800,20,Delta Seals & Gaskets
+1233,ORG-NBR-40,O-ring NBR 40 x 3 mm,Inventory Item,Ridgeline : Warehouse A,3958,0.349,1000,5500,17,Delta Seals & Gaskets
+1236,ORG-NBR-80,O-ring NBR 80 x 3 mm,Inventory Item,Ridgeline : Warehouse A,3446,0.207,2000,5500,23,Kaveri Seals
+1299,SEAL-2540,Oil seal 25x40x7 NBR,Inventory Item,Ridgeline : Warehouse A,2946,1.5,250,600,27,
+1302,SEAL-3047,Oil seal 30x47x7 NBR,Inventory Item,Ridgeline : Warehouse A,1857,1.66,200,700,14,
+1304,SEAL-3550,Oil seal 35x50x7 NBR,Inventory Item,Ridgeline : Warehouse A,3400,2.71,450,3500,8,
+1305,SEAL-3552,Oil seal 35x52x7 NBR,Inventory Item,Ridgeline : Warehouse A,60,1.9,200,700,28,Delta Seals & Gaskets
+1306,SEAL-3855,Oil seal 38x55x8 NBR,Inventory Item,Ridgeline : Warehouse A,204,2.09,35,250,10,Summit MRO Supply
+1309,SEAL-5580,Oil seal 55x80x10 NBR,Inventory Item,Ridgeline : Warehouse A,1524,2.57,100,350,22,
+1311,SEAL-7090,Oil seal 70x90x10 NBR,Inventory Item,Ridgeline : Warehouse A,388,3.21,45,450,24,Delta Seals & Gaskets
+1314,SEAL-KIT-H40,Seal kit for hydraulic cylinder bore 40,Inventory Item,Ridgeline : Warehouse A,782,36.0,450,1500,20,Delta Seals & Gaskets
+1316,SEAL-KIT-H63,Seal kit for hydraulic cylinder bore 63,Inventory Item,Ridgeline : Warehouse A,143,41.4,10,35,19,
+1005,BRG-22208,Spherical roller bearing 22208 E,Inventory Item,Ridgeline : Warehouse B,19,166.4,4,25,21,Brightline Bearings
+1009,BRG-22212,Spherical roller bearing 22212 E,Inventory Item,Ridgeline : Warehouse B,128,220.44,60,150,23,Polaris Bearings GmbH
+1016,BRG-22219,Spherical roller bearing 22219 E,Inventory Item,Ridgeline : Warehouse B,2,322.1,2,6,20,Brightline Bearings
+1018,BRG-30204,Taper roller bearing 30204,Inventory Item,Ridgeline : Warehouse B,18,19.07,8,25,22,Polaris Bearings GmbH
+1019,BRG-30205,Taper roller bearing 30205,Inventory Item,Ridgeline : Warehouse B,26,20.83,9,40,26,Brightline Bearings
+1023,BRG-30210,Taper roller bearing 30210,Inventory Item,Ridgeline : Warehouse B,40,35.49,35,90,35,Brightline Bearings
+1024,BRG-30211,Taper roller bearing 30211,Inventory Item,Ridgeline : Warehouse B,15,35.96,4,20,27,Brightline Bearings
+1025,BRG-30212,Taper roller bearing 30212,Inventory Item,Ridgeline : Warehouse B,40,38.38,3,30,15,
+1026,BRG-6000-2RS,Deep groove ball bearing 6000 2RS,Inventory Item,Ridgeline : Warehouse B,548,1.46,150,600,23,Brightline Bearings
+1031,BRG-6005-ZZ,Deep groove ball bearing 6005 ZZ,Inventory Item,Ridgeline : Warehouse B,293,3.27,35,400,22,
+1032,BRG-6006-2RS,Deep groove ball bearing 6006 2RS,Inventory Item,Ridgeline : Warehouse B,2887,3.85,700,4500,30,Harbor Industrial Supply
+1036,BRG-6011-ZZ,Deep groove ball bearing 6011 ZZ,Inventory Item,Ridgeline : Warehouse B,465,5.96,100,600,26,Harbor Industrial Supply
+1039,BRG-6204,Ball bearing 6204-2RS,Inventory Item,Ridgeline : Warehouse B,40,3.8,150,600,21,Brightline Bearings
+1040,BRG-6205,Ball bearing 6205-2RS,Inventory Item,Ridgeline : Warehouse B,721,4.3,250,700,31,Brightline Bearings
+1055,BRG-6308-2RS,Deep groove ball bearing 6308 2RS,Inventory Item,Ridgeline : Warehouse B,369,11.77,150,550,28,Brightline Bearings
+1205,LUB-EP2-05,"EP2 lithium grease, 5 kg tub",Inventory Item,Ridgeline : Warehouse B,77,18.52,30,90,32,Marina Lubricants
+1208,LUB-HT-18,"High-temperature bearing grease, 18 kg pail",Inventory Item,Ridgeline : Warehouse B,8,96.45,4,10,27,Brightline Bearings
+1286,PVB-10PJ-1200,Poly-V belt 10PJ 1200,Inventory Item,Ridgeline : Warehouse B,94,13.78,9,70,17,
+1351,TBT-HTD-1200-8M,Timing belt HTD 1200-8M-30,Inventory Item,Ridgeline : Warehouse B,11,26.0,4,15,8,
+1360,VBT-A45,V-belt A45,Inventory Item,Ridgeline : Warehouse B,93,5.85,20,100,8,
+1362,VBT-A51,V-belt A51,Inventory Item,Ridgeline : Warehouse B,112,6.0,40,150,10,
+1363,VBT-A53,V-belt A53,Inventory Item,Ridgeline : Warehouse B,680,6.56,500,1500,16,Banyan Belts & Drives
+1369,VBT-B35,V-belt B35,Inventory Item,Ridgeline : Warehouse B,42,8.71,30,70,15,
+1372,VBT-B50,V-belt B50,Inventory Item,Ridgeline : Warehouse B,355,10.29,300,700,20,Summit MRO Supply
+1374,VBT-B62,V-belt B62,Inventory Item,Ridgeline : Warehouse B,401,9.46,90,200,12,
+1378,VBT-SPA-1250,Wedge belt SPA 1250,Inventory Item,Ridgeline : Warehouse B,46,11.54,15,55,12,
+1069,CBL-4.0SQ,"Control cable 4.0 sq mm 4-core, per m",Inventory Item,Ridgeline : Warehouse B,100,2.79,100,250,22,Meridian Electrical
+1071,CBL-TIE-300,"Cable tie 300 x 4.8 mm, black",Inventory Item,Ridgeline : Warehouse B,2871,0.118,2500,8000,41,Pinecrest Tools
+1072,CBL-TIE-450,"Cable tie 450 mm, black",Inventory Item,Ridgeline : Warehouse B,1981,0.179,1000,3000,14,Saffron Cables & Switchgear
+1087,CON-9A,"Contactor 9 A, 230 V coil",Inventory Item,Ridgeline : Warehouse B,17,22.4,10,25,37,Meridian Electrical
+1112,FUS-2A,"HRC fuse 2 A, pack of 10",Inventory Item,Ridgeline : Warehouse B,1172,4.81,800,1500,29,Saffron Cables & Switchgear
+1204,LMP-22-Y,Pilot lamp 22 mm amber,Inventory Item,Ridgeline : Warehouse B,863,2.27,150,1000,15,Pinecrest Tools
+1210,MCB-C20,Miniature circuit breaker C20 3-pole,Inventory Item,Ridgeline : Warehouse B,14,16.41,6,15,43,Meridian Electrical
+1215,MTR-075KW,Motor 0.75 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse B,96,219.35,80,110,35,Meridian Electrical
+1217,MTR-150KW,Motor 1.5 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse B,31,274.19,25,80,23,Meridian Electrical
+1221,MTR-400KW,Motor 4.0 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse B,21,499.2,2,8,26,
+1223,MTR-5.5KW-IE2,Motor 5.5 kW IE2 (old efficiency class),Inventory Item,Ridgeline : Warehouse B,10,495.23,2,7,40,
+1239,PB-22-B,Push button 22 mm black 1NO,Inventory Item,Ridgeline : Warehouse B,552,3.36,80,400,23,
+1277,PRX-M30,Inductive proximity sensor M30 PNP,Inventory Item,Ridgeline : Warehouse B,31,38.63,15,50,25,Meridian Electrical
+1343,TB-4,DIN rail terminal block 4 sq mm,Inventory Item,Ridgeline : Warehouse B,342,0.46,200,400,45,Pinecrest Tools
+1384,VFD-2.2KW,Variable frequency drive 2.2 kW,Inventory Item,Ridgeline : Warehouse B,12,557.5,4,15,20,Meridian Electrical
+1386,VFD-5.5KW,Variable frequency drive 5.5 kW,Inventory Item,Ridgeline : Warehouse B,12,803.81,5,15,33,Eastwind Electric Motors
+1003,ANC-M8,Wedge anchor M8 x 100 zinc,Inventory Item,Ridgeline : Warehouse B,10060,2.29,1500,10000,24,Granite Fastening Systems
+1110,FST-M12-80,Hex bolt M12x80 8.8 HDG,Inventory Item,Ridgeline : Warehouse B,1070,0.36,500,1500,19,Kestrel Fasteners Ltd
+1140,HX-M10-025,Hex bolt M10x25 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,11321,0.153,2000,4500,28,
+1145,HX-M12-070,Hex bolt M12x70 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,21277,0.266,1500,10000,20,
+1147,HX-M16-080,Hex bolt M16x80 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,4321,1.28,1000,5000,19,Kestrel Fasteners Ltd
+1149,HX-M20-060,Hex bolt M20x60 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,2052,0.363,250,3000,13,Harbor Industrial Supply
+1150,HX-M20-080,Hex bolt M20x80 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,540,0.458,200,600,21,Northfield Steel Supply
+1152,HX-M6-016,Hex bolt M6x16 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,3493,0.213,700,4500,10,Northfield Steel Supply
+1154,HX-M6-030,Hex bolt M6x30 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,2966,0.106,2000,6000,23,Harbor Industrial Supply
+1155,HX-M6-040,Hex bolt M6x40 8.8 zinc,Inventory Item,Ridgeline : Warehouse B,3226,0.416,600,4000,15,Kestrel Fasteners Ltd
+1337,STD-M12,Threaded stud bolt M12 x 1 m,Inventory Item,Ridgeline : Warehouse B,1110,5.05,550,1500,13,Northfield Steel Supply
+1338,STD-M16,Threaded stud bolt M16 x 1 m,Inventory Item,Ridgeline : Warehouse B,130,6.07,80,200,28,Northfield Steel Supply
+1340,SWS-M10,Spring washer M10 zinc,Inventory Item,Ridgeline : Warehouse B,2684,0.207,400,3500,7,Northfield Steel Supply
+1341,SWS-M12,Spring washer M12 zinc,Inventory Item,Ridgeline : Warehouse B,3303,0.102,1500,5000,29,Northfield Steel Supply
+1391,WSH-M16,Flat washer M16 zinc,Inventory Item,Ridgeline : Warehouse B,61399,0.081,4500,30000,30,
+1392,WSH-M6,Flat washer M6 zinc,Inventory Item,Ridgeline : Warehouse B,88838,0.033,10000,35000,23,
+1103,FLT-HY03,Hydraulic filter element 3 micron,Inventory Item,Ridgeline : Warehouse B,541,6.91,70,550,15,Orion Hydraulics
+1104,FLT-HY10,Hydraulic filter element 10 micron,Inventory Item,Ridgeline : Warehouse B,67,8.4,50,150,21,Orion Hydraulics
+1105,FLT-HY25,Hydraulic filter element 25 micron,Inventory Item,Ridgeline : Warehouse B,34,8.14,25,80,33,Orion Hydraulics
+1108,FLT-OIL-200,Oil filter element 200 l/min,Inventory Item,Ridgeline : Warehouse B,223,18.5,35,350,22,Lakeview Filtration
+1163,HYD-CYL-63,Hydraulic cylinder 63/36 x 300 stroke,Inventory Item,Ridgeline : Warehouse B,18,845.0,8,25,28,Orion Hydraulics
+1171,HYD-FIT-0812,Hydraulic adapter JIC 08 x BSP 12,Inventory Item,Ridgeline : Warehouse B,72,3.1,60,300,21,Orion Hydraulics
+1173,HYD-FIT-1012,Hydraulic adapter JIC 10 x BSP 12,Inventory Item,Ridgeline : Warehouse B,63,5.64,25,70,21,Orion Hydraulics
+1179,HYD-HOSE-12,"Hydraulic hose 12 mm 2SN, per m",Inventory Item,Ridgeline : Warehouse B,1636,6.8,900,2500,20,Tarang Hose & Fittings
+1189,HYD-PMP-G25,Hydraulic gear pump 25 cc/rev,Inventory Item,Ridgeline : Warehouse B,2,526.75,1,3,31,Orion Hydraulics
+1191,HYD-QC-06,Hydraulic quick coupling 6 mm pair,Inventory Item,Ridgeline : Warehouse B,123,25.57,20,55,34,
+1194,HYD-VLV-BV-12,Hydraulic valve BV-12,Inventory Item,Ridgeline : Warehouse B,22,103.78,4,20,19,Orion Hydraulics
+1199,HYD-VLV-FCV-06,Hydraulic valve FCV-06,Inventory Item,Ridgeline : Warehouse B,5,113.13,2,6,17,Orion Hydraulics
+1073,CHN-06B,"Roller chain 06B-1, 5 m box",Inventory Item,Ridgeline : Warehouse B,261,11.5,70,400,19,Northfield Steel Supply
+1078,CHN-12B,"Roller chain 12B-1, 5 m box",Inventory Item,Ridgeline : Warehouse B,8,23.71,5,15,22,Northfield Steel Supply
+1080,CHN-20B,"Roller chain 20B-1, 5 m box",Inventory Item,Ridgeline : Warehouse B,38,38.07,7,30,26,
+1088,CPL-FLEX-28,Flexible jaw coupling 28 mm,Inventory Item,Ridgeline : Warehouse B,409,19.55,100,600,45,Shree Ganesh Engineering Works
+1089,CPL-FLEX-38,Flexible jaw coupling 38 mm,Inventory Item,Ridgeline : Warehouse B,45,25.01,15,50,26,Vulcan Drives & Gears
+1091,CPL-FLEX-55,Flexible jaw coupling 55 mm,Inventory Item,Ridgeline : Warehouse B,108,31.94,20,150,28,Vulcan Drives & Gears
+1092,CPL-FLEX-65,Flexible jaw coupling 65 mm,Inventory Item,Ridgeline : Warehouse B,48,30.81,8,60,20,Shree Ganesh Engineering Works
+1093,CPL-L050,Jaw coupling L050 complete,Inventory Item,Ridgeline : Warehouse B,161,17.98,30,100,19,
+1094,CPL-L070,Jaw coupling L070 complete,Inventory Item,Ridgeline : Warehouse B,290,23.36,55,400,20,Shree Ganesh Engineering Works
+1097,CPL-L110,Jaw coupling L110 complete,Inventory Item,Ridgeline : Warehouse B,167,35.13,15,250,15,Vulcan Drives & Gears
+1100,CPL-L190,Jaw coupling L190 complete,Inventory Item,Ridgeline : Warehouse B,177,51.24,35,250,32,Shree Ganesh Engineering Works
+1114,GBX-040,"Worm gearbox size 40, ratio 15:1",Inventory Item,Ridgeline : Warehouse B,167,334.78,20,250,16,Vulcan Drives & Gears
+1118,GBX-090,"Worm gearbox size 90, ratio 40:1",Inventory Item,Ridgeline : Warehouse B,42,664.81,9,55,34,Vulcan Drives & Gears
+1121,GBX-150,"Worm gearbox size 150, ratio 40:1",Inventory Item,Ridgeline : Warehouse B,21,1062.48,4,10,36,
+1279,PUL-SPA-125,V-belt pulley SPA 125-2,Inventory Item,Ridgeline : Warehouse B,2641,25.76,550,3500,26,Northfield Steel Supply
+1280,PUL-SPA-140,V-belt pulley SPA 140-2,Inventory Item,Ridgeline : Warehouse B,201,24.02,35,250,26,Northern Casting Works
+1285,PUL-SPB-250,V-belt pulley SPB 250-3,Inventory Item,Ridgeline : Warehouse B,94,51.62,15,150,14,Northfield Steel Supply
+1319,SHC-30,"Shaft collar 30 mm, set screw",Inventory Item,Ridgeline : Warehouse B,470,6.09,50,350,24,
+1322,SHC-50,"Shaft collar 50 mm, set screw",Inventory Item,Ridgeline : Warehouse B,301,9.22,25,400,28,Shree Ganesh Engineering Works
+1323,SPR-08B-13,"Sprocket 08B-1, 13 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,34,34.32,4,15,19,
+1324,SPR-08B-15,"Sprocket 08B-1, 15 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,140,32.9,20,150,30,Northfield Steel Supply
+1326,SPR-08B-21,"Sprocket 08B-1, 21 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,359,43.79,200,500,45,Northfield Steel Supply
+1327,SPR-08B-23,"Sprocket 08B-1, 23 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,175,44.42,15,200,17,Northfield Steel Supply
+1328,SPR-08B-25,"Sprocket 08B-1, 25 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,77,42.87,9,90,25,Shree Ganesh Engineering Works
+1329,SPR-08B-30,"Sprocket 08B-1, 30 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,32,52.62,15,45,18,Northfield Steel Supply
+1331,SPR-10B-15,"Sprocket 10B-1, 15 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,20,43.52,3,30,29,Ironvale Steel Ltd
+1332,SPR-10B-17,"Sprocket 10B-1, 17 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,1387,49.93,250,1500,14,Ironvale Steel Ltd
+1333,SPR-10B-21,"Sprocket 10B-1, 21 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse B,14,54.6,9,20,32,Northfield Steel Supply
+1346,TBK-1210,Taper bush 1210,Inventory Item,Ridgeline : Warehouse B,179,11.07,150,400,37,Northfield Steel Supply
+1347,TBK-1610,Taper bush 1610,Inventory Item,Ridgeline : Warehouse B,202,14.39,25,150,37,
+1243,PMP-CENT-100,"Centrifugal pump 100 mm, cast iron",Inventory Item,Ridgeline : Warehouse B,16,2175.18,6,20,50,Indus Pump Works
+1244,PMP-CENT-25,"Centrifugal pump 25 mm, cast iron",Inventory Item,Ridgeline : Warehouse B,6,949.59,1,8,28,Indus Pump Works
+1245,PMP-CENT-32,"Centrifugal pump 32 mm, cast iron",Inventory Item,Ridgeline : Warehouse B,4,1483.0,2,6,31,Indus Pump Works
+1247,PMP-CENT-80,"Centrifugal pump 80 mm, cast iron",Inventory Item,Ridgeline : Warehouse B,38,2171.87,10,45,53,Indus Pump Works
+1251,PMP-DIA-40,Air-operated diaphragm pump 40 mm,Inventory Item,Ridgeline : Warehouse B,87,1190.56,20,90,55,Indus Pump Works
+1257,PMP-IMP-50,"Pump impeller 50 mm, bronze",Inventory Item,Ridgeline : Warehouse B,12,114.31,6,20,57,Northern Castings Pvt Ltd
+1258,PMP-IMP-65,"Pump impeller 65 mm, bronze",Inventory Item,Ridgeline : Warehouse B,30,131.75,7,20,23,
+1259,PMP-IMP-80,"Pump impeller 80 mm, bronze",Inventory Item,Ridgeline : Warehouse B,109,142.0,35,150,58,Northern Casting Works
+1262,PMP-MSK-30,Mechanical seal kit 30 mm,Inventory Item,Ridgeline : Warehouse B,17,93.87,3,25,27,Indus Pump Works
+1263,PMP-MSK-35,Mechanical seal kit 35 mm,Inventory Item,Ridgeline : Warehouse B,29,118.77,5,35,51,Indus Pump Works
+1123,GSK-DN125,Gasket DN125 PN16 EPDM,Inventory Item,Ridgeline : Warehouse B,47,5.87,35,70,19,Delta Seals & Gaskets
+1124,GSK-DN15,Gasket DN15 PN16 EPDM,Inventory Item,Ridgeline : Warehouse B,496,1.39,90,600,21,Delta Seals & Gaskets
+1125,GSK-DN150,Gasket DN150 PN16 EPDM,Inventory Item,Ridgeline : Warehouse B,109,6.41,20,100,10,Delta Seals & Gaskets
+1126,GSK-DN20,Gasket DN20 PN16 EPDM,Inventory Item,Ridgeline : Warehouse B,347,1.6,150,500,9,Delta Seals & Gaskets
+1128,GSK-DN25,Gasket DN25 PN16 EPDM,Inventory Item,Ridgeline : Warehouse B,114,1.8,100,200,23,Delta Seals & Gaskets
+1131,GSK-DN50,Gasket DN50 PN16 EPDM,Inventory Item,Ridgeline : Warehouse B,350,2.95,250,1010,28,Delta Seals & Gaskets
+1137,GSK-NBR-50,Gasket NBR 50 mm,Inventory Item,Ridgeline : Warehouse B,1022,1.15,100,1500,10,Delta Seals & Gaskets
+1138,GSK-NBR-65,Gasket NBR 65 mm,Inventory Item,Ridgeline : Warehouse B,153,1.36,80,200,28,Delta Seals & Gaskets
+1234,ORG-NBR-50,O-ring NBR 50 x 3 mm,Inventory Item,Ridgeline : Warehouse B,4554,0.143,800,4500,27,Kaveri Seals
+1235,ORG-NBR-60,O-ring NBR 60 x 3 mm,Inventory Item,Ridgeline : Warehouse B,1464,0.172,1000,3500,23,Delta Seals & Gaskets
+1237,ORG-VIT-20,O-ring Viton 20 x 3 mm,Inventory Item,Ridgeline : Warehouse B,3328,0.61,450,2500,20,
+1238,ORG-VIT-40,O-ring Viton 40 x 3 mm,Inventory Item,Ridgeline : Warehouse B,500,0.874,150,600,21,Delta Seals & Gaskets
+1301,SEAL-2847,Oil seal 28x47x7 NBR,Inventory Item,Ridgeline : Warehouse B,1422,1.56,200,900,23,
+1303,SEAL-3252,Oil seal 32x52x7 NBR,Inventory Item,Ridgeline : Warehouse B,140,1.67,40,150,13,Delta Seals & Gaskets
+1307,SEAL-4062,Oil seal 40x62x8 NBR,Inventory Item,Ridgeline : Warehouse B,1740,2.1,350,1000,23,
+1308,SEAL-5072,Oil seal 50x72x8 NBR,Inventory Item,Ridgeline : Warehouse B,2858,7.21,1000,3500,14,Summit MRO Supply
+1310,SEAL-6085,Oil seal 60x85x10 NBR,Inventory Item,Ridgeline : Warehouse B,3752,6.26,1000,5000,12,Kaveri Seals
+1312,SEAL-7595,Oil seal 75x95x10 NBR,Inventory Item,Ridgeline : Warehouse B,1545,3.06,600,2000,22,Kaveri Seals
+1317,SEAL-KIT-H80,Seal kit for hydraulic cylinder bore 80,Inventory Item,Ridgeline : Warehouse B,292,53.96,70,300,11,Kaveri Seals
+1387,VRG-30,V-ring seal VA 30,Inventory Item,Ridgeline : Warehouse B,692,1.61,100,1000,10,Delta Seals & Gaskets
+1007,BRG-22210,Spherical roller bearing 22210 E,Inventory Item,Ridgeline : Warehouse C,12,202.53,1,15,22,Brightline Bearings
+1017,BRG-22220,Spherical roller bearing 22220 E,Inventory Item,Ridgeline : Warehouse C,24,379.9,2,10,33,Brightline Bearings
+1029,BRG-6003-ZZ,Deep groove ball bearing 6003 ZZ,Inventory Item,Ridgeline : Warehouse C,311,2.52,15,400,15,Brightline Bearings
+1033,BRG-6007-ZZ,Deep groove ball bearing 6007 ZZ,Inventory Item,Ridgeline : Warehouse C,441,3.7,45,600,33,Brightline Bearings
+1041,BRG-6206-2RS,Deep groove ball bearing 6206 2RS,Inventory Item,Ridgeline : Warehouse C,153,5.28,15,200,35,Brightline Bearings
+1043,BRG-6208-2RS,Deep groove ball bearing 6208 2RS,Inventory Item,Ridgeline : Warehouse C,236,6.99,20,350,25,Brightline Bearings
+1044,BRG-6209-ZZ,Deep groove ball bearing 6209 ZZ,Inventory Item,Ridgeline : Warehouse C,163,6.76,9,150,14,Brightline Bearings
+1048,BRG-6300-2RS,Deep groove ball bearing 6300 2RS,Inventory Item,Ridgeline : Warehouse C,438,4.4,30,700,19,Summit MRO Supply
+1052,BRG-6305-ZZ,Deep groove ball bearing 6305 ZZ,Inventory Item,Ridgeline : Warehouse C,522,8.79,55,550,33,Brightline Bearings
+1054,BRG-6307-ZZ,Deep groove ball bearing 6307 ZZ,Inventory Item,Ridgeline : Warehouse C,335,10.15,70,200,26,
+1059,BRG-6311-ZZ,Deep groove ball bearing 6311 ZZ,Inventory Item,Ridgeline : Warehouse C,146,14.97,15,200,20,Brightline Bearings
+1061,BRG-UCP205,Pillow block bearing unit UCP205,Inventory Item,Ridgeline : Warehouse C,139,23.71,6,200,15,Harbor Industrial Supply
+1353,TBT-HTD-600-8M,Timing belt HTD 600-8M-30,Inventory Item,Ridgeline : Warehouse C,40,21.73,3,50,9,
+1356,VBT-A33,V-belt A33,Inventory Item,Ridgeline : Warehouse C,322,5.67,70,200,7,
+1365,VBT-A57,V-belt A57,Inventory Item,Ridgeline : Warehouse C,444,6.6,50,200,8,
+1371,VBT-B45,V-belt B45,Inventory Item,Ridgeline : Warehouse C,283,9.31,70,200,13,
+1376,VBT-B90,V-belt B90,Inventory Item,Ridgeline : Warehouse C,4214,11.54,200,5500,10,Banyan Belts & Drives
+1381,VBT-SPB-1800,Wedge belt SPB 1800,Inventory Item,Ridgeline : Warehouse C,1383,20.18,150,1500,7,Banyan Belts & Drives
+1067,CBL-1.5SQ,"Control cable 1.5 sq mm 4-core, per m",Inventory Item,Ridgeline : Warehouse C,3915,1.64,900,3000,38,
+1068,CBL-2.5SQ,"Control cable 2.5 sq mm 4-core, per m",Inventory Item,Ridgeline : Warehouse C,311,2.1,35,350,39,Meridian Electrical
+1081,CON-12A,"Contactor 12 A, 230 V coil",Inventory Item,Ridgeline : Warehouse C,32,25.48,15,45,41,Meridian Electrical
+1082,CON-18A,"Contactor 18 A, 230 V coil",Inventory Item,Ridgeline : Warehouse C,32,35.1,5,35,30,Harbor Industrial Supply
+1083,CON-32A,"Contactor 32 A, 230 V coil",Inventory Item,Ridgeline : Warehouse C,28,45.43,6,35,25,Meridian Electrical
+1085,CON-65A,"Contactor 65 A, 230 V coil",Inventory Item,Ridgeline : Warehouse C,1347,91.79,90,2000,16,Meridian Electrical
+1086,CON-95A,"Contactor 95 A, 230 V coil",Inventory Item,Ridgeline : Warehouse C,287,126.2,60,300,43,Harbor Industrial Supply
+1209,MCB-C16,Miniature circuit breaker C16 3-pole,Inventory Item,Ridgeline : Warehouse C,96,15.07,8,70,14,
+1211,MCB-C6,Miniature circuit breaker C6 3-pole,Inventory Item,Ridgeline : Warehouse C,90,10.96,15,90,43,Meridian Electrical
+1213,MTR-037KW,Motor 0.37 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse C,2,167.0,1,3,39,Meridian Electrical
+1216,MTR-110KW,Motor 1.1 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse C,6,195.32,1,5,34,
+1220,MTR-3KW-IE1,Motor 3 kW IE1 (old efficiency class),Inventory Item,Ridgeline : Warehouse C,5,374.01,1,6,22,Meridian Electrical
+1222,MTR-5.5KW-IE1,Motor 5.5 kW IE1 (old efficiency class),Inventory Item,Ridgeline : Warehouse C,30,620.0,5,15,36,
+1224,MTR-750KW,Motor 7.5 kW IE3 4-pole B3,Inventory Item,Ridgeline : Warehouse C,5,968.33,1,3,14,
+1276,PRX-M18,Inductive proximity sensor M18 PNP,Inventory Item,Ridgeline : Warehouse C,7,30.68,3,10,31,Meridian Electrical
+1290,RLY-14P,"Control relay 14P, 24 V DC",Inventory Item,Ridgeline : Warehouse C,198,6.67,20,200,21,Meridian Electrical
+1291,RLY-8P,"Control relay 8P, 24 V DC",Inventory Item,Ridgeline : Warehouse C,100,6.2,20,100,42,Meridian Electrical
+1382,VFD-0.75KW,Variable frequency drive 0.75 kW,Inventory Item,Ridgeline : Warehouse C,18,271.67,4,15,15,
+1384,VFD-2.2KW,Variable frequency drive 2.2 kW,Inventory Item,Ridgeline : Warehouse C,16,557.5,1,8,20,Meridian Electrical
+1385,VFD-4.0KW,Variable frequency drive 4.0 kW,Inventory Item,Ridgeline : Warehouse C,4,575.24,1,2,42,
+1002,ANC-M16,Wedge anchor M16 x 100 zinc,Inventory Item,Ridgeline : Warehouse C,1277,2.51,100,2000,30,Ironvale Steel Ltd
+1142,HX-M10-060,Hex bolt M10x60 8.8 zinc,Inventory Item,Ridgeline : Warehouse C,20566,0.181,1500,20000,21,Granite Fastening Systems
+1146,HX-M16-050,Hex bolt M16x50 8.8 zinc,Inventory Item,Ridgeline : Warehouse C,3422,0.293,150,4500,18,Ironvale Steel Ltd
+1148,HX-M16-100,Hex bolt M16x100 8.8 zinc,Inventory Item,Ridgeline : Warehouse C,3301,0.42,700,2500,19,
+1292,SCR-M10-30,Socket cap screw M10x30 12.9,Inventory Item,Ridgeline : Warehouse C,23048,0.153,2500,30000,25,Northfield Steel Supply
+1293,SCR-M12-40,Socket cap screw M12x40 12.9,Inventory Item,Ridgeline : Warehouse C,11428,0.228,800,15000,22,Northfield Steel Supply
+1390,WSH-M12,Flat washer M12 zinc,Inventory Item,Ridgeline : Warehouse C,11683,0.063,300,15000,9,Northfield Steel Supply
+1102,FLT-AIR-A40,Breather air filter A40,Inventory Item,Ridgeline : Warehouse C,319,13.16,30,400,23,Lakeview Filtration
+1162,HYD-CYL-50,Hydraulic cylinder 50 bore x 300 stroke,Inventory Item,Ridgeline : Warehouse C,6,766.39,1,5,30,
+1163,HYD-CYL-63,Hydraulic cylinder 63/36 x 300 stroke,Inventory Item,Ridgeline : Warehouse C,12,845.0,1,8,28,Orion Hydraulics
+1164,HYD-CYL-80,Hydraulic cylinder 80 bore x 300 stroke,Inventory Item,Ridgeline : Warehouse C,8,950.96,1,7,30,
+1165,HYD-FER-06,"Hose ferrule 2SN 6 mm, pack of 10",Inventory Item,Ridgeline : Warehouse C,224,7.05,20,250,25,Orion Hydraulics
+1166,HYD-FER-10,"Hose ferrule 2SN 10 mm, pack of 10",Inventory Item,Ridgeline : Warehouse C,119,9.55,8,150,25,Orion Hydraulics
+1168,HYD-FIT-0406,Hydraulic adapter JIC 04 x BSP 06,Inventory Item,Ridgeline : Warehouse C,447,3.73,30,550,15,Orion Hydraulics
+1172,HYD-FIT-1010,Hydraulic adapter JIC 10 x BSP 10,Inventory Item,Ridgeline : Warehouse C,204,5.69,20,250,24,Tarang Hose & Fittings
+1175,HYD-FIT-1616,Hydraulic adapter JIC 16 x BSP 16,Inventory Item,Ridgeline : Warehouse C,502,7.53,50,700,31,Orion Hydraulics
+1176,HYD-GAU-G12,Pressure gauge 0-250 bar G1/2,Inventory Item,Ridgeline : Warehouse C,870,13.38,60,1000,21,Pinecrest Tools
+1178,HYD-HOSE-06,"Hydraulic hose 6 mm 2SN, per m",Inventory Item,Ridgeline : Warehouse C,513,5.35,60,700,35,Orion Hydraulics
+1182,HYD-HOSE-25,"Hydraulic hose 25 mm 2SN, per m",Inventory Item,Ridgeline : Warehouse C,118,13.23,7,150,15,Orion Hydraulics
+1184,HYD-OIL-68-20L,"Hydraulic oil ISO VG 68, 20 litre",Inventory Item,Ridgeline : Warehouse C,72,48.59,6,50,25,
+1185,HYD-PMP-G05,Hydraulic gear pump 5 cc/rev,Inventory Item,Ridgeline : Warehouse C,5,286.29,1,5,19,Orion Hydraulics
+1198,HYD-VLV-DCV-10,Hydraulic valve DCV-10,Inventory Item,Ridgeline : Warehouse C,6,116.34,1,7,35,Orion Hydraulics
+1075,CHN-08B-2,"Roller chain 08B-2, 5 m box",Inventory Item,Ridgeline : Warehouse C,249,41.21,15,45,22,
+1079,CHN-16B,"Roller chain 16B-1, 5 m box",Inventory Item,Ridgeline : Warehouse C,38,28.67,4,35,33,
+1096,CPL-L100,Jaw coupling L100 complete,Inventory Item,Ridgeline : Warehouse C,35,28.0,30,55,21,Northfield Steel Supply
+1098,CPL-L125,Jaw coupling L125 complete,Inventory Item,Ridgeline : Warehouse C,58,37.36,4,55,30,
+1099,CPL-L150,Jaw coupling L150 complete,Inventory Item,Ridgeline : Warehouse C,140,46.0,9,60,20,Shree Ganesh Engineering Works
+1116,GBX-063,"Worm gearbox size 63, ratio 25:1",Inventory Item,Ridgeline : Warehouse C,15,524.11,4,10,42,
+1117,GBX-075,"Worm gearbox size 75, ratio 30:1",Inventory Item,Ridgeline : Warehouse C,6,573.81,1,8,44,Vulcan Drives & Gears
+1122,GBX-200,"Worm gearbox size 200, ratio 20:1",Inventory Item,Ridgeline : Warehouse C,22,1450.0,1,8,44,
+1278,PUL-SPA-100,V-belt pulley SPA 100-2,Inventory Item,Ridgeline : Warehouse C,94,22.86,25,55,22,
+1282,PUL-SPA-180,V-belt pulley SPA 180-2,Inventory Item,Ridgeline : Warehouse C,249,29.69,20,55,17,
+1283,PUL-SPB-160,V-belt pulley SPB 160-3,Inventory Item,Ridgeline : Warehouse C,184,43.22,7,45,25,
+1284,PUL-SPB-200,V-belt pulley SPB 200-3,Inventory Item,Ridgeline : Warehouse C,264,45.24,6,35,25,
+1318,SHC-25,"Shaft collar 25 mm, set screw",Inventory Item,Ridgeline : Warehouse C,388,5.69,25,400,21,Shree Ganesh Engineering Works
+1320,SHC-35,"Shaft collar 35 mm, set screw",Inventory Item,Ridgeline : Warehouse C,296,7.08,30,350,40,Shree Ganesh Engineering Works
+1325,SPR-08B-19,"Sprocket 08B-1, 19 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse C,60,38.5,10,20,17,Northfield Steel Supply
+1330,SPR-08B-38,"Sprocket 08B-1, 38 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse C,23,57.66,2,20,35,
+1334,SPR-10B-25,"Sprocket 10B-1, 25 teeth, pilot bore",Inventory Item,Ridgeline : Warehouse C,21,60.05,2,30,34,Shree Ganesh Engineering Works
+1349,TBK-2517,Taper bush 2517,Inventory Item,Ridgeline : Warehouse C,166,18.41,8,200,21,Northfield Steel Supply
+1241,PMP-BRG-32,Pump bearing housing kit 32 mm,Inventory Item,Ridgeline : Warehouse C,71,122.21,5,20,23,
+1245,PMP-CENT-32,"Centrifugal pump 32 mm, cast iron",Inventory Item,Ridgeline : Warehouse C,9,1483.0,1,5,31,Indus Pump Works
+1246,PMP-CENT-50,"Centrifugal pump 50 mm, cast iron",Inventory Item,Ridgeline : Warehouse C,14,1650.0,3,7,41,
+1248,PMP-CPLG-32,Pump coupling spider 32,Inventory Item,Ridgeline : Warehouse C,67,15.51,7,70,47,Northern Castings Pvt Ltd
+1250,PMP-DIA-25,Air-operated diaphragm pump 25 mm,Inventory Item,Ridgeline : Warehouse C,6,905.04,1,8,60,Indus Pump Works
+1254,PMP-GLD-40,Gland packing set 40 mm,Inventory Item,Ridgeline : Warehouse C,237,24.27,15,100,29,
+1255,PMP-IMP-125,"Pump impeller 125 mm, bronze",Inventory Item,Ridgeline : Warehouse C,9,185.24,2,6,52,
+1256,PMP-IMP-150,"Pump impeller 150 mm, bronze",Inventory Item,Ridgeline : Warehouse C,21,226.75,2,30,26,Indus Pump Works
+1260,PMP-MSK-16,Mechanical seal kit 16 mm,Inventory Item,Ridgeline : Warehouse C,27,69.58,3,40,32,Indus Pump Works
+1264,PMP-MSK-40,Mechanical seal kit 40 mm,Inventory Item,Ridgeline : Warehouse C,27,114.59,3,30,45,Indus Pump Works
+1266,PMP-SHAFT-25,"Pump shaft 25 mm, stainless",Inventory Item,Ridgeline : Warehouse C,22,126.75,2,25,27,Indus Pump Works
+1267,PMP-SHAFT-35,"Pump shaft 35 mm, stainless",Inventory Item,Ridgeline : Warehouse C,52,137.11,4,25,25,
+1269,PMP-SUB-2HP,Submersible dewatering pump 2 HP,Inventory Item,Ridgeline : Warehouse C,5,923.71,1,7,54,Indus Pump Works
+1270,PMP-SUB-3HP,Submersible dewatering pump 3 HP,Inventory Item,Ridgeline : Warehouse C,7,1068.56,1,2,21,
+1272,PMP-WR-40,Wear ring set 40 mm,Inventory Item,Ridgeline : Warehouse C,96,25.64,15,45,57,
+1127,GSK-DN200,Gasket DN200 PN16 EPDM,Inventory Item,Ridgeline : Warehouse C,91,8.22,5,90,18,Delta Seals & Gaskets
+1129,GSK-DN32,Gasket DN32 PN16 EPDM,Inventory Item,Ridgeline : Warehouse C,8069,2.22,500,10000,28,Delta Seals & Gaskets
+1130,GSK-DN40,Gasket DN40 PN16 EPDM,Inventory Item,Ridgeline : Warehouse C,658,2.64,80,900,26,Delta Seals & Gaskets
+1134,GSK-NBR-100,Gasket NBR 100 mm,Inventory Item,Ridgeline : Warehouse C,2118,1.64,250,1500,21,
+1230,ORG-NBR-10,O-ring NBR 10 x 3 mm,Inventory Item,Ridgeline : Warehouse C,23736,0.188,1500,30000,15,Delta Seals & Gaskets
+1231,ORG-NBR-20,O-ring NBR 20 x 3 mm,Inventory Item,Ridgeline : Warehouse C,7008,0.087,600,10000,20,Delta Seals & Gaskets
+1232,ORG-NBR-30,O-ring NBR 30 x 3 mm,Inventory Item,Ridgeline : Warehouse C,19788,0.157,1500,20000,17,Delta Seals & Gaskets
+1298,SEAL-2240,Oil seal 22x40x7 NBR,Inventory Item,Ridgeline : Warehouse C,789,1.49,60,800,23,
+1300,SEAL-2547,Oil seal 25x47x7 NBR,Inventory Item,Ridgeline : Warehouse C,761,1.62,60,700,13,
+1313,SEAL-90110,Oil seal 90x110x12 NBR,Inventory Item,Ridgeline : Warehouse C,870,3.39,60,1000,24,
+1315,SEAL-KIT-H50,Seal kit for hydraulic cylinder bore 50,Inventory Item,Ridgeline : Warehouse C,93,39.3,25,55,22,
+1388,VRG-60,V-ring seal VA 60,Inventory Item,Ridgeline : Warehouse C,425,2.04,15,550,11,Delta Seals & Gaskets

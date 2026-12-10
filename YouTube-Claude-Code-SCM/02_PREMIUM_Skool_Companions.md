@@ -4,7 +4,9 @@ Every free YouTube video `F-xx` in [01_FREE_YouTube_Use_Cases.md](01_FREE_YouTub
 
 **The promise to members:** YouTube shows you how it works. Inside the community you get it **done, automated, adapted to your ERP, and built with help.**
 
-**Release rule:** a P-xx lesson is published in Skool **before** its F-xx video goes public. Then every YouTube CTA leads to something that's already there.
+**Release rule:** a P-xx lesson is published in Skool **before** its F-xx video goes public. All 26 videos launch together, so every P-xx lesson must be live before launch day. Then every YouTube CTA leads to something that's already there.
+
+**Weekly lives (9 PM IST):** Tuesday is the **free community live**, open to everyone: questions, help when you're stuck, and talking with other members. Saturday is the **live build session**, where we build things live together. There are no release weeks: the "Live" line in each lesson below is a Saturday build idea, and the order is chosen later.
 
 ---
 
@@ -18,7 +20,7 @@ Every free YouTube video `F-xx` in [01_FREE_YouTube_Use_Cases.md](01_FREE_YouTub
 | **5-Day Challenge** (existing shell) | S1 | — | Premium |
 | **Advanced AI Automations for Supply Chain** (existing shell) | S2 + S3 | — | Premium |
 | **Build an AI Supply Chain Control Tower** (existing shell) | S4 | — | Premium |
-| **Monthly Live: AI Agent Builds** (existing shell) | Friday live recordings (S5) | — | Premium |
+| **Monthly Live: AI Agent Builds** (existing shell) | Saturday live build recordings, plus Tuesday community live recordings (S5) | — | Premium |
 
 The 4 existing VIP shells get filled by the flagship systems below, so the roadmap post becomes true over time.
 
@@ -32,14 +34,14 @@ The 4 existing VIP shells get filled by the flagship systems below, so the roadm
 | 5 | **Adapt it to your ERP:** where the same data comes from in SAP, Oracle, NetSuite, Dynamics and Excel | Text table |
 | 6 | **When it breaks:** edge cases and fixes | Text |
 | 7 | **Your task:** build it on your own data, post a screenshot in the community | Call to action |
-| 8 | **Live help:** "Stuck? Bring it to Friday's Learning Day (9 PM IST)" | Link to the calendar |
+| 8 | **Live help:** "Stuck? Bring it to Tuesday's community live (9 PM IST)" | Link to the calendar |
 
 ### 1.3 What premium always adds (the 5 layers)
 1. **Ready-to-use files:** download, change one setting, run.
 2. **Automation:** runs daily or weekly by itself, emails results.
 3. **ERP adaptation:** the same workflow on SAP, Oracle, NetSuite, Dynamics, Odoo or Excel.
 4. **Depth:** more scenarios, edge cases, approval steps, making it reliable.
-5. **People:** Friday live help, feedback on your build, a community of peers.
+5. **People:** Tuesday community live for help, Saturday live builds, feedback on your build, a community of peers.
 
 ---
 
@@ -93,7 +95,7 @@ agentic-scm-kit/
   .claude/skills/            ← Skills (supplier-followup, s-and-op-pack, …)
   scripts/                   ← low_stock.py, weekly_report.py, …
   templates/                 ← Excel/HTML report templates in Agentic SCM style
-  data/                      ← Acme sample data
+  data/                      ← Ridgeline sample data
   schedule/                  ← Task Scheduler XML + cron examples
   .env.example               ← where API keys go
 ```
@@ -110,7 +112,7 @@ agentic-scm-kit/
 - **ERP adaptation:** where to save ERP exports so every command finds them.
 - **When it breaks:** login loops, blocked installs, file path issues on OneDrive.
 - **Your task:** post "✅ setup done + your ERP" in the community.
-- **Live:** Week 1 Friday, setup clinic.
+- **Live:** Saturday build idea (no fixed week), setup clinic.
 
 ### P02 · The Reusable Data Cleaner
 - **Extends:** F02 (clean messy inventory file)
@@ -120,7 +122,7 @@ agentic-scm-kit/
 - **ERP adaptation:** typical dirty fields per ERP export (units, leading zeros in SAP material numbers, NetSuite internal IDs).
 - **When it breaks:** huge files, merged cells, multiple header rows.
 - **Your task:** run it on a real export; post your before/after quality score.
-- **Live:** Week 1 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P03 · CLAUDE.md Template Library by Role
 - **Extends:** F03 (CLAUDE.md)
@@ -130,7 +132,7 @@ agentic-scm-kit/
 - **ERP adaptation:** ERP-specific vocabulary sections (SAP: plant, storage location, material; NetSuite: location, item).
 - **When it breaks:** contradictory rules, files getting too long.
 - **Your task:** share your (anonymised) rules section.
-- **Live:** Week 4 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P04 · Automatic Daily Low-Stock Email (Multi-Warehouse)
 - **Extends:** F04 (low-stock alert)
@@ -140,7 +142,7 @@ agentic-scm-kit/
 - **ERP adaptation:** stock + min/max sources per ERP (Part 2.1), SAP first; a live version on the SAP sandbox and in Dynamics 365.
 - **When it breaks:** zero-usage items, new items without history, negative stock.
 - **Your task:** get your first morning email; post a screenshot (numbers blurred).
-- **Live:** Week 1 Friday, built live.
+- **Live:** Saturday build idea (no fixed week), built live.
 
 ### P05 · Monthly ABC-XYZ with Service Levels per Class
 - **Extends:** F05 (ABC analysis)
@@ -150,7 +152,7 @@ agentic-scm-kit/
 - **ERP adaptation:** where to find consumption value; writing classes back (SAP ABC indicator in the material master; Dynamics/NetSuite item fields; Odoo/ERPNext tags).
 - **When it breaks:** new products, returns, one-off big orders.
 - **Your task:** post your ABC split (counts only).
-- **Live:** Week 2 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P06 · Quarterly Excess & Obsolete Review Pack
 - **Extends:** F06 (dead/slow stock)
@@ -160,7 +162,7 @@ agentic-scm-kit/
 - **ERP adaptation:** last movement date sources (SAP MB5M-style aging / MB51; NetSuite item aging saved search).
 - **When it breaks:** seasonal items flagged wrongly, consignment stock.
 - **Your task:** post your dead stock value as a % of total.
-- **Live:** Week 2 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P07 · Auto-Refreshing Team Dashboard
 - **Extends:** F07 (inventory dashboard)
@@ -170,7 +172,7 @@ agentic-scm-kit/
 - **ERP adaptation:** swapping the data source from Excel to ERP API.
 - **When it breaks:** large data, browser limits, sharing restrictions.
 - **Your task:** post a screenshot of your dashboard.
-- **Live:** Week 2 Friday, built live.
+- **Live:** Saturday build idea (no fixed week), built live.
 
 ### P08 · Safety Stock per Class + ERP Write-Back File
 - **Extends:** F08 (reorder point & safety stock)
@@ -180,7 +182,7 @@ agentic-scm-kit/
 - **ERP adaptation:** where reorder point, safety stock and max live (SAP MRP views; Oracle item planning attributes; Dynamics reordering policy; NetSuite item reorder fields; Odoo/ERPNext reordering rules).
 - **When it breaks:** intermittent demand, very long lead times.
 - **Your task:** post how much stock value your new parameters change.
-- **Live:** Week 5 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P09 · RFQ Pack + Weighted Supplier Scoring + Negotiation Brief
 - **Extends:** F09 (compare quotes)
@@ -190,7 +192,7 @@ agentic-scm-kit/
 - **ERP adaptation:** creating the winning PO/contract in the ERP.
 - **When it breaks:** different units or currencies, missing fields in quotes.
 - **Your task:** run it on a real RFQ.
-- **Live:** Week 3 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P10 · Monthly Supplier Scorecards Sent to Suppliers
 - **Extends:** F10 (supplier scorecard)
@@ -200,7 +202,7 @@ agentic-scm-kit/
 - **ERP adaptation:** PO and receipt history sources (Part 2.1).
 - **When it breaks:** partial deliveries, changed promise dates.
 - **Your task:** post your top supplier's OTIF.
-- **Live:** Week 4 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P11 · PO Approval Workflow + Creating POs in Your ERP
 - **Extends:** F11 (draft POs)
@@ -210,7 +212,7 @@ agentic-scm-kit/
 - **ERP adaptation:** PO creation options (SAP: upload file or purchase order API via IT; Oracle: FBDI/REST via IT; Dynamics: API; NetSuite: CSV import; Odoo/ERPNext: API).
 - **When it breaks:** price changes, blocked suppliers, budget limits.
 - **Your task:** approve your first auto-drafted PO.
-- **Live:** Week 3 Friday, built live.
+- **Live:** Saturday build idea (no fixed week), built live.
 
 ### P12 · Auto-Chasing with an Escalation Sequence
 - **Extends:** F12 (supplier follow-ups)
@@ -220,7 +222,7 @@ agentic-scm-kit/
 - **ERP adaptation:** where promised dates live; updating confirmed dates.
 - **When it breaks:** partial shipments, wrong contacts.
 - **Your task:** post how many hours of chasing this saved you.
-- **Live:** Week 3 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P13 · Quarterly Spend Review Deck + Negotiation Targets
 - **Extends:** F13 (spend analysis)
@@ -230,7 +232,7 @@ agentic-scm-kit/
 - **ERP adaptation:** spend data sources; category mapping when the ERP lacks categories.
 - **When it breaks:** currencies, credit notes, unclassified spend.
 - **Your task:** post your top savings opportunity (no names).
-- **Live:** Week 4 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P14 · Forecast Method Comparison + Forecast-to-Purchase Plan
 - **Extends:** F14 (demand forecast)
@@ -240,7 +242,7 @@ agentic-scm-kit/
 - **ERP adaptation:** loading forecasts into the ERP (SAP planned independent requirements via upload; Oracle/Dynamics demand forecast import; Odoo/ERPNext forecast).
 - **When it breaks:** new products, promotions, short history.
 - **Your task:** post your forecast accuracy (WAPE).
-- **Live:** Week 5 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P15 · Weekly Anomaly Alert + Forecast Overrides
 - **Extends:** F15 (demand anomalies)
@@ -250,7 +252,7 @@ agentic-scm-kit/
 - **ERP adaptation:** sales data refresh per ERP.
 - **When it breaks:** holidays, data gaps.
 - **Your task:** share one anomaly you caught.
-- **Live:** Week 5 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P16 · Branded S&OP PowerPoint + Monthly Commentary
 - **Extends:** F16 (S&OP pack)
@@ -260,7 +262,7 @@ agentic-scm-kit/
 - **ERP adaptation:** pulling all inputs automatically.
 - **When it breaks:** missing inputs, late data.
 - **Your task:** use it in your next S&OP.
-- **Live:** Week 7 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P17 · Daily Delay Email + Customer Notifications
 - **Extends:** F17 (late shipments)
@@ -270,7 +272,7 @@ agentic-scm-kit/
 - **ERP adaptation:** shipment data from TMS, carrier portals or ERP delivery documents.
 - **When it breaks:** missing ETAs, split shipments.
 - **Your task:** post your carriers' on-time %.
-- **Live:** Week 6 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P18 · Carrier Tender Pack + Monthly Freight Review
 - **Extends:** F18 (freight cost)
@@ -280,7 +282,7 @@ agentic-scm-kit/
 - **ERP adaptation:** freight cost data sources (invoices, TMS).
 - **When it breaks:** accessorial charges, fuel surcharges.
 - **Your task:** post your most expensive lane (no names).
-- **Live:** Week 6 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P19 · Ongoing Master Data Quality Check + ERP Import File
 - **Extends:** F19 (supplier master data)
@@ -290,7 +292,7 @@ agentic-scm-kit/
 - **ERP adaptation:** mass update options per ERP.
 - **When it breaks:** legitimate similar names, group companies.
 - **Your task:** post your duplicate count before and after.
-- **Live:** Week 6 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P20 · The Self-Running Monday Report
 - **Extends:** F20 (weekly report)
@@ -300,7 +302,7 @@ agentic-scm-kit/
 - **ERP adaptation:** automatic data pull per ERP.
 - **When it breaks:** missing files, laptop asleep (how to run it on an always-on machine).
 - **Your task:** post "my Monday report arrived by itself" ✅.
-- **Live:** Week 7 Friday, built live.
+- **Live:** Saturday build idea (no fixed week), built live.
 
 ### P21 · Your ERP, Connected Properly
 - **Extends:** F21 (Claude Code + SAP sandbox) → leads into the main course (which is built on Odoo; add a SAP module to it later)
@@ -310,7 +312,7 @@ agentic-scm-kit/
 - **ERP adaptation:** API options and what to ask IT for each ERP.
 - **When it breaks:** auth errors, rate limits, field names.
 - **Your task:** connect to your test or demo system.
-- **Live:** Week 8 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P22 · Always-On ERP Assistant for Your Team
 - **Extends:** F22 (talk to your ERP)
@@ -320,7 +322,7 @@ agentic-scm-kit/
 - **ERP adaptation:** per-ERP helper functions.
 - **When it breaks:** vague questions, permissions.
 - **Your task:** post the best question your team asked it.
-- **Live:** Week 8 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P23 · Invoice Disputes + ERP Posting File
 - **Extends:** F23 (three-way match)
@@ -330,7 +332,7 @@ agentic-scm-kit/
 - **ERP adaptation:** invoice verification flows (SAP MIRO context; NetSuite vendor bills).
 - **When it breaks:** scanned PDFs, multi-PO invoices.
 - **Your task:** post how many mismatches you caught.
-- **Live:** Week 8 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P24 · The Agentic SCM Command Pack
 - **Extends:** F24 (slash commands & Skills)
@@ -340,7 +342,7 @@ agentic-scm-kit/
 - **ERP adaptation:** command variants per ERP.
 - **When it breaks:** conflicting commands, version updates.
 - **Your task:** post your own custom command.
-- **Live:** Week 7 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
 ### P25 · Dynamics 365: Live API Connection, PO Creation + a Scheduled Stock Check
 - **Extends:** F25 (Claude Code + Dynamics 365 Business Central)
@@ -350,17 +352,17 @@ agentic-scm-kit/
 - **ERP adaptation:** differences between Business Central and Dynamics 365 Finance & Supply Chain (F&SCM uses different entities: what to ask IT for).
 - **When it breaks:** API permissions, company IDs, trial expiry.
 - **Your task:** post your first "below reorder point" result.
-- **Live:** Week 9 Friday.
+- **Live:** Saturday build idea (no fixed week).
 
-### P26 · Your ERP Practice Lab (ERPNext + Odoo)
-- **Extends:** F26 (open-source ERPs)
-- **Extended build:** a full practice lab with the Acme data loaded into ERPNext and Odoo, so members can practise every lesson safely before touching their company's system.
-- **Downloads:** Docker setup files, Acme data import files for both ERPs, a reset script.
+### P26 · Your ERP Practice Lab (ERPNext)
+- **Extends:** F26 (ERPNext on your laptop)
+- **Extended build:** a full practice lab with the Ridgeline data loaded into ERPNext, so members can practise every lesson safely before touching their company's system. ERPNext only (the main course goes deep on Odoo).
+- **Downloads:** ERPNext setup notes (frappe_docker, pinned version), `.wslconfig` example for 8 GB and 16 GB laptops, Ridgeline data import files per ERPNext doctype, a loader, a reset script, `/labcheck`.
 - **Automation:** one command to rebuild the lab.
-- **ERP adaptation:** how practice-lab skills map to SAP/Oracle/Dynamics at work.
-- **When it breaks:** Docker on Windows, ports, memory.
+- **ERP adaptation:** how practice-lab skills map to SAP/Oracle/Dynamics/NetSuite at work.
+- **When it breaks:** Docker on Windows, ports, memory on 8 GB laptops; fallback: ERPNext's free trial on Frappe Cloud (free trial only).
 - **Your task:** post a screenshot of your running lab.
-- **Live:** Week 9 Friday.
+- **Live:** Tuesday 9 PM IST members' live for Docker/lab help; Saturday 9 PM IST live build idea: the P04 → P11 → P12 chain against the ERPNext lab.
 
 ---
 
@@ -387,11 +389,11 @@ agentic-scm-kit/
 - **Fills:** the existing "Build an AI Supply Chain Control Tower" shell
 - **Built from:** everything + P21/P22 (SAP APIs) and P25 (Dynamics); runs on the P26 practice lab for members without API access
 - **Outcome:** one live view of stock, suppliers, shipments and alerts, with an assistant you can question; daily briefing email.
-- **Format:** an 8-part build (matching the shell's 8 modules), one part per Friday live over 2 months.
+- **Format:** an 8-part build (matching the shell's 8 modules), one part per Saturday live build over 2 months.
 
 ### S5 · Monthly Live Builds library
 - **Fills:** the "Monthly Live: AI Agent Builds" shell
-- **Contents:** every Friday Learning Day recording, titled by what was built, with files attached.
+- **Contents:** every Saturday live build recording, titled by what was built, with files attached, plus the Tuesday community live recordings.
 
 ---
 
@@ -399,8 +401,8 @@ agentic-scm-kit/
 | Every month | Count |
 |---|---|
 | New premium companion lessons (with files) | ~12 |
-| Friday live builds (recorded into S5) | 4 |
-| Monday discussions | 4 |
+| Saturday live builds (recorded into S5) | 4 |
+| Tuesday community lives | 4 |
 | Flagship progress (S1 cohort or S4 parts) | 1 cohort + 4 parts |
 | Command pack update | 1 |
 
@@ -416,4 +418,4 @@ Post this as the monthly "What's new" update on the 1st of each month. It remind
 5. ☐ "When it breaks" section written from real test failures
 6. ☐ Lesson published in the right Skool module **before** the F-xx goes public
 7. ☐ The member task post is ready to publish on release day
-8. ☐ Friday live plan updated if this week's theme is involved
+8. ☐ Saturday live build idea added to the build ideas list

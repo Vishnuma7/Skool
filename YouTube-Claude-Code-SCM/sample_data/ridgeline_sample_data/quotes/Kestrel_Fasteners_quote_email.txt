@@ -1,0 +1,33 @@
+From: Mark Ellison <m.ellison@kestrelfasteners.example>
+To: purchasing@ridgeline-demo.com
+Date: Wed, 25 Nov 2026 16:42:10 +0530
+Subject: RE: RFQ-RIS-2611-07 - 12 items
+
+Hi team,
+
+Thanks for the RFQ. Please find our best prices below for the quantities you asked for.
+
+  HX-M10-050   Hex bolt M10x50 8.8 zinc           qty  3,000  USD 0.074/pc     MOQ 5,000
+  HX-M12-060   Hex bolt M12x60 8.8 zinc           qty  2,000  USD 0.118/pc     MOQ 2,500
+  WSH-M10      Flat washer M10 zinc               qty 20,000  USD 0.041/pc     MOQ 10,000
+  NUT-M10      Hex nut M10 class 8 zinc           qty 20,000  USD 0.036/pc     MOQ 10,000
+  SCR-M6-20    Socket cap screw M6x20 12.9        qty  5,000  USD 0.061/pc     MOQ 2,000
+  BRG-6204     Ball bearing 6204-2RS              qty  5,000  USD 3.31/pc      MOQ 500
+  BRG-6205     Ball bearing 6205-2RS              qty    100  USD 4.82/pc      MOQ 100
+  GSK-DN50     Gasket DN50 PN16 EPDM              qty  3,000  USD 2.78/pc      MOQ 500
+  ORG-NBR-40   O-ring NBR 40 x 3 mm               qty  5,000  USD 0.125/pc     MOQ 2,000
+  CBL-TIE-300  Cable tie 300 x 4.8 mm, black      qty 10,000  USD 0.066/pc     MOQ 5,000
+  CHN-08B      Roller chain 08B-1, 5 m box        qty    600  USD 16.90/pc     MOQ 50
+  PUL-SPA-160  V-belt pulley SPA 160-2            qty    200  USD 25.40/pc     MOQ 20
+
+Delivery: approx. 3 weeks from PO.
+Payment: 30 days net from invoice.
+Prices in USD, ex-works Bengaluru, valid till end of December. Please note our MOQs - on the
+M10 hex bolts we can only run 5,000 pcs minimum.
+
+Total for your quantities: USD 44,180.00
+
+Best regards,
+Mark Ellison
+Key Accounts, Kestrel Fasteners Ltd
+Unit 7, Hosur Road, Bommasandra, Bengaluru

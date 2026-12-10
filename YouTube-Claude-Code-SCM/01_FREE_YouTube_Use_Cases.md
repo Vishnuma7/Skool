@@ -13,10 +13,12 @@
 |---|---|
 | Length | 8–12 min (F01 setup: max 10 min) |
 | Resolution | 1920×1080, 30 fps; screen zoomed to 125–150% so text is readable on mobile |
-| Voice | **Adithyan's own recorded voice** (default: ₹0, most trust); real face for intro and outro. Fish Audio clone only as a backup if recording becomes a bottleneck |
+| Voice | **Fish Audio clone of Adithyan's own voice** for all narration (decided 9 Dec 2026); real face (webcam) for intro and outro |
+| Screen recording | Real time, on the real system, driven to feel human: typed character by character, real loading, natural mouse movement, small natural mistakes kept. Normal playback speed; long waits cut to a few seconds with a "sped up" label |
 | Captions | Burned-in key phrases (Remotion) and an uploaded SRT file |
-| Publishing | Mon / Wed / Fri at 7:30 PM IST (9 AM New York, 2 PM London) |
-| Colours | Cream `#FDFBF8`, orange `#E8622C`, ink `#141414`, soft orange `#FDE7DC` |
+| Publishing | **All 26 published at once** as one playlist, in the order in 1.10 |
+| Live sessions | **Tuesday 9 PM IST:** free community live, open to everyone (questions, help, engagement) · **Saturday 9 PM IST:** live build session, members only |
+| Colours | Cream `#FDFBF8`, orange `#E8622C`, ink `#141414`, soft orange `#FDE7DC` (full palette: bright orange `#EE5F24`, peach `#F7B08C`, muted text `#6E6863`, border `#F0D9CC`, cards `#FFFFFF`; CTA gradient `#EE7440` → `#D9521E`; success `#2E9E5B` on `#E7F5EC`, alert `#C23B12` on `#FDE3DA`). Headlines Playfair Display 800, body Inter |
 
 ### 1.2 Video structure (every video follows this)
 | # | Part | Who | Time |
@@ -27,10 +29,10 @@
 | 4 | **What you need:** tools and sample file (link in description) | Screen + voice | 1:30–2:00 |
 | 5 | **The build:** the exact prompts typed into Claude Code, step by step | Screen + voice | 2:00–9:00 |
 | 6 | **Result + "use it Monday morning"** | Screen + voice | 9:00–9:40 |
-| 7 | **Outro + CTA:** premium upgrade, Friday live, next video | Face | 9:40–10:10 |
+| 7 | **Outro + CTA:** premium upgrade, Saturday live builds, next video | Face | 9:40–10:10 |
 
 ### 1.3 Standard outro script (adapt the bracketed part)
-> "That's a working [result] you can use today. If you want the [premium extra, from the P-xx line], plus the templates and versions for SAP, Oracle and NetSuite, that's inside Agentic SCM, link below. And every Friday at 9 PM India time we build things like this live, together. See you in the next one, where we [next video teaser]."
+> Outro shape (v3, wording varies per video): one-line result · one-line premium extra (from the P-xx line) · "inside Agentic SCM, link in the description, 7-day free trial" · live mention (odd videos: free community live, Tuesday at 9 PM IST; even videos: members build live, Saturday at 9 PM IST) · "Next: [Fn+1 teaser]". The intro never repeats the hook. Full text: Agentic_SCM_OnCamera_Intros_Outros_v3.docx.
 
 ### 1.4 Standard intro script (record 10 variations in one batch)
 > "Hi, I'm Adithyan. I build AI agents for supply chain teams, no coding needed. In this video, [one-line promise]. Let's go."
@@ -53,7 +55,7 @@ https://www.skool.com/agentic-scm-6915/about
 🌐 https://agenticscm.org
 
 Requirements: Claude Code needs a paid Claude plan (Pro or above) or API credits.
-Sample data is fictional ("Acme Parts Co.").
+Sample data is fictional ("Ridgeline Industrial Supply").
 
 #ClaudeCode #SupplyChain #AIAgents
 ```
@@ -63,7 +65,7 @@ Sample data is fictional ("Acme Parts Co.").
 |---|---|
 | Category | Education |
 | Audience | Not made for kids |
-| Altered or synthetic content | **No** when you record your own voice. **Yes** only if the cloned voice is used |
+| Altered or synthetic content | **Yes** (the narration is a Fish Audio clone of Adithyan's voice) |
 | Language | English; upload English SRT |
 | Default tags (+ the video's own tags) | claude code, claude ai, supply chain, ai agents, supply chain ai, no code ai, ai for supply chain, agentic scm |
 | End screen | Next video (from the entry) + Subscribe + playlist |
@@ -73,7 +75,7 @@ Sample data is fictional ("Acme Parts Co.").
 ### 1.7 Thumbnail standard
 Cream background, one big orange keyword, max 4 words, Adithyan's face (cutout) on the right, a small "Claude Code" chip at the top left. Built from the Remotion still template.
 
-### 1.8 Sample dataset: "Acme Parts Co." (fictional industrial parts distributor)
+### 1.8 Sample dataset: "Ridgeline Industrial Supply" (fictional industrial parts distributor)
 Generated once and reused in every video. Shared as a public download (zip).
 
 | File | Columns | Size |
@@ -89,7 +91,7 @@ Generated once and reused in every video. Shared as a public download (zip).
 | `suppliers_messy.csv` | the 25 suppliers typed 60 different ways (case, abbreviations, typos, extra spaces) | 60 rows |
 | `inventory_last_week.xlsx` | same layout as inventory.xlsx, one week earlier (for week-over-week comparisons) | 400 SKUs |
 | `item_master_messy.xlsx` | duplicate SKUs, mixed units, typos, missing fields | 600 rows |
-| `erp_exports/` | **The same Acme data laid out like real ERP exports:** SAP (MB52 stock, ME2N POs), Oracle (OTBI-style inventory/PO reports), Dynamics 365 (Excel export), NetSuite (Saved Search CSV) | 1 set per ERP |
+| `erp_exports/` | **The same Ridgeline data laid out like real ERP exports:** SAP (MB52 stock, ME2N POs), Oracle (OTBI-style inventory/PO reports), Dynamics 365 (Excel export), NetSuite (Saved Search CSV) | 1 set per ERP |
 
 **ERP priority across all videos:** SAP → Oracle → Dynamics 365 → NetSuite → open-source (Odoo/ERPNext). Excel works for everyone. When a video shows "export from your ERP", it shows the **SAP layout first**, then mentions the others.
 
@@ -106,20 +108,10 @@ The data has deliberate stories so the videos have something to discover: 3 SKUs
 | Logistics | F17–F19 |
 | Reporting & ERP | F20–F26 (ERP order: SAP F21–F22 → Dynamics F25 → open source F26) |
 
-### 1.10 Release order (3 per week, 9 weeks)
-| Week | Theme | Mon | Wed | Fri (+ live that evening) |
-|---|---|---|---|---|
-| 1 | Start + first win | F01 | F04 | F02 |
-| 2 | Inventory | F05 | F06 | F07 |
-| 3 | Procurement I | F09 | F11 | F12 |
-| 4 | Procurement II | F10 | F13 | F03 |
-| 5 | Planning | F08 | F14 | F15 |
-| 6 | Logistics | F17 | F18 | F19 |
-| 7 | Reporting | F16 | F20 | F24 |
-| 8 | ERP I: SAP | F23 | F21 | F22 |
-| 9 | ERP II | F25 | F26 | Recap / best-of (re-edit of top 3) |
+### 1.10 Playlist order (all 26 published at once)
+The master playlist runs **F01 → F26 in number order**. The numbers already follow the topics (getting started, inventory, procurement, planning, logistics, reporting and ERP), and every outro teases the next number, with its end screen pointing to it (fixed 9 Dec 2026; before that the teasers followed the old 9-week release plan).
 
-The Friday live each week builds the **premium version** of that week's theme.
+The Saturday live builds (members-only, 9 PM IST) build the **premium versions** of these themes, in an order chosen later. Help and questions go to the free Tuesday community live (9 PM IST, open to everyone).
 
 ---
 
@@ -138,7 +130,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Needs:** Claude Pro (or above), a Windows or Mac laptop, the sample data zip.
 - **Build steps:**
   1. Install Claude Code using the official installer from claude.ai/code (on Windows, install Git for Windows first if the installer asks for it). **Check the current command on the day of recording.**
-  2. Create the folder `acme-supply-chain`, put the sample data in it, open a terminal there, and type `claude`.
+  2. Create the folder `ridgeline-supply-chain`, put the sample data in it, open a terminal there, and type `claude`.
   3. Log in with the Claude account.
   4. First prompt: `Look at inventory.xlsx and tell me in plain English what's in this file.`
   5. Second prompt: `Which 10 items have the lowest stock compared to their daily usage?`
@@ -147,7 +139,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Set up Claude Code for supply chain work in 10 minutes, no coding needed. By the end, Claude reads your inventory file and answers real questions about it."
 - **Tags:** claude code setup, claude code tutorial, claude code for beginners, install claude code
 - **Premium:** P01, setup troubleshooting + the "Supply Chain Starter Kit" folder
-- **End screen:** F04
+- **End screen:** F02
 - **LinkedIn clip:** step 5, Claude listing the 10 riskiest items.
 
 ---
@@ -168,7 +160,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Clean a messy item master (duplicates, mixed units, typos) with Claude Code in minutes, with a full change log so you can trust every fix."
 - **Tags:** data cleaning ai, clean excel with ai, master data cleansing, inventory data quality
 - **Premium:** P02, a reusable "data cleaner" for any export + validation rules
-- **End screen:** F05
+- **End screen:** F03
 - **LinkedIn clip:** the before/after scroll.
 
 ---
@@ -182,14 +174,14 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Needs:** the project folder from F01.
 - **Build steps:**
   1. Run `/init` and explain what CLAUDE.md is.
-  2. `Interview me with 10 questions about my company's supply chain, then write a CLAUDE.md from my answers.` (Answer as Acme.)
+  2. `Interview me with 10 questions about my company's supply chain, then write a CLAUDE.md from my answers.` (Answer as Ridgeline.)
   3. Add rules: "Always show money in USD", "A stockout risk means cover below lead time", "Reports: summary first, then table".
   4. Test: ask the F01 question again and show that the answer now follows the rules.
 - **Chapters:** 0:00 Claude that knows your business · 0:35 The problem with re-explaining · 2:00 What CLAUDE.md is · 3:00 Let Claude interview you · 6:00 Adding your rules · 8:00 Before vs after · 9:30 Next
 - **Description:** "Give Claude Code permanent knowledge of your supply chain (warehouses, KPIs, rules) with one CLAUDE.md file, so every answer fits your business."
 - **Tags:** claude.md, claude code memory, claude code context, ai for business rules
 - **Premium:** P03, a full CLAUDE.md template library by role (buyer, planner, warehouse, logistics)
-- **End screen:** F24
+- **End screen:** F04
 - **LinkedIn clip:** the before vs after answer.
 
 ---
@@ -211,7 +203,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Build a low-stock alert from your Excel inventory with Claude Code: items below minimum, days of cover and suggested order quantities, in one rerunnable report."
 - **Tags:** low stock alert, inventory alert excel, reorder report, stockout prevention, inventory management ai
 - **Premium:** P04, the automatic daily email, multi-warehouse version and ERP versions
-- **End screen:** F11
+- **End screen:** F05
 - **LinkedIn clip:** the colour-coded report appearing.
 
 ---
@@ -275,7 +267,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Turn your inventory spreadsheet into an interactive dashboard with Claude Code: KPI cards, charts and filters in one HTML file you can share."
 - **Tags:** inventory dashboard, excel to dashboard, ai dashboard, supply chain dashboard
 - **Premium:** P07, the auto-refreshing dashboard + a hosted version for your team
-- **End screen:** F20
+- **End screen:** F08
 - **LinkedIn clip:** clicking the filters.
 
 ---
@@ -296,7 +288,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Recalculate safety stock and reorder points for every item with Claude Code, using your real demand and real supplier lead times."
 - **Tags:** safety stock calculation, reorder point, min max inventory, inventory optimization
 - **Premium:** P08, service level per ABC class + a write-back file for the ERP
-- **End screen:** F14
+- **End screen:** F09
 - **LinkedIn clip:** the "current vs recommended" table.
 
 ---
@@ -338,7 +330,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Build a supplier performance scorecard (OTIF, delays, price variance) from your purchase order history with Claude Code."
 - **Tags:** supplier scorecard, otif, supplier performance, vendor rating, procurement kpi
 - **Premium:** P10, a monthly scorecard emailed to each supplier + a risk score
-- **End screen:** F12
+- **End screen:** F11
 - **LinkedIn clip:** the ranking with the red-flagged supplier.
 
 ---
@@ -401,7 +393,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Run a procurement spend analysis with Claude Code: spend by supplier and category, price inconsistencies and real savings opportunities."
 - **Tags:** spend analysis, procurement savings, spend cube, cost reduction procurement
 - **Premium:** P13, a quarterly spend review deck + negotiation targets
-- **End screen:** F09
+- **End screen:** F14
 - **LinkedIn clip:** the savings number.
 
 ---
@@ -464,7 +456,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Generate a full S&OP meeting pack (demand, supply risks, inventory health, decisions) from your data with Claude Code."
 - **Tags:** s&op, sales and operations planning, s&op meeting, planning automation
 - **Premium:** P16, a branded PowerPoint version + month-over-month commentary
-- **End screen:** F20
+- **End screen:** F17
 - **LinkedIn clip:** flipping through the finished pack.
 
 ---
@@ -514,7 +506,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 ### F19 · Clean and Standardise Supplier Master Data
 - **Playlist:** Logistics · **Premium:** P19
 - **Thumbnail:** "25 SUPPLIERS, 60 NAMES?"
-- **Hook:** "Acme Steel, ACME STEEL LTD, Acme Stl. Same supplier, three records. Let's fix that."
+- **Hook:** "Ironvale Steel, IRONVALE STEEL LTD, Ironvale Stl. Same supplier, three records. Let's fix that."
 - **For / problem:** teams whose supplier and address data is full of duplicates.
 - **Result:** a deduplicated supplier list, standardised names, addresses and countries, plus a mapping table (old → new).
 - **Needs:** `suppliers_messy.csv` (the same 25 suppliers typed 60 different ways) + `purchase_orders.csv`
@@ -527,7 +519,7 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 - **Description:** "Clean and deduplicate supplier master data with Claude Code, with confidence scores, your approval, and a mapping table for your ERP."
 - **Tags:** supplier master data, data deduplication, vendor master cleanup, data quality ai
 - **Premium:** P19, an ongoing data quality check + ERP import file
-- **End screen:** F13
+- **End screen:** F20
 - **LinkedIn clip:** the before vs after spend.
 
 ---
@@ -660,22 +652,23 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 
 ---
 
-### F26 · Claude Code with Open-Source ERPs (ERPNext & Odoo)
+### F26 · Claude Code with an Open-Source ERP: ERPNext on Your Laptop
 - **Playlist:** Reporting & ERP · **Premium:** P26
-- **Thumbnail:** "FREE ERP + CLAUDE"
-- **Hook:** "No SAP budget? These ERPs are open source, run on your laptop, and work brilliantly with Claude."
+- **Thumbnail:** "OPEN-SOURCE ERP + CLAUDE"
+- **Hook:** "No SAP budget? ERPNext is open source, it runs on your own laptop, and it works brilliantly with Claude."
 - **For / problem:** small companies (very common in India) and anyone who wants a practice ERP at home.
-- **Result:** ERPNext and Odoo Community running locally, with Claude Code reading stock and creating a draft purchase order in each.
-- **Needs:** Docker Desktop (on Windows it uses WSL2; at least 8 GB RAM, 16 GB recommended). Both run locally with no expiry
+- **Result:** ERPNext running locally, with Claude Code reading stock below reorder level, creating a draft purchase order (after approval) and listing late POs. ERPNext only: Odoo is covered in depth in the main course.
+- **Needs:** Docker Desktop (on Windows it uses WSL2). ERPNext runs alone, so 8 GB RAM is enough with other heavy apps closed (the recording PC has 7.2 GB; use a `.wslconfig` memory limit). Runs locally with no expiry. Fallback if too slow: ERPNext's free trial on Frappe Cloud (free trial only, no paid plan)
 - **Build steps:**
-  1. `Help me run ERPNext and Odoo Community locally with Docker, with demo data.`
-  2. `Connect to both and list products below their reorder level.`
+  1. `Help me run ERPNext locally with Docker, using the official frappe_docker project. My laptop has about 7 GB of RAM, so run only what ERPNext needs.`
+  2. `Connect to ERPNext and list items below their reorder level.`
   3. `Create a draft purchase order in ERPNext for the lowest-stock item.` (Writing data: approve first.)
-  4. Explain: this is the best place to practise everything in this playlist safely.
-- **Chapters:** 0:00 ERP on your laptop · 0:35 Why practise on open source · 2:00 Running ERPNext & Odoo · 4:30 Reading stock · 6:30 Creating a PO · 8:30 Your practice lab · 9:30 Next
-- **Description:** "Run ERPNext and Odoo locally and connect Claude Code to both: read stock and create purchase orders. Your free practice ERP lab."
-- **Tags:** erpnext, odoo, open source erp, erpnext api, odoo api, claude erp
-- **Premium:** P26, the full practice lab + the main course (built on Odoo)
+  4. `Show me submitted purchase orders past their required-by date, grouped by supplier. Read only.`
+  5. Explain: this is the best place to practise everything in this playlist safely.
+- **Chapters:** 0:00 ERP on your laptop · 0:35 Why practise on open source · 1:45 What you need · 2:30 Running ERPNext · 4:30 Reading stock · 6:30 Creating a PO · 8:00 Late POs · 8:30 Your practice lab · 9:30 Next
+- **Description:** "Run ERPNext on your own laptop and connect Claude Code to it: read stock, create a draft purchase order, and find late POs. Your own practice ERP lab."
+- **Tags:** erpnext, open source erp, erpnext api, erpnext docker, frappe docker, frappe cloud, claude erp
+- **Premium:** P26, the full ERPNext practice lab with the Ridgeline data + a one-command reset
 - **End screen:** F01 (back to the start of the playlist)
 - **LinkedIn clip:** Claude creating the PO.
 
@@ -685,10 +678,10 @@ Each entry: **title** (≤70 characters), **thumbnail**, **hook**, **for / probl
 1. ☐ The demo runs end to end on the sample data (tested twice)
 2. ☐ The script is written from the entry (Claude), timed to about 10 min
 3. ☐ Screen recorded (automated), with no keys or personal data visible
-4. ☐ Voiceover recorded by Adithyan from the script (or cloned voice as backup); intro and outro picked from the batch
+4. ☐ Voiceover generated with the Fish Audio clone from the final script (numbers matching the real take); intro and outro picked from the batch
 5. ☐ Edited in Remotion: captions, zooms, chapter markers, CTA card
 6. ☐ Thumbnail rendered
 7. ☐ Description, tags and chapters filled in from this file; pinned comment ready
 8. ☐ **The premium companion (P-xx) is published in Skool first**
-9. ☐ Adithyan reviews (10–15 min) → uploads → playlist → synthetic content box ticked only if the cloned voice was used
+9. ☐ Adithyan reviews (10–15 min) → uploads → playlist → synthetic content box ticked (cloned voice)
 10. ☐ LinkedIn clip cut and scheduled

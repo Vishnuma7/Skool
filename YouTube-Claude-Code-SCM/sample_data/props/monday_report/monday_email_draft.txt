@@ -1,0 +1,13 @@
+To: ops-team@ridgeline-demo.com
+Subject: Weekly supply chain update - w/c 30 Nov
+
+Hi all,
+
+Quick update for this week. Stock value is around $___ , which is (up/down?) vs last week.
+Items below minimum: 
+
+Late POs - mainly Kestrel again, I'll send the list 
+
+Shipments: 
+
+[TODO: paste chart]
