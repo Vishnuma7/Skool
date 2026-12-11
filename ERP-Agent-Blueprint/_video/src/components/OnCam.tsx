@@ -50,8 +50,8 @@ const sideAmount = (t: number, gs: Graphic[]) =>
 export const SIDE_RECT = {x: 1196, y: 150, w: 640, h: 780};
 export const GRAPHIC_AREA = {x: 96, y: 110, w: 1020, h: 860};
 
-export const OnCamSegment: React.FC<{clip: number; from: number; to: number; keeps: [number, number][]; graphics: Graphic[]; punch?: number; hideAt?: number; srcDir?: string; faceX?: number}> = ({
-  clip, from, to, keeps, graphics, punch = 1, hideAt, srcDir = 'oncam', faceX = 50,
+export const OnCamSegment: React.FC<{clip: number | string; from: number; to: number; keeps: [number, number][]; graphics: Graphic[]; punch?: number; hideAt?: number; srcDir?: string; faceX?: number; bg?: React.ReactNode; overlay?: (t: number) => React.ReactNode}> = ({
+  clip, from, to, keeps, graphics, punch = 1, hideAt, srcDir = 'oncam', faceX = 50, bg, overlay,
 }) => {
   const frame = useCurrentFrame();
   const t = segToClip(keeps, frame / FPS);
@@ -76,7 +76,7 @@ export const OnCamSegment: React.FC<{clip: number; from: number; to: number; kee
   const shiftX = h * (960 - (GRAPHIC_AREA.x + GRAPHIC_AREA.w / 2));
   return (
     <AbsoluteFill>
-      <Bg />
+      {bg ?? <Bg />}
       <div
         style={{
           position: 'absolute', left: r.x, top: r.y, width: r.w, height: r.h, borderRadius: r.rad, overflow: 'hidden', opacity: 1 - h,
@@ -96,6 +96,7 @@ export const OnCamSegment: React.FC<{clip: number; from: number; to: number; kee
             />
           </Sequence>
         ))}
+        {overlay?.(t)}
       </div>
       <AbsoluteFill style={{transform: `translateX(${shiftX}px)`}}>
       {s > 0.01 && (

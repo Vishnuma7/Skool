@@ -1,0 +1,357 @@
+WEBVTT
+
+00:00:06.691 --> 00:00:07.871
+Welcome to Agentic SCM.
+
+00:00:07.911 --> 00:00:11.671
+In this course, we are going to
+explore how we can use Claude AI to
+
+00:00:11.711 --> 00:00:14.569
+solve real-world problems
+in supply chain management.
+
+00:00:14.609 --> 00:00:18.429
+I don't want this to be another course
+where we learn about AI tools and
+
+00:00:18.469 --> 00:00:22.081
+their features. Instead, we are going
+to focus on practical things you
+
+00:00:22.121 --> 00:00:23.791
+can actually do in your daily work.
+
+00:00:23.831 --> 00:00:27.667
+For example, analyzing inventory
+data, comparing supplier quotations,
+
+00:00:27.917 --> 00:00:30.980
+preparing reports, writing
+professional emails, and much more.
+
+00:00:31.020 --> 00:00:34.440
+You don't need to be a programmer
+or have a technical background to
+
+00:00:34.480 --> 00:00:38.620
+follow along. I will demonstrate
+everything step by step using practical
+
+00:00:38.660 --> 00:00:40.670
+examples and downloadable resources.
+
+00:00:40.716 --> 00:00:45.556
+So let's get started by understanding
+what Claude is and how it helped
+
+00:00:45.596 --> 00:00:47.105
+us in our supply chain operation.
+
+00:00:47.145 --> 00:00:49.675
+So, our next part is what is Claude AI?
+
+00:00:49.790 --> 00:00:55.403
+For that, just type Claude.ai in
+Google and just, you can see here,
+
+00:00:55.443 --> 00:00:56.567
+there is a window appears.
+
+00:00:56.607 --> 00:01:00.863
+If you are not logged in in the
+Claude, just use your email address for
+
+00:01:01.433 --> 00:01:02.537
+logging to the Claude.
+
+00:01:02.577 --> 00:01:06.610
+After that, so, Claude is an AI
+assistant developed by Anthropic.
+
+00:01:06.650 --> 00:01:11.211
+In simple terms, you can think of it
+as an assistant that can understand
+
+00:01:11.381 --> 00:01:14.085
+instructions and help you
+work with information.
+
+00:01:14.125 --> 00:01:18.950
+You can ask it questions, draft
+emails, summarize documents, organize
+
+00:01:19.100 --> 00:01:22.542
+information and depending on the
+features available in your account.
+
+00:01:22.681 --> 00:01:25.289
+Work with uploaded files and data.
+
+00:01:25.329 --> 00:01:27.080
+But here are some important things.
+
+00:01:27.120 --> 00:01:31.692
+I don't want you to think about Claude
+as just a tool for asking general
+
+00:01:31.732 --> 00:01:35.530
+questions. I want you to think about
+how it can help you complete actual
+
+00:01:35.570 --> 00:01:36.800
+tasks in your supply chain jobs.
+
+00:01:37.097 --> 00:01:40.467
+So, now you got a simple
+idea of what is Claude.
+
+00:01:40.540 --> 00:01:44.880
+Then we just move to the next part,
+that is where can Claude help in
+
+00:01:44.920 --> 00:01:48.881
+supply chain. There are six fields
+that is first one is procurement,
+
+00:01:49.496 --> 00:01:54.045
+inventory, logistics, demand
+planning, warehouse and reporting.
+
+00:01:54.105 --> 00:01:56.825
+So let's move to each one.
+
+00:01:56.865 --> 00:01:58.443
+Let's look at some examples.
+
+00:01:58.483 --> 00:02:02.330
+If you are working in procurement,
+Claude can help you draft supplier
+
+00:02:02.370 --> 00:02:05.160
+emails and organize
+information from quotations.
+
+00:02:05.313 --> 00:02:08.973
+If you are working inventory management,
+you can use it to help analyze
+
+00:02:09.013 --> 00:02:12.213
+stock data and identify
+items that need attention.
+
+00:02:12.253 --> 00:02:16.473
+In logistics, you can use it to
+organize delivery information and
+
+00:02:16.513 --> 00:02:18.170
+prepare performance summaries.
+
+00:02:18.210 --> 00:02:21.870
+If you are in demand planning, it
+can help you to explore historical
+
+00:02:21.910 --> 00:02:26.313
+demand data and identify patterns
+that need to further investigation.
+
+00:02:26.353 --> 00:02:30.243
+And if you are responsible for
+reporting, it can help you to turn
+
+00:02:30.391 --> 00:02:33.384
+verified information into a
+clear summaries and reports.
+
+00:02:33.424 --> 00:02:34.844
+These are just a few examples.
+
+00:02:34.884 --> 00:02:39.079
+The important thing is to connect
+Claude with the task you already
+
+00:02:39.149 --> 00:02:40.264
+performed in your job.
+
+00:02:40.304 --> 00:02:43.648
+So, now let's move to a
+simple live demonstration.
+
+00:02:43.688 --> 00:02:47.482
+Here is a simple example from
+a supply chain operations.
+
+00:02:47.543 --> 00:02:51.567
+Imagine you have received several
+updates from different teams and your
+
+00:02:51.607 --> 00:02:56.702
+manager wants a quick summary like
+a supplier A has informed us that a
+
+00:02:56.742 --> 00:03:00.025
+delivery will be delayed and warehouse
+teams reported that two products
+
+00:03:00.065 --> 00:03:03.954
+are running low and logistics
+teams is waiting for an update from
+
+00:03:04.003 --> 00:03:08.221
+delivery schedule and procurement
+needs to follow up with the supplier
+
+00:03:08.311 --> 00:03:10.971
+and operations manager
+wants a short update.
+
+00:03:11.011 --> 00:03:13.700
+So, these are several
+updates I have given.
+
+00:03:13.890 --> 00:03:17.520
+Along with this, instead of manually
+organizing all these points,
+
+00:03:17.570 --> 00:03:21.210
+we can give the information to
+Claude and ask him to structure these
+
+00:03:21.250 --> 00:03:22.318
+issues and actions.
+
+00:03:22.358 --> 00:03:25.150
+So I just added one more
+prompt here like that.
+
+00:03:25.190 --> 00:03:28.070
+Act as a supply chain operations
+assistant, organize the operational
+
+00:03:28.110 --> 00:03:29.760
+item update into a clear summary.
+
+00:03:30.030 --> 00:03:34.153
+So mainly we need four different
+informations like main issues,
+
+00:03:34.427 --> 00:03:38.865
+actions required, team and role
+responsible only where it can
+
+00:03:39.035 --> 00:03:41.934
+responsibly be inferred
+information still needed.
+
+00:03:42.069 --> 00:03:45.213
+So let's check what's
+the output from Claude.
+
+00:03:45.869 --> 00:03:49.715
+As you see, as you can see, Claude
+has organized the information into
+
+00:03:49.755 --> 00:03:54.505
+more readable format like four parts
+like main issues, actions required,
+
+00:03:54.955 --> 00:03:58.205
+responsible team or role,
+information still needed.
+
+00:03:58.350 --> 00:04:02.960
+So this gives us a starting point
+for preparing the operational update.
+
+00:04:03.000 --> 00:04:05.760
+But remember, we should
+always check the results.
+
+00:04:05.800 --> 00:04:09.770
+Claude doesn't know our internal
+company procedures, actual delivery
+
+00:04:09.840 --> 00:04:14.840
+commitments or who authorized to
+approve an action unless we provide the
+
+00:04:14.880 --> 00:04:20.025
+information. So we use Claude to help
+us prepare the work and we remain
+
+00:04:20.065 --> 00:04:23.749
+responsible for checking the
+approving the final result, it's an
+
+00:04:23.789 --> 00:04:27.920
+important thing. So, before we
+continue, there are few important things
+
+00:04:27.960 --> 00:04:31.276
+to understand. Claude is useful,
+but it's not always correct.
+
+00:04:31.316 --> 00:04:35.286
+It can misunderstand information
+or produce incorrect answers.
+
+00:04:35.559 --> 00:04:39.999
+Always verify important figures,
+supplier terms, dates and
+
+00:04:40.109 --> 00:04:43.871
+recommendations. Also, never
+upload confidential company data,
+
+00:04:44.161 --> 00:04:47.931
+sensitive supplier information or
+personal information unless your
+
+00:04:48.161 --> 00:04:49.531
+organization permits it.
+
+00:04:49.594 --> 00:04:53.705
+And remember Claude can help us to
+prepare and analyze information,
+
+00:04:53.745 --> 00:04:58.115
+but important operations decisions
+still require human judgment and
+
+00:04:58.225 --> 00:04:59.636
+appropriate approval process.
+
+00:04:59.676 --> 00:05:03.176
+So, that's our introduction to Claude
+and how it can help us in supply
+
+00:05:03.216 --> 00:05:07.014
+chain operations. The main thing I
+want you to remember is that we are
+
+00:05:07.054 --> 00:05:09.617
+not learning AI just for
+the sake of learning AI.
+
+00:05:09.657 --> 00:05:13.877
+We are learning how to use it to make
+our everyday work easier and more
+
+00:05:13.917 --> 00:05:18.209
+effective. In next chapter, we will
+learn how to write better prompts so
+
+00:05:18.249 --> 00:05:21.739
+that Claude can understand our
+requirements and give us more useful
+
+00:05:21.809 --> 00:05:25.819
+results. Before moving on, think
+about a repetitive task in your own
+
+00:05:25.859 --> 00:05:28.587
+work that you would
+like Claude to help you.
+
+00:05:28.627 --> 00:05:29.997
+I will see you in the next chapter.

@@ -1,0 +1,629 @@
+1
+00:00:06,675 --> 00:00:08,057
+Welcome back to Agentic SCM.
+
+2
+00:00:08,097 --> 00:00:12,107
+In our previous lesson, we have
+learnt what Claude is and how it can
+
+3
+00:00:12,147 --> 00:00:14,457
+help us with different
+supply chain activities.
+
+4
+00:00:14,497 --> 00:00:17,488
+But there is one more important
+thing we need to understand.
+
+5
+00:00:17,528 --> 00:00:21,643
+The quality of the response we get
+from Claude depends a lot on how we
+
+6
+00:00:21,683 --> 00:00:23,773
+can communicate our requirements.
+
+7
+00:00:23,914 --> 00:00:28,560
+If we give Claude a very basic or
+unclear instruction, it may get a very
+
+8
+00:00:28,600 --> 00:00:32,496
+generic answer. But if we provide
+the right context, explain exactly
+
+9
+00:00:32,536 --> 00:00:36,903
+what we need and specify the
+expected output, we can get much more
+
+10
+00:00:36,943 --> 00:00:41,052
+useful results. So, in this lesson,
+I will show you how to write better
+
+11
+00:00:41,092 --> 00:00:43,557
+prompts using practical
+supply chain examples.
+
+12
+00:00:43,597 --> 00:00:47,033
+OK, now let's move to the
+next part Why prompts matter?
+
+13
+00:00:47,073 --> 00:00:51,569
+Let's look at a simple example I'm
+telling Claude to write an email to a
+
+14
+00:00:51,609 --> 00:00:56,263
+supplier. Here I didn't explain what
+happened, why we are contacting the
+
+15
+00:00:56,303 --> 00:01:01,070
+supplier, what information needed
+to be included and what tone to use,
+
+16
+00:01:01,110 --> 00:01:03,080
+what response we expected.
+
+17
+00:01:03,308 --> 00:01:07,774
+So here it doesn't know the actual
+situation or what information I want
+
+18
+00:01:07,814 --> 00:01:12,578
+to communicate but you can see here
+it can still generate an email but
+
+19
+00:01:12,618 --> 00:01:14,241
+the result may be too generic.
+
+20
+00:01:14,281 --> 00:01:17,111
+So here you can see
+this is the email I got.
+
+21
+00:01:17,169 --> 00:01:22,505
+So now let's provide more specific
+ones like, OK, now let's add the
+
+22
+00:01:22,545 --> 00:01:27,006
+prompt. Here I'm explaining the
+Claude, roles, the tasks, the
+
+23
+00:01:27,046 --> 00:01:27,496
+information
+
+24
+00:01:28,506 --> 00:01:31,879
+I need, the tone and some
+more important restrictions.
+
+25
+00:01:31,919 --> 00:01:35,979
+So I just say that write a professional
+email to the supplier asking for
+
+26
+00:01:36,019 --> 00:01:40,282
+an update on a delayed delivery and
+the email should be politely asked
+
+27
+00:01:40,322 --> 00:01:43,702
+for the reason for the delay, the
+revised expected delivery date,
+
+28
+00:01:43,742 --> 00:01:46,372
+whether the delay will be
+affected, the remaining orders.
+
+29
+00:01:46,742 --> 00:01:49,279
+Also you say polite but professional tone.
+
+30
+00:01:49,319 --> 00:01:52,202
+So now let's check what's
+the output from them.
+
+31
+00:01:52,242 --> 00:01:57,140
+OK, here you can see the Claude gave
+much more clear understanding of
+
+32
+00:01:57,180 --> 00:02:01,827
+what I want. The important lesson
+here is that we shouldn't expect
+
+33
+00:02:01,867 --> 00:02:05,104
+Claude to guess all requirements,
+we need to communicate them.
+
+34
+00:02:05,144 --> 00:02:07,837
+Let's move to the next part,
+the prompt writing framework.
+
+35
+00:02:07,877 --> 00:02:12,391
+To make the prompt writing easier, I
+want to introduce a simple six part
+
+36
+00:02:12,431 --> 00:02:15,798
+framework. You don't need to memorize
+complicated prompt engineering
+
+37
+00:02:15,928 --> 00:02:18,490
+techniques. Just remember
+these six things.
+
+38
+00:02:18,567 --> 00:02:22,242
+First the role, this tells
+Claude what role it should take.
+
+39
+00:02:22,282 --> 00:02:26,836
+For example, a procurement analyst,
+an inventory analyst or a logistic
+
+40
+00:02:26,896 --> 00:02:31,432
+coordinator. Next task, clearly
+explain what you want Claude to do.
+
+41
+00:02:31,472 --> 00:02:36,266
+The third one is context, give the
+Claude the background information it
+
+42
+00:02:36,306 --> 00:02:38,430
+needs to understand the situation.
+
+43
+00:02:38,470 --> 00:02:42,859
+The fourth one is input, to provide
+information or data it should work
+
+44
+00:02:42,899 --> 00:02:46,679
+with. This could be an excel
+file, supplier quotation, email,
+
+45
+00:02:46,919 --> 00:02:49,623
+operational update or any
+other relevant information.
+
+46
+00:02:49,663 --> 00:02:53,692
+Fifth, the output, explain how
+you want the result presented.
+
+47
+00:02:53,732 --> 00:02:58,443
+You need a table, email,
+report, summary or checklist.
+
+48
+00:02:58,500 --> 00:03:02,956
+And finally the constraints,
+explain what Claude should avoid,
+
+49
+00:03:03,047 --> 00:03:06,591
+what rules it should follow
+and what it should not assume.
+
+50
+00:03:06,631 --> 00:03:11,261
+You don't necessarily need all
+these six parts for every simple
+
+51
+00:03:11,331 --> 00:03:15,626
+questions, but for important work
+related tasks, this framework can help
+
+52
+00:03:15,666 --> 00:03:17,797
+you provide much clearer instructions.
+
+53
+00:03:17,837 --> 00:03:20,244
+OK, now see a live demonstration.
+
+54
+00:03:20,284 --> 00:03:24,259
+On the previous part, you see
+the 6 prompt writing frameworks.
+
+55
+00:03:24,307 --> 00:03:28,141
+So now let's apply our framework
+to the actual supply chain tasks.
+
+56
+00:03:28,181 --> 00:03:32,389
+Imagine you are working in a
+procurement or supplier has informed us
+
+57
+00:03:32,429 --> 00:03:34,479
+that an order will be delayed.
+
+58
+00:03:34,571 --> 00:03:37,850
+So we need to send a
+follow-up email to that.
+
+59
+00:03:37,890 --> 00:03:42,010
+Instead of simply asking Claude to
+write an email, let's structure our
+
+60
+00:03:42,050 --> 00:03:46,327
+instruction. Before going to add
+instruction, I show the difference
+
+61
+00:03:46,437 --> 00:03:49,515
+between the simple 1
+and the detail prompt.
+
+62
+00:03:49,555 --> 00:03:50,425
+We previously
+
+63
+00:03:51,155 --> 00:03:54,925
+see the difference between
+the output from the simple
+
+64
+00:03:55,655 --> 00:03:57,231
+prompt and the detail prompt.
+
+65
+00:03:57,271 --> 00:04:02,626
+Now I am adding some more detail
+prompt to make and let's see what's the
+
+66
+00:04:02,666 --> 00:04:07,654
+output. So I just added my prompt,
+here I am giving Claude the role of a
+
+67
+00:04:07,694 --> 00:04:08,844
+Procurement Professional.
+
+68
+00:04:08,974 --> 00:04:09,424
+I
+
+69
+00:04:10,154 --> 00:04:14,594
+am explaining the task and providing
+the background information and also
+
+70
+00:04:14,634 --> 00:04:18,691
+giving its the actual order details
+and then I am explaining exactly
+
+71
+00:04:18,731 --> 00:04:20,191
+what the email should contain.
+
+72
+00:04:20,231 --> 00:04:24,811
+And finally, I am adding the constraint
+so that Claude doesn't invent a
+
+73
+00:04:24,851 --> 00:04:28,071
+delivery date or make commitments
+on behalf of our company.
+
+74
+00:04:28,111 --> 00:04:30,961
+So let's check what's inside the prompt.
+
+75
+00:04:31,247 --> 00:04:35,002
+First of all, tasks draft a professional
+follow-up email to supplier.
+
+76
+00:04:35,152 --> 00:04:40,285
+Next one is context and input
+information, expected output, constraints,
+
+77
+00:04:40,325 --> 00:04:42,539
+all the fields are ready in this prompt.
+
+78
+00:04:42,579 --> 00:04:47,269
+Here I added the input information,
+some values, variables like
+
+79
+00:04:47,359 --> 00:04:52,150
+suppliers, products, purchase,
+original delivery date, delivery date,
+
+80
+00:04:52,190 --> 00:04:53,698
+all things are added.
+
+81
+00:04:53,738 --> 00:04:57,887
+And expected output then all
+the constraints are added.
+
+82
+00:04:57,927 --> 00:05:00,868
+Now let's submit the prompt
+and review the process.
+
+83
+00:05:01,344 --> 00:05:05,741
+As you see, the Claude has enough
+information to prepare more relevant
+
+84
+00:05:05,781 --> 00:05:09,870
+draft, but we still need to check
+the purchase order, the reference,
+
+85
+00:05:10,374 --> 00:05:14,256
+the dates, the wording and any
+commitments before sending it to the
+
+86
+00:05:14,296 --> 00:05:19,256
+supplier. So here you can see the
+email is added, the purchase order and
+
+87
+00:05:19,296 --> 00:05:23,362
+the dates, all the things are
+added as we given to them.
+
+88
+00:05:23,402 --> 00:05:28,910
+So this is how we can use structured
+prompt to improve everyday supply
+
+89
+00:05:28,950 --> 00:05:31,695
+chain work. OK, now let's
+move to the next part.
+
+90
+00:05:31,753 --> 00:05:33,133
+Common Prompting Mistakes.
+
+91
+00:05:33,197 --> 00:05:37,596
+So before moving to that, I just
+added another prompt that like this,
+
+92
+00:05:37,636 --> 00:05:40,618
+make the email shorter and more
+direct, keep the professional tone,
+
+93
+00:05:40,658 --> 00:05:45,145
+retain all the important questions,
+do not remove the purchase order
+
+94
+00:05:45,185 --> 00:05:47,063
+reference, do not add any new facts.
+
+95
+00:05:47,103 --> 00:05:50,458
+So in this prompt, I didn't
+add any detailed thing.
+
+96
+00:05:50,516 --> 00:05:51,993
+Just give this instruction only.
+
+97
+00:05:52,033 --> 00:05:53,483
+So let's check the response.
+
+98
+00:05:53,523 --> 00:05:59,473
+So here you can see that it's created
+a simpler email and it's added a
+
+99
+00:05:59,643 --> 00:06:05,083
+order date or order ID and a date,
+but we didn't give anything to the
+
+100
+00:06:05,123 --> 00:06:08,256
+email. So it's created a generic email.
+
+101
+00:06:08,309 --> 00:06:12,407
+So let's move to the common
+mistakes while making a prompt.
+
+102
+00:06:12,450 --> 00:06:16,087
+So here are some common mistakes
+to avoid when writing prompt.
+
+103
+00:06:16,127 --> 00:06:19,097
+The first mistake is
+giving vague instructions.
+
+104
+00:06:19,297 --> 00:06:21,176
+Always explain the actual task.
+
+105
+00:06:21,216 --> 00:06:24,034
+The second is not
+providing enough context.
+
+106
+00:06:24,074 --> 00:06:27,970
+Claude may not understand the business
+situation if you don't explain
+
+107
+00:06:28,010 --> 00:06:31,377
+it. Third, don't forget to
+provide the relevant information.
+
+108
+00:06:31,424 --> 00:06:35,006
+And the fourth is specially
+specify the format you want.
+
+109
+00:06:35,046 --> 00:06:37,252
+If you need a table, ask for a table.
+
+110
+00:06:37,292 --> 00:06:39,436
+If you need a mail, ask for an email.
+
+111
+00:06:39,476 --> 00:06:42,021
+Fifth, include restrictions
+whenever necessary.
+
+112
+00:06:42,061 --> 00:06:45,997
+For example, tell Claude not
+to invent missing information.
+
+113
+00:06:46,068 --> 00:06:52,062
+So here also, you can see that I
+didn't add any dates or any order ID,
+
+114
+00:06:52,102 --> 00:06:56,740
+but it will give the mail without
+some sample order ID and then date.
+
+115
+00:06:56,780 --> 00:07:00,970
+So that's all. And the final is
+don't assume the first response is
+
+116
+00:07:01,010 --> 00:07:02,274
+always the best response.
+
+117
+00:07:02,314 --> 00:07:06,215
+You can continue the conversation
+and ask Claude to make improvements.
+
+118
+00:07:06,255 --> 00:07:09,450
+Prompting is not always about
+writing on perfect instruction.
+
+119
+00:07:09,490 --> 00:07:12,972
+It's also about reviewing
+the response and refining it.
+
+120
+00:07:13,012 --> 00:07:16,744
+So, that's how we can write better
+prompts for supply chain tasks.
+
+121
+00:07:16,784 --> 00:07:20,509
+The main thing I want you to
+remember is our 6 part framework,
+
+122
+00:07:20,549 --> 00:07:24,060
+Role, Task, Context, Input,
+Output, and Constraints.
+
+123
+00:07:24,100 --> 00:07:27,300
+You can use this framework whenever
+you are working with Claude,
+
+124
+00:07:27,340 --> 00:07:30,911
+whether you are preparing supplier
+emails, analyzing inventory,
+
+125
+00:07:31,089 --> 00:07:33,426
+reviewing quotation, or creating reports.
+
+126
+00:07:33,466 --> 00:07:36,505
+Don't worry about making every
+prompt perfect immediately.
+
+127
+00:07:36,545 --> 00:07:40,055
+The more you practice, the better
+you will become at explaining your
+
+128
+00:07:40,105 --> 00:07:43,970
+requirements. Before moving to next
+lesson, make sure you complete the
+
+129
+00:07:44,010 --> 00:07:45,125
+activity attached below.
+
+130
+00:07:45,165 --> 00:07:49,096
+In our next lesson, we start
+applying Claude to practical everyday
+
+131
+00:07:49,136 --> 00:07:52,415
+tasks, writing supplier emails and
+professional business communication.
+
+132
+00:07:52,455 --> 00:07:53,525
+I will see you there.

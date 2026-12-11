@@ -1,0 +1,948 @@
+WEBVTT
+
+00:00:06.735 --> 00:00:10.079
+Welcome back to Claude at Work,
+Practical AI for supply chain
+
+00:00:10.119 --> 00:00:14.194
+operations. In our previous lesson,
+we looked at what Claude is and how
+
+00:00:14.234 --> 00:00:16.732
+to write effective prompts
+for supply chain tasks.
+
+00:00:16.772 --> 00:00:19.903
+But before we start using Claude
+for more practical activities,
+
+00:00:19.943 --> 00:00:23.754
+it's important to understand what
+Claude can actually do, where it can
+
+00:00:23.794 --> 00:00:27.289
+help us in supply chain operations,
+and where we need to be careful.
+
+00:00:27.329 --> 00:00:30.255
+Claude is a more powerful
+assistant, but it's not perfect.
+
+00:00:30.295 --> 00:00:34.375
+It can help us to analyze information,
+organize data, write professional
+
+00:00:34.415 --> 00:00:36.385
+communication, and prepare reports.
+
+00:00:36.478 --> 00:00:40.433
+However, it can also make mistakes
+and misunderstand information.
+
+00:00:40.521 --> 00:00:45.106
+In this lesson, we looked at both
+sides so you can use Claude more
+
+00:00:45.196 --> 00:00:47.626
+effectively and responsibly
+in your daily work.
+
+00:00:47.970 --> 00:00:51.810
+Let's first understand the main
+things Claude can help us with.
+
+00:00:51.850 --> 00:00:54.780
+There are four important
+capabilities I want to highlight.
+
+00:00:54.979 --> 00:00:57.697
+First, Claude can understand
+and work with text.
+
+00:00:57.737 --> 00:01:01.687
+For example, we can give it a
+supplier email, a delivery update,
+
+00:01:01.727 --> 00:01:05.177
+or an operation report, and ask it
+to summarize the key information.
+
+00:01:05.370 --> 00:01:07.959
+Second, the Claude can
+work with supported files.
+
+00:01:08.037 --> 00:01:11.310
+Depending on the features available
+in your account, we can upload
+
+00:01:11.350 --> 00:01:16.210
+Excel, CSV, and PDF files, and ask
+Claude to help us to understand the
+
+00:01:16.250 --> 00:01:18.684
+information. Third, Claude
+can analyze information.
+
+00:01:18.774 --> 00:01:22.844
+We can ask to identify trends,
+compare values, highlight unusual
+
+00:01:22.914 --> 00:01:26.171
+results, or organize
+information into useful format.
+
+00:01:26.265 --> 00:01:28.784
+The fourth, Claude can
+create business content.
+
+00:01:28.824 --> 00:01:32.484
+This includes supplier emails,
+management summaries, reports,
+
+00:01:32.524 --> 00:01:35.927
+standard operation procedures,
+or another operation documents.
+
+00:01:35.967 --> 00:01:39.129
+Let's look at how these
+capabilities work in practice.
+
+00:01:39.169 --> 00:01:41.716
+Now, let's move to a live demonstration.
+
+00:01:41.756 --> 00:01:43.187
+For that, open your Claude.
+
+00:01:43.227 --> 00:01:44.397
+Here, I have some
+
+00:01:45.068 --> 00:01:46.965
+simple supplier updates.
+
+00:01:47.383 --> 00:01:51.043
+Imagine that the procurement team
+receives this message, and need to
+
+00:01:51.083 --> 00:01:52.353
+understand the situation quickly.
+
+00:01:52.428 --> 00:01:56.208
+Instead of manually rewriting the
+message, I just add one more prompt
+
+00:01:56.442 --> 00:01:58.334
+here. Add a prompt.
+
+00:01:58.491 --> 00:02:02.485
+I'm asking Claude to
+organize into four section.
+
+00:02:02.525 --> 00:02:06.127
+The main issue, the business
+impact, information still required,
+
+00:02:06.240 --> 00:02:07.510
+suggested follow-up action.
+
+00:02:08.200 --> 00:02:12.495
+Notice that I have also instructed
+Claude not to invent missing
+
+00:02:12.625 --> 00:02:15.880
+information. Let's see what's
+the response from Claude.
+
+00:02:16.283 --> 00:02:19.693
+Here, we can see Claude has organized
+the information into a clear
+
+00:02:19.803 --> 00:02:22.886
+format. We can quickly identify
+that the delivery is delayed,
+
+00:02:22.946 --> 00:02:26.036
+but the revised delivery
+date has not been confirmed.
+
+00:02:26.083 --> 00:02:29.343
+It also highlighted the information
+that we still needed from the
+
+00:02:29.383 --> 00:02:33.061
+supplier. This is very useful when
+procurement team receives multiple
+
+00:02:33.101 --> 00:02:35.745
+updates and need to prepare
+quick internal summary.
+
+00:02:35.785 --> 00:02:39.235
+However, remember the Claude is
+organizing the information we provided.
+
+00:02:39.275 --> 00:02:43.153
+It is not independently contacted
+the supplier or confirming the
+
+00:02:43.193 --> 00:02:46.955
+delivery. Now let's move to another
+live demonstration, showing how
+
+00:02:46.995 --> 00:02:48.485
+Claude works with files.
+
+00:02:48.618 --> 00:02:52.729
+Imagine that I have an inventory
+spreadsheet containing product names,
+
+00:02:52.791 --> 00:02:55.117
+current stock, and average daily demand.
+
+00:02:55.157 --> 00:02:58.753
+Rather than copying all the information
+into the chat, I can upload the
+
+00:02:58.793 --> 00:03:02.779
+file directly into the Claude provided
+the file uploads and supported in
+
+00:03:02.819 --> 00:03:07.171
+my Claude account. So for that, click
+this plus icon, then go for upload
+
+00:03:07.211 --> 00:03:11.009
+and add files, then select the
+upload option and choose the file.
+
+00:03:11.049 --> 00:03:14.336
+I choose the Excel file here and open it.
+
+00:03:14.376 --> 00:03:18.449
+After that, I'm now asking Claude
+to review the data, calculate the
+
+00:03:18.489 --> 00:03:20.965
+stock coverage and send
+the result into the table.
+
+00:03:21.005 --> 00:03:24.136
+So for that purpose, I add the prompt.
+
+00:03:24.176 --> 00:03:29.110
+So here I say, ask to Claude that I
+have uploaded a fictional inventory
+
+00:03:29.150 --> 00:03:33.101
+data file. Please review the information
+and summarize the current stock
+
+00:03:33.141 --> 00:03:36.543
+level, calculate the stock
+coverage in days for each product,
+
+00:03:36.833 --> 00:03:40.013
+identify the product with relative
+low stock coverage, present the
+
+00:03:40.053 --> 00:03:42.510
+result in the table,
+explain the formula used.
+
+00:03:42.550 --> 00:03:46.417
+Here I also used a formula let stock
+coverage equal to current stock by
+
+00:03:46.507 --> 00:03:47.399
+average daily demand.
+
+00:03:47.439 --> 00:03:50.011
+So now let's check what's
+the output from Claude.
+
+00:03:50.051 --> 00:03:55.433
+Let's see. OK, so you can see here,
+Claude has reviewed all the uploaded
+
+00:03:55.623 --> 00:03:57.255
+information and organized the result.
+
+00:03:57.295 --> 00:04:02.706
+For example, product A has 100 units
+in stock and average daily demand
+
+00:04:02.746 --> 00:04:06.337
+of 10 units. That gives us
+10 days of stock coverage.
+
+00:04:06.377 --> 00:04:10.323
+This can help inventory and procurement
+team identify which product may
+
+00:04:10.363 --> 00:04:13.886
+need attention. But we should always
+verify the important calculation
+
+00:04:13.926 --> 00:04:18.308
+against the original spreadsheet
+and our own business rules before
+
+00:04:18.348 --> 00:04:19.478
+taking any actions.
+
+00:04:19.536 --> 00:04:22.375
+So you can check these
+results by your own.
+
+00:04:22.415 --> 00:04:26.475
+Now let's move to another useful
+capability, Claude is creating business
+
+00:04:26.515 --> 00:04:30.607
+content. Here I am asking Claude to
+prepare a supplier follow-up email.
+
+00:04:30.672 --> 00:04:34.980
+Notice that I am giving the context
+and exact question we need to ask.
+
+00:04:35.020 --> 00:04:37.930
+Here I have three sections in the prompt.
+
+00:04:38.377 --> 00:04:42.341
+Context, we need to ask, and the
+requirements inside the context,
+
+00:04:42.381 --> 00:04:47.237
+I say that the supplier has informed
+us that an order will be delayed.
+
+00:04:47.486 --> 00:04:52.034
+Inside the we need to ask section,
+I asked three questions like what
+
+00:04:52.074 --> 00:04:55.543
+caused a delay? What is the
+confirmed revised delivery date?
+
+00:04:55.583 --> 00:04:58.433
+What will the delay affect
+the remaining order quantity?
+
+00:04:58.490 --> 00:05:00.821
+Also, I added another
+section like requirements.
+
+00:05:01.097 --> 00:05:03.144
+Now let's check the
+response from the Claude.
+
+00:05:03.184 --> 00:05:03.634
+Okay.
+
+00:05:04.502 --> 00:05:07.284
+Claude can create the
+first draft in seconds.
+
+00:05:07.324 --> 00:05:11.852
+We can review it, make changes,
+and use it as starting point of our
+
+00:05:11.892 --> 00:05:12.942
+actual communication.
+
+00:05:13.012 --> 00:05:17.487
+Also, Claude gives the copy button
+to copy for the full email format,
+
+00:05:17.527 --> 00:05:21.762
+and also give the option to send
+mail using your mail account.
+
+00:05:21.954 --> 00:05:25.493
+We can check these things
+from our upcoming section.
+
+00:05:25.533 --> 00:05:30.265
+Now the Claude will give all the
+email format, but this doesn't mean we
+
+00:05:30.305 --> 00:05:32.658
+should send every email
+without checking it.
+
+00:05:32.698 --> 00:05:36.845
+We will still need to verify the
+supplier name, order details,
+
+00:05:37.155 --> 00:05:39.069
+dates, and tone before sending.
+
+00:05:39.233 --> 00:05:42.405
+So the next part is, where can
+Claude help in supply chain?
+
+00:05:42.445 --> 00:05:44.750
+There are six supply chain
+areas we can use in Claude.
+
+00:05:44.790 --> 00:05:49.321
+The procurement, inventory,
+logistics, demand planning, warehouse,
+
+00:05:49.531 --> 00:05:52.331
+and reporting. These are the six
+supply chain areas we can use in
+
+00:05:52.371 --> 00:05:55.991
+Claude. So now let's connect these
+capabilities to our day-to-day supply
+
+00:05:56.031 --> 00:05:59.566
+chain work. In procurement, Claude
+can help draft supplier emails,
+
+00:05:59.836 --> 00:06:03.112
+summarize quotations, and organize
+commercial information for
+
+00:06:03.162 --> 00:06:06.151
+comparison. In inventory management,
+it can help to analyze stock
+
+00:06:06.191 --> 00:06:10.210
+levels, calculate stock coverage,
+and highlight possible low-stock or
+
+00:06:10.250 --> 00:06:11.460
+excess-stock situations.
+
+00:06:11.555 --> 00:06:15.329
+In logistics, we can use it to
+summarize delivery updates, organize
+
+00:06:15.369 --> 00:06:17.846
+sequence information, and
+prepare delay reports.
+
+00:06:17.886 --> 00:06:21.618
+For demand planning, Claude can
+help us to review historical demand
+
+00:06:21.788 --> 00:06:23.618
+information and identify patterns.
+
+00:06:23.741 --> 00:06:27.591
+However, it should not be treated
+as a replacement for a proper
+
+00:06:27.741 --> 00:06:28.495
+forecasting system.
+
+00:06:28.535 --> 00:06:32.405
+In warehouse operations, it can help
+us to prepare standard operating
+
+00:06:32.535 --> 00:06:34.760
+procedures, checklist,
+and work instruction.
+
+00:06:34.800 --> 00:06:38.777
+And finally, for reporting, Claude
+can help convert operational data
+
+00:06:38.817 --> 00:06:41.990
+into summaries that are easier
+for managers to understand.
+
+00:06:42.030 --> 00:06:45.243
+The important point is that Claude
+can support many supply chain
+
+00:06:45.283 --> 00:06:49.349
+activities, but the value depends on
+the quality of the information and
+
+00:06:49.389 --> 00:06:50.159
+instruction we provide.
+
+00:06:50.548 --> 00:06:54.293
+Now we come to one of the most
+important parts of this lesson,
+
+00:06:54.547 --> 00:06:55.867
+understanding Claude's Limitation.
+
+00:06:55.907 --> 00:06:59.928
+If we understand only what Claude
+can do, we may start trusting its
+
+00:06:59.968 --> 00:07:03.258
+answer too much. So let's look
+at five important limitations.
+
+00:07:03.304 --> 00:07:05.930
+First, Claude can produce
+incorrect information.
+
+00:07:06.132 --> 00:07:09.597
+Sometimes an answer may sound
+very professional and confident,
+
+00:07:09.637 --> 00:07:12.593
+but that doesn't mean it's correct.
+
+00:07:12.765 --> 00:07:15.900
+Second, Claude does not automatically
+know our company in general
+
+00:07:15.990 --> 00:07:19.662
+process. It may know our supplier
+agreements, purchasing rules,
+
+00:07:19.872 --> 00:07:23.373
+inventory policies, or approval
+procedures unless we provide the
+
+00:07:23.413 --> 00:07:26.343
+relevant information or
+connect approved systems.
+
+00:07:26.383 --> 00:07:28.884
+Third, the calculation needs verification.
+
+00:07:28.924 --> 00:07:32.404
+Claude can help with calculations,
+but we need, should need, should we
+
+00:07:32.444 --> 00:07:36.014
+need to check the important
+numbers, formulas, and source data.
+
+00:07:36.054 --> 00:07:40.165
+And the fourth is Claude does not
+automatically have access to our ERP
+
+00:07:40.205 --> 00:07:44.035
+Warehouse Management System, Transport
+Management System, or supplier
+
+00:07:44.085 --> 00:07:48.759
+portals. Access depends on the
+integration, tools, and permission that
+
+00:07:48.799 --> 00:07:50.376
+have actually been configured.
+
+00:07:50.416 --> 00:07:54.293
+The fifth is Claude should not
+independently make important business
+
+00:07:54.636 --> 00:07:58.090
+decisions, decisions such as
+approving purchase orders, selecting
+
+00:07:58.160 --> 00:08:01.938
+suppliers, changing the inventory
+record, or authorizing payment must
+
+00:08:01.978 --> 00:08:03.811
+follow the company's approval process.
+
+00:08:03.851 --> 00:08:07.726
+So these are the limitations
+we listed from Claude.
+
+00:08:07.766 --> 00:08:11.312
+Now, let's look at a practical
+example of why we should not blindly
+
+00:08:11.352 --> 00:08:12.742
+trust an AI response.
+
+00:08:12.824 --> 00:08:16.500
+Here I gave Claude an update
+about delayed supplier delivery.
+
+00:08:16.540 --> 00:08:18.535
+So I just added the update here.
+
+00:08:18.588 --> 00:08:24.020
+Notice that I have provided the
+original delivery date, but I have not
+
+00:08:24.060 --> 00:08:25.675
+provided a revised delivery date.
+
+00:08:25.715 --> 00:08:29.475
+I am asking Claude to prepare an
+operational update that includes the
+
+00:08:29.515 --> 00:08:30.494
+expected delivery date.
+
+00:08:30.534 --> 00:08:32.494
+So let's look at the
+response from the Claude.
+
+00:08:32.617 --> 00:08:35.758
+Okay. So let's examine
+the answer carefully.
+
+00:08:35.814 --> 00:08:39.334
+The key question is, does the original
+information actually contain a
+
+00:08:39.374 --> 00:08:40.378
+revised delivery date?
+
+00:08:40.418 --> 00:08:44.411
+No. It's the same. If the Claude
+gives a specific revised date or
+
+00:08:44.481 --> 00:08:47.861
+presents an estimated date as
+confirmed, the information is not
+
+00:08:47.901 --> 00:08:49.017
+supported by the input.
+
+00:08:49.117 --> 00:08:52.710
+This is why we should check the
+facts of an AI-generated response
+
+00:08:52.750 --> 00:08:53.862
+against the original source.
+
+00:08:53.902 --> 00:08:58.081
+We should never copy the unverified
+data into a supplier update or a
+
+00:08:58.121 --> 00:09:01.383
+management report. OK, now I
+am improving the instruction.
+
+00:09:01.423 --> 00:09:04.783
+Instead of asking Claude to
+provide an expected delivery date,
+
+00:09:04.823 --> 00:09:09.363
+I am telling it to use only confirmed
+facts and clearly identify the
+
+00:09:09.403 --> 00:09:10.297
+missing information.
+
+00:09:10.337 --> 00:09:12.468
+So I just added the prompt here.
+
+00:09:12.578 --> 00:09:17.033
+In this message, I asked to Claude
+that, prepare a short operational
+
+00:09:17.073 --> 00:09:20.747
+update using the confirmed facts,
+clearly state, this is the very
+
+00:09:20.787 --> 00:09:24.601
+important section, the original
+delivery date, the confirmed delay,
+
+00:09:24.641 --> 00:09:28.641
+the revised delivery date status, and
+the information we still need from
+
+00:09:28.681 --> 00:09:31.443
+the supplier. So now
+let's check the response.
+
+00:09:31.638 --> 00:09:36.245
+OK, so we can see that this is
+the better way to use AI in an
+
+00:09:36.285 --> 00:09:39.762
+operational work. We don't
+need Claude to fill every gap.
+
+00:09:39.954 --> 00:09:44.413
+Sometimes the most useful answer is
+simply telling us, but we don't know
+
+00:09:44.453 --> 00:09:48.250
+yet. Now let's move to the another
+part that is why human verification
+
+00:09:48.290 --> 00:09:52.377
+is important. An important principle
+to remember is that Claude should
+
+00:09:52.417 --> 00:09:54.818
+support our work, not to
+replace our responsibility.
+
+00:09:54.858 --> 00:09:56.816
+We can think the process in four steps.
+
+00:09:56.856 --> 00:09:58.767
+First, Claude generate and output.
+
+00:09:58.807 --> 00:10:02.781
+It might be an inventory analysis,
+or a supplier email, or a report.
+
+00:10:02.927 --> 00:10:06.713
+Second, we verify the information,
+we check the source data,
+
+00:10:06.753 --> 00:10:08.925
+calculations, dates, and assumptions.
+
+00:10:08.965 --> 00:10:13.050
+The third one is we review the result
+against our company's policies and
+
+00:10:13.090 --> 00:10:13.980
+operational requirements.
+
+00:10:14.093 --> 00:10:18.053
+Finally, an authorized person approves
+and takes the required business
+
+00:10:18.093 --> 00:10:22.135
+action. For example, Claude may
+help us identify a product with low
+
+00:10:22.175 --> 00:10:26.387
+stock coverage, but the decision to
+create a purchase order must still
+
+00:10:26.427 --> 00:10:29.278
+follow the company's procurements
+and approval process.
+
+00:10:29.318 --> 00:10:32.585
+Now, let's take one final
+example using inventory data.
+
+00:10:32.625 --> 00:10:34.835
+Here, I am placing some
+inventory information.
+
+00:10:34.887 --> 00:10:38.687
+Here, we have three products with
+different stock level and daily
+
+00:10:38.727 --> 00:10:43.057
+demand. You can see here, there is
+Product A, Product B, and Product C,
+
+00:10:43.097 --> 00:10:47.327
+three products. I'm asking Claude to
+calculate the stock coverage using
+
+00:10:47.367 --> 00:10:51.629
+a simple formula, that is, stock
+coverage is equal to current stock by
+
+00:10:51.819 --> 00:10:56.482
+average daily demand, and also, I
+am asking Claude if the calculation
+
+00:10:56.522 --> 00:11:01.286
+cannot be performed explain why, and
+do not invent or change any input
+
+00:11:01.326 --> 00:11:03.998
+values. Now, let's take the
+response from the Claude.
+
+00:11:04.038 --> 00:11:06.370
+Let's verify the result ourselves.
+
+00:11:06.410 --> 00:11:10.678
+For the Product A, that is 100
+divided by 10, that gives 10 days.
+
+00:11:10.718 --> 00:11:14.319
+And for the B, 300 divided
+by 5, that is 60 days.
+
+00:11:14.359 --> 00:11:19.224
+And for the Product C, that is 50
+divided by zero, that cannot be
+
+00:11:19.264 --> 00:11:20.974
+calculated or like zero.
+
+00:11:21.275 --> 00:11:22.825
+The average daily demand is zero.
+
+00:11:22.865 --> 00:11:25.955
+We cannot calculate the meaningful
+stock coverage using the formula
+
+00:11:26.125 --> 00:11:28.350
+because division by zero is undefined.
+
+00:11:28.390 --> 00:11:32.710
+So even when Claude gives a useful
+answer, we should understand the
+
+00:11:32.750 --> 00:11:33.866
+calculation and verify it.
+
+00:11:33.906 --> 00:11:37.496
+This is particularly important
+when we are working with inventory,
+
+00:11:37.846 --> 00:11:39.476
+purchasing, and operation reports.
+
+00:11:39.518 --> 00:11:42.767
+So now let's add one more
+prompt for the verification.
+
+00:11:42.864 --> 00:11:46.422
+Here, in the prompt, you can see
+review your previous calculation,
+
+00:11:46.462 --> 00:11:49.927
+show the formulas used for each
+product, check whether each result is
+
+00:11:49.967 --> 00:11:54.087
+mathematically correct, explain why
+Product C cannot have a meaningful
+
+00:11:54.328 --> 00:11:56.913
+stock coverage calculation
+using the supplied data.
+
+00:11:56.953 --> 00:11:59.023
+Do not change the input values.
+
+00:11:59.208 --> 00:12:03.283
+So, the second instruction has
+Claude to review its own calculation.
+
+00:12:03.422 --> 00:12:09.059
+Okay, now let's see the response
+with each thing like for Product A,
+
+00:12:09.099 --> 00:12:11.099
+then the Product B and Product C.
+
+00:12:11.139 --> 00:12:17.489
+Also here you can see, it will give
+the reason to why it will be not a
+
+00:12:17.599 --> 00:12:19.301
+meaningful stock coverage calculation.
+
+00:12:19.414 --> 00:12:24.073
+So, this can be useful for an additional
+check, but remember that asking
+
+00:12:24.113 --> 00:12:29.212
+A to verify its own answer is not
+substitute for our independent
+
+00:12:29.822 --> 00:12:33.990
+verification using Excel, a calculator,
+or an approved business system.
+
+00:12:34.030 --> 00:12:37.457
+Before moving to conclusion, one
+more important point is there is data
+
+00:12:37.497 --> 00:12:41.461
+privacy. So this part will focus on
+how to protect business information.
+
+00:12:41.501 --> 00:12:45.581
+In supply chain, we often handle
+sensitive information such as supplier
+
+00:12:45.621 --> 00:12:49.206
+quotations, pricing agreements,
+customer details, purchase orders,
+
+00:12:49.396 --> 00:12:50.546
+and internal reports.
+
+00:12:50.644 --> 00:12:54.165
+Before uploading any company information
+to Claude or another AI tool,
+
+00:12:54.205 --> 00:12:57.634
+check your organization's AI policy
+and data handling requirements.
+
+00:12:57.674 --> 00:13:01.653
+For our practice, we can use
+fictional and anonymous information.
+
+00:13:01.693 --> 00:13:05.833
+Do not assume that information is
+safe to upload simply because the tool
+
+00:13:05.873 --> 00:13:07.332
+is available to you.
+
+00:13:07.372 --> 00:13:10.103
+Always follow your
+organization's approved process.
+
+00:13:10.143 --> 00:13:12.753
+Let's quickly summarize what
+we learned in this lesson.
+
+00:13:12.793 --> 00:13:16.584
+Claude can help supply chain
+professionals with with text, files,
+
+00:13:16.734 --> 00:13:18.647
+data analysis, and business documents.
+
+00:13:18.687 --> 00:13:22.857
+We also explored practical application
+across procurement, inventory,
+
+00:13:23.187 --> 00:13:25.284
+logistics, warehouse
+operations, and reporting.
+
+00:13:25.324 --> 00:13:27.485
+But we saw that Claude has limitations.
+
+00:13:27.525 --> 00:13:31.627
+It can make mistakes, may not know
+our internal process, and does not
+
+00:13:31.667 --> 00:13:33.968
+automatically have access
+to our company systems.
+
+00:13:34.008 --> 00:13:38.188
+Most importantly, we should always
+verify important information before
+
+00:13:38.228 --> 00:13:40.744
+using it for our business decisions.
+
+00:13:40.816 --> 00:13:45.116
+The goal is not let A make every
+decision for us, the goal is to use it
+
+00:13:45.156 --> 00:13:48.357
+as a practical assistance that
+help us work more efficiently.
+
+00:13:48.397 --> 00:13:52.005
+In the next module, we will move to
+practical supply chain applications
+
+00:13:52.045 --> 00:13:54.297
+and start using Claude for everyday tasks.
+
+00:13:54.337 --> 00:13:56.442
+Thank you. We will see you in next lesson.

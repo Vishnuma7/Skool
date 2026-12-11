@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skool Copy Text</title><style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;background:#F3F3F3;color:#212121;margin:0;padding:24px 16px 60px}
+main{max-width:900px;margin:0 auto}h1.top{font-size:28px;margin:0 0 4px}.lead{color:#55625F;margin:0 0 20px}
+h1.mod{font-size:20px;color:#305C54;margin:32px 0 10px;border-bottom:2px solid #44D4B4;padding-bottom:6px}
+.card{background:#fff;border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:0 1px 5px rgba(31,58,52,.12)}
+.kick{font-size:11px;font-weight:700;letter-spacing:.06em;color:#4C9484;margin-bottom:8px}
+.row{display:flex;gap:12px;align-items:center;margin:6px 0}.row.top{align-items:flex-start}
+.lbl{width:44px;flex:none;font-size:11px;font-weight:700;color:#55625F;text-transform:uppercase}
+.t{font-weight:700;font-size:17px;flex:1}.addtxt{flex:1;font-size:14px;color:#305C54}
+.body{flex:1;background:#F7FAF9;border:1px dashed #B9CFC8;border-radius:8px;padding:10px 14px;font-size:14px;line-height:1.5}
+.body h3{font-size:16px;margin:10px 0 4px}.body p{margin:0 0 8px}.body ul,.body ol{margin:0 0 8px;padding-left:22px}
+code{background:#E2F5EF;color:#305C54;padding:0 4px;border-radius:3px}
+button{flex:none;background:#305C54;color:#fff;border:0;border-radius:18px;padding:8px 14px;font-weight:700;cursor:pointer}
+button.ok{background:#44D4B4;color:#305C54}
+@media(max-width:640px){.row{flex-wrap:wrap}.body{flex-basis:100%}}</style></head>
+<body><main><h1 class="top">Copy text: Lesson 2</h1>
+<p class="lead">Click <b>Copy title</b> and paste it into the Title box. Then click <b>Copy text</b> on block 1 and paste it under the video, then copy block 2 and paste it right after. Attach your activity file below the text. Headings, bold and bullet lists keep their format when pasted.</p>
+<h1 class="mod">Lesson 2 · Writing Effective Prompts for Supply Chain Tasks</h1>
+<section class="card"><div class="kick">TITLE</div>
+<div class="row"><div class="lbl">Title</div><div class="copyable t" id="t0">Lesson 2: Writing Effective Prompts for Supply Chain Tasks</div><button onclick="cp('t0',this)">Copy title</button></div>
+<div class="row"><div class="lbl">Add</div><div class="addtxt"><b>Video:</b> upload Lesson2_Writing_Effective_Prompts_1080p.mp4. <b>File:</b> attach Agentic_SCM_Lesson_2_Prompt_Writing_Activity.docx. Captions are already in the video (.srt/.vtt are in the Edit folder if needed).</div></div>
+</section>
+<section class="card"><div class="kick">BLOCK 1 · ABOUT THIS LESSON</div>
+<div class="row top"><div class="lbl">Text</div><div class="copyable body" id="b0">
+<h3>About this lesson</h3>
+<p>Claude's answer is only as good as your prompt. A short, vague prompt gives you a generic answer. A clear prompt with the right details gives you something you can use straight away.</p>
+<p><b>In this lesson you will learn:</b></p>
+<ul>
+<li><b>Why prompts matter.</b> We compare a basic prompt ("Write an email to a supplier") with an improved one and look at the difference in Claude's reply.</li>
+<li><b>The six-part prompt framework:</b>
+<ol>
+<li><b>Role</b>: who Claude should act as (e.g. "Act as an experienced procurement analyst").</li>
+<li><b>Task</b>: what Claude should do (e.g. "Compare three supplier quotations").</li>
+<li><b>Context</b>: the business background Claude needs.</li>
+<li><b>Input</b>: the information Claude should use, such as the PO number, dates and product.</li>
+<li><b>Output</b>: how the result should look (an email, a table or a report).</li>
+<li><b>Constraints</b>: what Claude must avoid (e.g. "Do not invent missing information").</li>
+</ol></li>
+<li><b>A live demo.</b> We write a structured prompt for a supplier delay (ABC Components, PO-1045, original delivery date 15 Dec 2026). Then we check the draft and refine it with a follow-up prompt.</li>
+<li><b>Six common prompting mistakes and how to fix them:</b> vague tasks, no background, missing information, no output format, no boundaries, and accepting the first draft.</li>
+</ul>
+<p>The key habit: <b>Write. Review. Refine.</b> Don't stop at Claude's first answer.</p>
+</div><button onclick="cp('b0',this)">Copy text</button></div></section>
+<section class="card"><div class="kick">BLOCK 2 · ACTIVITY</div>
+<div class="row top"><div class="lbl">Text</div><div class="copyable body" id="b1">
+<h3>Activity: Turn a basic prompt into a better prompt</h3>
+<p>Download the <b>Lesson 2 Activity Worksheet</b> attached below. In this activity you practise the six-part prompt framework by preparing a supplier follow-up email with Claude. You give Claude a clear role, task, context, input, expected output and constraints, then review and refine its response.</p>
+<p><b>Your scenario</b><br>You work in procurement. A supplier has told your team that an order will be delayed. You need to write a follow-up email asking for more information. Use these fictional details:</p>
+<ul>
+<li><b>Supplier:</b> Global Industrial Supplies</li>
+<li><b>Product:</b> Packaging materials</li>
+<li><b>Purchase order:</b> PO-2086</li>
+<li><b>Original delivery date:</b> 18 December 2026</li>
+<li><b>Current situation:</b> Supplier has notified us of a delay</li>
+<li><b>Revised delivery date:</b> Not yet confirmed</li>
+</ul>
+<p><b>Step 1: Try the basic prompt</b><br>Open claude.ai and enter: <i>"Write an email to a supplier about a delayed delivery."</i><br>Read Claude's response. Does it have enough information to fit the scenario?</p>
+<p><b>Step 2: Build your own structured prompt</b><br>Fill in the table in the worksheet, one line for each of the six parts:</p>
+<ul>
+<li><b>Role:</b> Act as a …</li>
+<li><b>Task:</b> I want you to …</li>
+<li><b>Context:</b> The situation is …</li>
+<li><b>Input:</b> Use these details: …</li>
+<li><b>Output:</b> Present the result as …</li>
+<li><b>Constraints:</b> Make sure you do not …</li>
+</ul>
+<p><b>Step 3: Run your improved prompt</b><br>Paste your completed prompt into Claude. Your email should:</p>
+<ul>
+<li>reference purchase order PO-2086</li>
+<li>acknowledge the supplier's delay notification</li>
+<li>ask for the reason for the delay</li>
+<li>request a revised, confirmed delivery date</li>
+<li>ask whether other order quantities or deliveries will be affected</li>
+</ul>
+<p>Keep the tone polite and professional. Ask Claude not to invent missing information or make commitments on behalf of your company.</p>
+<p><b>Step 4: Review the response</b><br>Use the checklist in the worksheet:</p>
+<ul>
+<li>Does the email accurately reflect the information provided?</li>
+<li>Does it include all the questions requested?</li>
+<li>Is the tone appropriate for supplier communication?</li>
+<li>Has Claude invented any dates, quantities, reasons or commitments?</li>
+<li>Is the email clear and concise?</li>
+</ul>
+<p><b>Step 5: Refine the response</b><br>Ask Claude to improve the email with this follow-up: <i>"Make the email shorter and more direct. Keep the professional tone and retain all important questions. Do not remove the purchase order reference or add any new facts."</i><br>Check whether the changes improved the email without removing important information.</p>
+<p><b>Step 6: Compare and reflect</b><br>Answer the four questions in the worksheet:</p>
+<ul>
+<li>How was the response to your structured prompt different from the basic prompt?</li>
+<li>Which of the six prompt parts made the biggest difference?</li>
+<li>What did you need to verify or correct in Claude's email?</li>
+<li>What other supply chain task could you use this prompt framework for?</li>
+</ul>
+<p><b>What you should finish with:</b> a supplier follow-up email draft created with Claude, a structured prompt you can reuse, and a clearer understanding of how prompt details affect the result.</p>
+<p><b>Responsible use reminder:</b> this activity uses fictional information. Do not enter confidential company, supplier, customer, employee or commercially sensitive information unless your organization's policies and approved account settings allow it. Verify facts, dates, references and commitments before using or sending an AI-generated email. A draft is not an approved business communication.</p>
+</div><button onclick="cp('b1',this)">Copy text</button></div></section></main>
+<script>function cp(id,btn){const el=document.getElementById(id);const r=document.createRange();r.selectNodeContents(el);
+const s=window.getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+s.removeAllRanges();const old=btn.textContent;btn.textContent=ok?'Copied ✓':'Select & copy manually';btn.classList.add('ok');
+setTimeout(()=>{btn.textContent=old;btn.classList.remove('ok')},1800)}</script></body></html>

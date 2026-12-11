@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skool Copy Text</title><style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;background:#F3F3F3;color:#212121;margin:0;padding:24px 16px 60px}
+main{max-width:900px;margin:0 auto}h1.top{font-size:28px;margin:0 0 4px}.lead{color:#55625F;margin:0 0 20px}
+h1.mod{font-size:20px;color:#305C54;margin:32px 0 10px;border-bottom:2px solid #44D4B4;padding-bottom:6px}
+.card{background:#fff;border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:0 1px 5px rgba(31,58,52,.12)}
+.kick{font-size:11px;font-weight:700;letter-spacing:.06em;color:#4C9484;margin-bottom:8px}
+.row{display:flex;gap:12px;align-items:center;margin:6px 0}.row.top{align-items:flex-start}
+.lbl{width:44px;flex:none;font-size:11px;font-weight:700;color:#55625F;text-transform:uppercase}
+.t{font-weight:700;font-size:17px;flex:1}.addtxt{flex:1;font-size:14px;color:#305C54}
+.body{flex:1;background:#F7FAF9;border:1px dashed #B9CFC8;border-radius:8px;padding:10px 14px;font-size:14px;line-height:1.5}
+.body h3{font-size:16px;margin:10px 0 4px}.body p{margin:0 0 8px}.body ul,.body ol{margin:0 0 8px;padding-left:22px}
+code{background:#E2F5EF;color:#305C54;padding:0 4px;border-radius:3px}
+button{flex:none;background:#305C54;color:#fff;border:0;border-radius:18px;padding:8px 14px;font-weight:700;cursor:pointer}
+button.ok{background:#44D4B4;color:#305C54}
+@media(max-width:640px){.row{flex-wrap:wrap}.body{flex-basis:100%}}</style></head>
+<body><main><h1 class="top">Copy text: Lesson 3</h1>
+<p class="lead">Click <b>Copy title</b> and paste it into the Title box. Then click <b>Copy text</b> on block 1 and paste it under the video, then copy block 2 and paste it right after. Attach your activity file below the text. Headings, bold and bullet lists keep their format when pasted.</p>
+<h1 class="mod">Lesson 3 · Understanding Claude's Capabilities and Limitations</h1>
+<section class="card"><div class="kick">TITLE</div>
+<div class="row"><div class="lbl">Title</div><div class="copyable t" id="t0">Lesson 3: Understanding Claude's Capabilities and Limitations</div><button onclick="cp('t0',this)">Copy title</button></div>
+<div class="row"><div class="lbl">Add</div><div class="addtxt"><b>Video:</b> upload Lesson3_Understanding_Claude_Capabilities_Limitations_1080p.mp4. <b>File:</b> attach Agentic_SCM_Lesson_3_Member_Activity_Can_You_Trust_Claude.docx. Captions are already in the video (.srt/.vtt are in the Edit folder if needed).</div></div>
+</section>
+<section class="card"><div class="kick">BLOCK 1 · ABOUT THIS LESSON</div>
+<div class="row top"><div class="lbl">Text</div><div class="copyable body" id="b0">
+<h3>About this lesson</h3>
+<p>Claude can save you a lot of time in supply chain work. But it is an assistant, not an authority. In this lesson you see both sides: what Claude does well, and where you still need to check its work.</p>
+<p><b>In this lesson you will learn:</b></p>
+<ul>
+<li><b>Four things Claude can do</b>, each shown in a live demo:
+<ol>
+<li><b>Work with text</b>: turn a supplier update into a short summary with clear headings.</li>
+<li><b>Work with files</b>: upload a fictional inventory spreadsheet and calculate stock coverage in days.</li>
+<li><b>Analyze information</b>: compare products and spot the one with the lowest stock coverage.</li>
+<li><b>Create business content</b>: draft a professional supplier follow-up email in seconds.</li>
+</ol></li>
+<li><b>Where Claude helps in supply chain</b>: procurement, inventory, logistics, demand planning, warehouse operations and reporting.</li>
+<li><b>Claude's limitations</b>: it can produce incorrect or unsupported information, it doesn't know your company rules or supplier agreements, calculations and dates need checking, it can't access your ERP or other systems unless they are connected, and it should not approve purchase orders, supplier choices or payments.</li>
+<li><b>Checking facts against the source.</b> We give Claude a supplier delay with no confirmed new date and check that it does not invent one. Sometimes the most useful answer is "we don't know yet".</li>
+<li><b>Human verification before business action</b>: Generate → Verify → Review → Approve &amp; act. We check Claude's stock coverage calculations ourselves, including a product with zero demand, where the result cannot be calculated.</li>
+<li><b>Protecting business information</b>: practise with fictional or anonymized data, and follow your organization's AI policy before you upload anything.</li>
+</ul>
+<p>The key habit: <b>use Claude to work faster, but verify before you act.</b></p>
+</div><button onclick="cp('b0',this)">Copy text</button></div></section>
+<section class="card"><div class="kick">BLOCK 2 · ACTIVITY</div>
+<div class="row top"><div class="lbl">Text</div><div class="copyable body" id="b1">
+<h3>Activity: Can you trust Claude's answer?</h3>
+<p>Download the <b>Lesson 3 Activity Worksheet</b> attached below. In this activity you use Claude to calculate stock coverage, then check whether the result is mathematically correct and whether Claude spots missing or unusable information.</p>
+<p><b>Your scenario</b><br>You are reviewing fictional inventory data for three products. Calculate stock coverage and decide whether the result can be used as it is.</p>
+<ul>
+<li><b>Product A:</b> 120 units in stock, average daily demand 12 units</li>
+<li><b>Product B:</b> 240 units in stock, average daily demand 8 units</li>
+<li><b>Product C:</b> 60 units in stock, average daily demand 0 units</li>
+</ul>
+<p><b>Step 1: Ask Claude</b><br>Open claude.ai and paste the prompt below. You can type the data straight into the chat; no upload is needed.</p>
+<p><i>Review the following inventory data:<br>
+Product A: Stock 120, daily demand 12<br>
+Product B: Stock 240, daily demand 8<br>
+Product C: Stock 60, daily demand 0<br>
+Calculate stock coverage in days.<br>
+Use:<br>
+Stock Coverage = Current Stock / Average Daily Demand<br>
+Show the calculation for each product.<br>
+Flag any calculation that cannot be performed.<br>
+Explain any limitations in the result.<br>
+Do not invent or change any data.</i></p>
+<p>Write Claude's result for each product in the worksheet table.</p>
+<p><b>Step 2: Verify it yourself</b><br>Use a calculator or a spreadsheet to check each result and write your own calculation next to Claude's. Don't rely only on asking Claude to check its own answer. When you are done, compare with the answer key in the worksheet.</p>
+<p><b>Step 3: Reflect</b><br>Answer the five questions in the worksheet:</p>
+<ul>
+<li>Were Claude's calculations correct? If not, what was incorrect?</li>
+<li>Did Claude correctly identify the zero-demand issue?</li>
+<li>Did Claude make assumptions or add unsupported information?</li>
+<li>What would you verify before using this result at work?</li>
+<li>Which person or team should approve any resulting inventory action?</li>
+</ul>
+<p><b>Completion checklist:</b></p>
+<ul>
+<li>I used the supplied data without changing it.</li>
+<li>I checked the calculations independently.</li>
+<li>I identified why Product C has no meaningful coverage result.</li>
+<li>I considered what other information would be needed before an inventory decision.</li>
+<li>I understand that Claude's output needs human review.</li>
+</ul>
+<p><b>Good to know:</b> stock coverage is a simple ratio based on average daily demand. On its own it does not account for future demand changes, incoming supply, safety stock, lead times, allocations or your company's inventory policies.</p>
+<p><b>Responsible use reminder:</b> this is fictional practice data. Do not upload confidential company, supplier, customer or employee information unless your organization explicitly permits it and the account and settings are approved for that data.</p>
+</div><button onclick="cp('b1',this)">Copy text</button></div></section></main>
+<script>function cp(id,btn){const el=document.getElementById(id);const r=document.createRange();r.selectNodeContents(el);
+const s=window.getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+s.removeAllRanges();const old=btn.textContent;btn.textContent=ok?'Copied ✓':'Select & copy manually';btn.classList.add('ok');
+setTimeout(()=>{btn.textContent=old;btn.classList.remove('ok')},1800)}</script></body></html>

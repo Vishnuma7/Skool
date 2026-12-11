@@ -466,6 +466,123 @@ def lesson7():
     return ''.join(out)
 
 
+def lesson8():
+    L = 'LESSON 8'
+    out = [skool_page(1, 5, L, 'Watch: Seeing Beyond the ERP',
+        [('Video', 'Upload the Video 8 file with the ▶ (video) button. Captions are already in the video.')],
+        p('In late September Sarah ordered 60 LED warehouse lights from Shenzhen. Odoo said 28 days: plenty of time. But Odoo couldn\'t see Golden Week, the storm that closed the port, or the backlog after the holiday. The lights arrived 11 days late. None of it was secret; it just wasn\'t inside the ERP. In this lesson Stocky gets three free windows onto the outside world (weather, currency and holidays) and combines them into a Supplier Risk Score out of 10.')
+        + h('In this video, you\'ll see:')
+        + ul(['Why your ERP only sees inside the building',
+              'Testing three free, no-key APIs in your browser: Open-Meteo (weather), Frankfurter (exchange rates) and Nager.Date (public holidays)',
+              'What to do when an API has a gap (the UAE isn\'t covered)',
+              'The Supplier Risk Score: Weather 0–3, Holiday 0–3, Currency 0–2, Lead time 0–2, with LOW / MEDIUM / HIGH bands',
+              'Adding the APIs to Stocky as HTTP Request Tools, and why the tool description matters most',
+              'Stocky\'s rulebook (system message), a live run and its logs',
+              'A fire drill: Golden Week plus a typhoon scores HIGH (8/10)',
+              'Why the score is guidance, not truth'])
+        + h('Key takeaways')
+        + ol(['Your ERP sees inside; free APIs see outside.', 'Tools plus clear descriptions make a smart agent.', 'The risk score is guidance, not truth: Sarah decides.'])),
+        skool_page(2, 5, L, 'Slides & Notes',
+        [('File', 'Attach <code>Video_08/V08_Slides.pdf</code> · Label: <b>Lesson 8 Slides (PDF)</b>')],
+        p('Download the slides to review the lesson at your own pace.')
+        + h('The three free windows')
+        + ul(['<b>Open-Meteo</b> (weather): 7-day rain and maximum wind for a city\'s latitude and longitude. Free for non-commercial use; check its terms for daily business use.',
+              '<b>Frankfurter</b> (currency): European Central Bank reference rates, today ("latest") or any past date. No AED: the dirham is pegged to the dollar at about 3.67.',
+              '<b>Nager.Date</b> (holidays): public holidays by year and country code. Some countries, like the UAE, are not covered.'])
+        + h('Key terms')
+        + ul(['<b>Supplier Risk Score</b>: Weather 0–3 + Holiday 0–3 + Currency 0–2 + Lead time 0–2 = out of 10. 0–3 LOW, 4–6 MEDIUM, 7–10 HIGH.',
+              '<b>HTTP Request Tool</b>: a "waiter" the agent can call whenever it decides it needs to.',
+              '<b>Tool description</b>: how the agent knows what a tool is for. Say what it gets, what to give it, and what is NOT covered.',
+              '<b>Defined by agent</b> (the sparkle button): the agent fills in a blank itself, like the latitude or the date.',
+              '<b>Blank answer</b>: means "no data for this country", not "no holidays".',
+              '<b>Fire drill</b>: a pretend emergency that tests whether the agent reacts properly, like testing a smoke alarm.'])),
+        skool_page(3, 5, L, 'Activity: Supplier Risk Scorecard',
+        [('File', 'Attach <code>Video_08/V08_Activity_SupplierRiskScorecard.xlsx</code> · Label: <b>Activity: Supplier Risk Scorecard (Excel)</b>')],
+        p('<b>Time:</b> 30-40 minutes · Works in Excel or Google Sheets.')
+        + p('You\'ll do by hand exactly what Stocky does with its three tools: read today\'s weather, exchange rates and holidays, and turn them into a Supplier Risk Score.')
+        + h('Step by step')
+        + ol(['<b>Rules</b>: read the scoring rules (the same as in the video and in Stocky\'s system message).',
+              '<b>Suppliers</b>: click each weather link and note the highest wind and the highest daily rain.',
+              '<b>Live Data</b>: overwrite the example values with today\'s weather, exchange rates (today and 30 days ago) and holidays.',
+              '<b>Scorecard</b>: the scores, total and band fill in automatically. Disagree? Type your own number in the Override column and say why.',
+              'For every MEDIUM or HIGH supplier, write one plain-English sentence in the <b>Why</b> column, like Stocky does.',
+              '<b>Fire Drill</b>: change one input at a time and watch the band change.',
+              '<b>Your Company</b>: add your top 3-5 suppliers, look up their city coordinates and score them with today\'s data.'])
+        + p('<b>Bonus:</b> the <b>n8n Copy-Paste</b> sheet has the exact tool URLs, descriptions and system message from the video, ready to paste into n8n.')
+        + p('<b>You\'re done when:</b> every BrightLeaf supplier and at least three of your own suppliers have a score and a band, with one sentence for each MEDIUM or HIGH supplier.')),
+        kc(8, 'Lesson 9'),
+        skool_page(5, 5, L, 'Share Your Result', [('Nothing to attach', '—')],
+        p('Head to the <b>Community</b> tab and post:')
+        + ul(['Your <b>highest-scoring supplier</b> (a city is enough, no company names) and its band', 'The <b>outside event</b> that pushed the score up: weather, a holiday or a currency move', 'One thing the data <b>couldn\'t</b> see, that only you know'])
+        + p('Remember: the score is guidance, not truth. It\'s great to share where your judgement and the score disagree.'))]
+    return ''.join(out)
+
+
+def lesson10():
+    L = 'LESSON 10'
+    out = [skool_page(1, 5, L, 'Watch: Going Live Safely + Your Capstone Project',
+        [('Video', 'Upload your Video 10 file with the ▶ (video) button.')],
+        p('Ten weeks ago Sarah spent 12 hours a week copying figures out of Odoo, chasing suppliers and building the Monday report by hand. Now Stocky does that work, and Mr. Harrison has four fair questions: <b>Is it safe? What if it orders 10,000 boxes? What if a password is stolen? What does it cost? What if it breaks at 2 am?</b> In this final lesson we get Stocky ready for the real world. Then you plan your own agent: your capstone project.')
+        + h('In this video, you\'ll see:')
+        + ul(['Least privilege: a "Stocky Bot" user in Odoo with only Inventory: User and Purchase: User rights',
+              'Two locks on the same door: Sarah\'s email approval plus Odoo Purchase Order Approval above $5,000',
+              'The bot\'s own API key, and the three rules for keys: never share, rotate every 90 days, delete if leaked',
+              'Cost controls: a $20 monthly AI spend limit with an alert at $10, and Max Iterations = 10 on the AI Agent',
+              'What Stocky costs: about 219 runs and about $32 a month, all in',
+              'The story of the weekend the bot ran wild, and the six safety nets that were missing',
+              'A test copy of the Odoo database, with LIVE and TEST credentials',
+              'The smoke alarm: an Error Trigger workflow that emails Sarah when anything fails',
+              'Going live: activate, back up before every edit, and the 10-minute Friday check',
+              'Measuring ROI ($9,600 a year, about 25x) and a one-page pitch for your boss',
+              'Your capstone in 5 steps, and how to record a 2-minute Loom demo'])
+        + h('Key takeaways')
+        + ol(['Least privilege, protected keys and spending limits.', 'Test first, set up error alerts, back up before edits, and check every Friday.', 'Measure the hours saved, and pitch in time, money and risk.'])),
+        skool_page(2, 5, L, 'Slides & Notes',
+        [('File', 'Attach <code>Video_10/V10_Slides.pdf</code> · Label: <b>Lesson 10 Slides (PDF)</b>')],
+        p('Download the slides to review the lesson at your own pace.')
+        + h('Key terms')
+        + ul(['<b>Least privilege</b>: give the agent only the access it needs to do its job, nothing more. The rule is in the lock, not just in the prompt.',
+              '<b>Stocky Bot</b>: a separate Odoo user for the agent. Anything it creates shows "Created by Stocky Bot".',
+              '<b>Purchase Order Approval</b>: an Odoo setting. Orders above the minimum amount ($5,000) need a Purchase manager to approve them.',
+              '<b>Key rotation</b>: make a new key, update and test n8n, then delete the old key. New one first, old one last.',
+              '<b>Spend limit</b>: a monthly cap in the AI provider console (Anthropic or OpenAI). The worst case becomes $20, not a surprise bill.',
+              '<b>Max Iterations</b>: an AI Agent option that caps how many tool calls the agent can make in one run.',
+              '<b>Test database</b>: a copy of Odoo made with "For testing purposes" ticked, so it sends no emails and runs no scheduled jobs.',
+              '<b>Error Trigger</b>: an n8n workflow that runs when another workflow fails. It only fires for automatic runs, not when you click Test.',
+              '<b>ROI</b>: hours saved × hourly cost, compared with the cost of the tools.'])
+        + h('The 10-minute Friday check')
+        + ol(['Any failed runs this week? (n8n → Executions → Status: Error)', 'Did the Monday Report arrive, and do the numbers match?', 'Skim the Decision Log for anything odd', 'Spot-check 3 Stocky answers against Odoo',
+              'AI spend vs your limit', 'n8n runs used vs your plan', 'Rejected suggestions: should a rule change?', 'Is a key rotation due? (every 90 days)'])),
+        skool_page(3, 5, L, 'Activity: Go-Live Checklist, ROI and Capstone Brief',
+        [('File 1', 'Attach <code>Video_10/V10_Activity_GoLive_Checklist_ROI.xlsx</code> · Label: <b>Activity 1: Go-Live Checklist + ROI Calculator (Excel)</b>'),
+         ('File 2', 'Attach <code>Video_10/V10_Activity_Capstone_Brief.docx</code> · Label: <b>Activity 2: Capstone Project Brief (Word)</b>')],
+        p('<b>Time:</b> about 30 minutes for the checklist, plus 30-40 minutes to plan your capstone · Works in Excel or Google Sheets, and Word or Google Docs.')
+        + h('Activity 1: Go-Live Checklist + ROI Calculator (about 30 min)')
+        + p('Yellow cells are yours to change. Green cells update themselves. BrightLeaf\'s numbers are filled in as an example.')
+        + ol(['<b>GoLive_Checklist</b>: BrightLeaf is 72% ready. Set item 17 to "Done" and watch it reach 76%. Then reset every status and fill it in for <b>your</b> agent. Rule: don\'t activate anything until readiness is 90% or more and "Open MUST items" shows 0.',
+              '<b>Monthly_Cost_Estimator</b>: change the runs per month to match your agent. How close are you to your spend limit?',
+              '<b>ROI_Calculator</b>: replace Sarah\'s numbers (12 hours before, 2 after, $20 an hour) with yours. Write down your ROI multiple.',
+              '<b>Weekly_Maintenance</b>: put the 10-minute Friday check in your calendar, and try week 1 this Friday.',
+              '<b>One_Page_Pitch</b>: write your 5-section pitch for your boss using your ROI and cost numbers.'])
+        + h('Activity 2: Capstone Project Brief')
+        + ol(['<b>Part A</b>: fill in your brief. Pick ONE use case, design the trigger, tools, rules, human approval and log, draft the system prompt, plan the safety setup, and write your 10 test questions (5 normal, 3 tricky, 2 the agent should refuse).',
+              '<b>Part B</b>: use the BrightLeaf example ("Stocky – Late Shipment Chaser") as a model when you get stuck.',
+              'Build your agent on a <b>test</b> database, using what you learned in Videos 5-9, and run your 10 test questions.',
+              'Record a <b>2-minute Loom</b>: 20 s the problem, 60 s the agent working, 20 s the result, 20 s what you\'d improve next.',
+              '<b>Part C</b>: tick every box on the submission checklist before you post.'])
+        + p('<b>You\'re done when:</b> your checklist shows your readiness %, you know your ROI multiple, and your capstone brief is filled in and ready to build.')),
+        kc(10, 'your capstone project'),
+        skool_page(5, 5, L, 'Share Your Capstone', [('Nothing to attach', '—')],
+        p('This is the moment the whole course has been building towards. Post your capstone in the <b>Community</b> tab:')
+        + ol(['Click <b>Write something</b> and choose the <b>Capstone</b> category.', 'Title it like <b>"Capstone: Late Shipment Chaser for BrightLeaf"</b>.', 'Paste your <b>Loom link</b> and write three lines: the problem, what your agent does, and the hours you think it saves.'])
+        + p('<b>Before you hit record:</b> use your test database and close the Credentials page. Never show an API key, password or real customer name on screen.')
+        + p('Then leave helpful feedback on <b>two other people\'s capstones</b>. You\'ll learn as much from theirs as from your own.')
+        + h('Congratulations!')
+        + p('You\'ve completed <b>The ERP Agent Blueprint</b>. You built an AI agent that reads an ERP, checks outside information, writes to a database, asks for human approval and reports back to the business, without writing a single line of code. Sarah got ten hours a week back. What will you do with yours?')
+        + p('Questions or doubts? Bring them to our <b>weekly live sessions</b>, or send me a <b>DM</b> on Skool.'))]
+    return ''.join(out)
+
+
 CSS = '''
 @page { size: A4; margin: 14mm 14mm 16mm; }
 * { box-sizing: border-box; }
@@ -519,7 +636,19 @@ code { font-family: "Inconsolata", Menlo, monospace; background: #E2F5EF; color:
 
 
 def build():
-    if SET == '7':
+    if SET == '10':
+        META = 'Lesson 10'
+        ROWS = ('<tr><td>10</td><td>Watch</td><td>The Video 10 file you made</td></tr>'
+                '<tr><td>10</td><td>Slides &amp; Notes</td><td><code>Video_10/V10_Slides.pdf</code></td></tr>'
+                '<tr><td>10</td><td>Activity</td><td><code>Video_10/V10_Activity_GoLive_Checklist_ROI.xlsx</code> + <code>Video_10/V10_Activity_Capstone_Brief.docx</code></td></tr>')
+        MODS = '"Lesson 10: Going Live Safely + Your Capstone Project". Also create a <b>Capstone</b> category in the Community so members can tag their posts.'
+    elif SET == '8':
+        META = 'Lesson 8'
+        ROWS = ('<tr><td>8</td><td>Watch</td><td>The Video 8 file you upload</td></tr>'
+                '<tr><td>8</td><td>Slides &amp; Notes</td><td><code>Video_08/V08_Slides.pdf</code></td></tr>'
+                '<tr><td>8</td><td>Activity</td><td><code>Video_08/V08_Activity_SupplierRiskScorecard.xlsx</code></td></tr>')
+        MODS = '"Lesson 8: Seeing Beyond the ERP".'
+    elif SET == '7':
         META = 'Lesson 7'
         ROWS = ('<tr><td>7</td><td>Watch</td><td><code>Final_4K/V07_Final_4K.mp4</code></td></tr>'
                 '<tr><td>7</td><td>Slides &amp; Notes</td><td><code>Video_07/V07_Slides.pdf</code></td></tr>'
@@ -583,6 +712,10 @@ def build():
 <div class="tip"><b>Module names to create:</b> {MODS} The Knowledge Check pages link to the Google Form quizzes made with the Apps Script file.</div>
 '''
     parts = [
+        ('MODULE 10', 'Lesson 10: Going Live Safely + Your Capstone Project', 'Video length about 26 minutes · five pages.', lesson10()),
+    ] if SET == '10' else [
+        ('MODULE 8', 'Lesson 8: Seeing Beyond the ERP', 'Video length about 24 minutes · five pages.', lesson8()),
+    ] if SET == '8' else [
         ('MODULE 7', 'Lesson 7: Agents That Take Action', 'Video length 24:41 · five pages.', lesson7()),
     ] if SET == '7' else [
         ('MODULE 5', 'Lesson 5: Your No-Code Toolkit', 'The video is already uploaded · add the other four pages.', lesson5()),
@@ -620,7 +753,11 @@ def build_copy():
         cards.append((lesson, n, total, title, add, body))
         return ''
     skool_page = collect
-    if SET == '7':
+    if SET == '10':
+        lesson10()
+    elif SET == '8':
+        lesson8()
+    elif SET == '7':
         lesson7()
     elif SET == '56':
         lesson5(); lesson6()
@@ -657,8 +794,8 @@ const s=window.getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try
 s.removeAllRanges();const old=btn.textContent;btn.textContent=ok?'Copied ✓':'Select & copy manually';btn.classList.add('ok');
 setTimeout(()=>{btn.textContent=old;btn.classList.remove('ok')},1800)}"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skool Copy Text</title><style>{css}</style></head>
-<body><main><h1 class="top">Skool copy text: { {'7': 'Lesson 7', '56': 'Lessons 5-6', '34': 'Lessons 3-4'}.get(SET, 'Start Here, Lessons 1-2') }</h1>
-<p class="lead">Open a page in Skool, click <b>Copy title</b> and paste it into the Title box, then click <b>Copy text</b> and paste it under the video. Headings, bold and bullet lists paste in their proper format. The layout guide is in { {'7': 'Skool_Classroom_Setup_Guide_Lesson_7.pdf', '56': 'Skool_Classroom_Setup_Guide_Lessons_5-6.pdf', '34': 'Skool_Classroom_Setup_Guide_Lessons_3-4.pdf'}.get(SET, 'Skool_Classroom_Setup_Guide.pdf') }.</p>
+<body><main><h1 class="top">Skool copy text: { {'10': 'Lesson 10', '8': 'Lesson 8', '7': 'Lesson 7', '56': 'Lessons 5-6', '34': 'Lessons 3-4'}.get(SET, 'Start Here, Lessons 1-2') }</h1>
+<p class="lead">Open a page in Skool, click <b>Copy title</b> and paste it into the Title box, then click <b>Copy text</b> and paste it under the video. Headings, bold and bullet lists paste in their proper format. The layout guide is in { {'10': 'Skool_Classroom_Setup_Guide_Lesson_10.pdf', '8': 'Skool_Classroom_Setup_Guide_Lesson_8.pdf', '7': 'Skool_Classroom_Setup_Guide_Lesson_7.pdf', '56': 'Skool_Classroom_Setup_Guide_Lessons_5-6.pdf', '34': 'Skool_Classroom_Setup_Guide_Lessons_3-4.pdf'}.get(SET, 'Skool_Classroom_Setup_Guide.pdf') }.</p>
 {''.join(out)}</main><script>{js}</script></body></html>"""
 
 

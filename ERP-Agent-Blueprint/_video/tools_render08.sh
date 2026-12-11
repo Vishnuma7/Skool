@@ -6,7 +6,7 @@ cd "$(dirname $0)"
 SCALE=$1; CRF=$2; OUT=$3; CONC=${4:-5}
 TOTAL=$(npx tsx -e "import {FULL_TOTAL} from './src/v08/timeline'; console.log(FULL_TOTAL)")
 CH=4000; DIR=work/chunks_$(basename $OUT .mp4); mkdir -p $DIR
-COMMON=(--scale=$SCALE --concurrency=$CONC --offthreadvideo-cache-size-in-bytes=1500000000 --log=warn)
+COMMON=(--scale=$SCALE --concurrency=$CONC --timeout=120000 --offthreadvideo-cache-size-in-bytes=1500000000 --log=warn)
 if [ ! -s $DIR/audio.wav ]; then
   j=0; : > $DIR/alist.txt
   for ((a=0; a<TOTAL; a+=8000)); do
